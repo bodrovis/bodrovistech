@@ -622,18 +622,18 @@ At the same time, America itself was far from entirely to Wain's liking. In his 
 
 ### Louis Wain as an inventor: the Swiss patent of 1913
 
-{{< gallery
-src="/img/wain_lamp.png"
-preview="img/wain_lamp.png"
-alt="Principal lamp scheme (patent)"
-caption="Principal lamp scheme (patent)"
->}}
-
 Toward the end of the trip, Wain's love of the "physical sciences" reportedly got him into trouble once again. According to a story recounted by Dale, he met a man who promised to create some marvelous lamp that would work without oil and revolutionize the market. Wain believed the inventor and supposedly invested his savings in the failed scheme. Dale, however, was unable to confirm the story with confidence.
 
 Interestingly, there is surviving documentary evidence of Wain's involvement in the development of an oil-burning device. A search of Espacenet, the patent database maintained by the European Patent Office (EPO), reveals [Swiss patent No. 61081 (CH61081A)](https://worldwide.espacenet.com/patent/search/family/004304384/publication/CH61081A?q=pn=CH61081A), entitled *Ölbrenner* (oil burner).
 
 The application was filed on July 30, 1912, at 7:30 p.m., and the patent was published on September 1, 1913. Wain is listed as both the applicant and the inventor in the EPO database, while the original German-language patent specification identifies him as Louis Wain of Westgate-on-Sea, Great Britain. His patent representative was H. Kirchhofer of Zurich, formerly Bourry-Séquin & Co.
+
+{{< gallery
+src="/img/wain_lamp.png"
+preview="/img/wain_lamp.png"
+alt="Principal lamp scheme (patent)"
+caption="Principal lamp scheme (patent)"
+>}}
 
 The original document contains two pages of technical descriptions and patent claims, accompanied by a sheet of engineering drawings. Rather than describing an oil-free lamp, it presents an improvement to an existing type of oil burner. The main innovation involves connecting the ends of perforated flame tubes through pressure-equalizing chambers, allowing for a more uniform distribution of heat across the burner.
 
