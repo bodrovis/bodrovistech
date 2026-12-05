@@ -429,38 +429,51 @@ At the same time, by the early 1920s some of Wain's acquaintances really were be
 
 ## Trip to the United States and the futuristic cats
 
-Wain went to the United States with a rather optimistic plan: he expected to stay for about four months, make a fortune, and return home. In the end, the trip stretched to more than two years. To his own surprise, the artist discovered that he was already well known in America: he got a contract with Hearst newspapers, drew the comics *Grimalkin* and *Cats About Town* for them, appeared at cat shows, and was received by the public almost as the world's most famous painter of cats. The American cat fancy also welcomed him very warmly.
+### The American adventure
+
+Wain went to the United States with a rather optimistic plan: he expected to stay for about four months, make a fortune, and return home. In the end, the trip stretched to more than two years. To his own surprise, the artist discovered that he was already well known in America: he got a contract with Hearst newspapers, drew the comics **Grimalkin** and **Cats About Town** for them, appeared at cat shows, and was received by the public almost as the world's most famous painter of cats. The American cat fancy also welcomed him very warmly.
 
 {{< gallery
-
 src="https://catland.distin.org/_images/1463ba6eadd34f8922db63d628b2bd9e/2906%20-%201915%201subject%20book%3Aannual1915%20cat%20cat%3Atabby%20color%3Agrey%20court%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aourscan%20portrait%20signature%20smiling.jpg"
-
 preview="https://catland.distin.org/_thumbs/1463ba6eadd34f8922db63d628b2bd9e/thumb.jpg"
-
 alt="The judge always has his own way"
-
 caption="The judge always has his own way"
-
 >}}
 
 At the same time, America itself was far from entirely to Wain's liking. In his letters he wrote rather sharply about New York: he was irritated by social inequality, the hard lives of poor immigrants, the cult of money, and what he saw as a lack of tolerance toward foreigners. At times the American press presented these views in an even more caricatured form than Wain's own words justified, and Dale has to sort out the confusion that grew around one such newspaper retelling.
 
-Toward the end of the trip, Wain's love of the "physical sciences" got him into trouble once again. He met a man who promised to create some marvelous lamp that would work without oil and revolutionize the market. Wain believed the inventor and, if the later story is correct, invested his savings in the failed scheme. Dale, however, was unable to confirm the story with confidence.
+### Louis Wain as an inventor: the Swiss patent of 1913
+
+Toward the end of the trip, Wain's love of the "physical sciences" reportedly got him into trouble once again. According to a story recounted by Dale, he met a man who promised to create some marvelous lamp that would work without oil and revolutionize the market. Wain believed the inventor and supposedly invested his savings in the failed scheme. Dale, however, was unable to confirm the story with confidence.
+
+Interestingly, there is surviving documentary evidence of Wain's involvement in the development of an oil-burning device. A search of Espacenet, the patent database maintained by the European Patent Office (EPO), reveals [Swiss patent No. 61081 (CH61081A)](https://worldwide.espacenet.com/patent/search/family/004304384/publication/CH61081A?q=pn=CH61081A), entitled *Ölbrenner* (oil burner).
+
+The application was filed on July 30, 1912, at 7:30 p.m., and the patent was published on September 1, 1913. Wain is listed as both the applicant and the inventor in the EPO database, while the original German-language patent specification identifies him as Louis Wain of Westgate-on-Sea, Great Britain. His patent representative was H. Kirchhofer of Zurich, formerly Bourry-Séquin & Co.
+
+The original document contains two pages of technical descriptions and patent claims, accompanied by a sheet of engineering drawings. Rather than describing an oil-free lamp, it presents an improvement to an existing type of oil burner. The main innovation involves connecting the ends of perforated flame tubes through pressure-equalizing chambers, allowing for a more uniform distribution of heat across the burner.
+
+Even more interestingly, the patent specification explicitly mentions experiments:
+
+> Versuche haben gezeigt, daß bei einem Brenner der beschriebenen Art praktisch keine Verkohlung und kein Verrußen der Flammrohre eintritt.
+
+In translation:
+
+> Experiments have shown that in a burner of the described type, practically no carbon deposits or soot accumulation occur in the flame tubes.
+
+Although this is a claim made in the patent rather than an independently documented test result, it suggests that the invention may have progressed beyond the drawing board.
+
+Whether this patent was connected to the American inventor mentioned by Dale remains unclear. Nor does the document establish how much money Wain invested in the project or whether it was ever commercially successful. Nevertheless, it provides direct historical evidence that Wain's interest in science extended beyond a personal hobby: he was formally involved in patenting a practical engineering invention.
+
+### The futuristic cats
 
 After returning to England, Wain continued to work a great deal, though not without difficulties. In 1914 he embarked on another rather unusual project: a series of ceramic figurines that he called "futurist cats". They were deliberately grotesque, brightly colored, and partly stylized after cubism, futurism, and Egyptian art; some also functioned as vases or curious good-luck charms.
 
 {{< gallery
-
 src="/img/porcelain-cat.jpg"
-
 preview="/img/porcelain-cat.jpg"
-
 alt="Ceramic cat figurine"
-
 caption="Ceramic cat figurine"
-
 align="left"
-
 >}}
 
 There is some confusion about the number of models. Dale writes of nine designs, and old auction catalogs also usually speak of a group of nine produced models. [However, a later study of registration records suggests](https://www.tennants.co.uk/discover/news-insights/louis-wain-his-lucky-mascots/) that Max Emanuel registered a total of nineteen designs in May and June 1914 — mostly cats, but also two pigs and a dog. How widely they were actually produced, and how successfully they sold, is much harder to say.
