@@ -91,47 +91,119 @@ With all the necessary preliminaries out of the way, let us move on to the main 
 
 ## Childhood and youth
 
+### Family and early years
+
 {{< gallery
-
 src="https://catland.distin.org/_images/841da9679eb4e5f2f0dddd27f0ea6ba8/8821%20-%206subjects%20cat%20color%3Ablue%20color%3Abrown%20color%3Aorange%20drinking%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedsyear%20napsbury%20postcard%20profile%20signature%20smiling%20sports%20sports%3Abilliards%20tea.png"
-
 preview="https://catland.distin.org/_thumbs/841da9679eb4e5f2f0dddd27f0ea6ba8/thumb.jpg"
-
 alt="Billiards"
-
 caption="Billiards"
-
 >}}
 
 Louis's father, William Wain, came from the family of a Staffordshire silk manufacturer, while William himself worked as a commercial traveller for a drapery firm. After moving to London, he met Julie Boiteux at a local church. She was the daughter of the French painter Louis Antoine Marie Boiteux, who had settled in England. William and Julie married in October 1859, and in August of the following year their first child was born — a boy named Louis after his grandfather. Five daughters followed: Caroline, Josephine, Claire, Felicie, and Marie.
 
-Louis appears to have been a rather sickly child. He was also born with a cleft lip, which may be one reason he later almost always wore a moustache. According to his own recollections, doctors would not allow him to attend school until the age of ten, and as a young child he suffered from recurring nightmares. His relationships with other pupils were not particularly easy either, and Wain later recalled getting into repeated fights with boys who bullied him.
+Louis appears to have been a rather sickly child. He was also born with a cleft lip, which may be one reason he later almost always wore a moustache. According to his own recollections, a doctor gave strict instructions that he should neither be taught nor sent to school before the age of ten.
 
-As he grew older, he became interested in politics, music, art, chemistry, and all sorts of scientific questions, and by his own account he spent a long time unable to decide which attracted him most. For a while, Wain seriously considered a musical career, learned to play the violin, and even wrote an opera that has not survived. Dale remarks that its quality is difficult to judge, since nobody ever agreed to stage it.
+One particularly valuable source for this period of Wain's life is his autobiographical article, **"In the Days of My Youth. Chapters of Autobiography. LXV.—Louis Wain,"** published in *Mainly About People* (M.A.P.) on 9 September 1899, pp. 228–230. I was able to locate the original issue through NewspaperArchive and examine the complete article. Written when Wain was 39, some twenty-five years before his hospitalisation, it provides a remarkably detailed account of his childhood, intellectual interests, early career, and personal experiences.
 
-In the end, Wain chose drawing. He studied at the West London School of Art and later taught there for a time. By then his father had died, leaving Louis responsible for supporting his mother and five unmarried sisters. Teaching did not suit him particularly well: Wain was shy and rather eccentric, while he felt increasingly drawn toward working as an artist. In the summer of 1881, he even briefly left home, determined to make his own way in the world. Wain later described the moment in rather grand terms, claiming that some kind of "other, phantom being" appeared to him, showed him the path ahead, and told him to fight for his goal.
+A biographical article published in *Time & Tide* on 18 December 1925, under the heading "Personalities and Power: Louis Wain," also states that Wain was educated by the Christian Brothers and private tutors. The latter is consistent with Wain's own autobiography, although he does not specifically mention the Christian Brothers. Although this article was published during Wain's lifetime, it contains several identifiable biographical inaccuracies, including the date of his hospitalisation and the year of publication of his famous Christmas illustration. Its other claims should therefore be treated with some caution.
+
+As we will see, some of these recollections are difficult to verify, and others contain identifiable inaccuracies. Nevertheless, the article is especially valuable because it allows us to examine Wain's own account of his experiences before they became the subject of later psychiatric and biographical interpretations.
+
+### Childhood visions and unusual experiences
+
+In his autobiography, Wain describes his early childhood in rather striking terms:
+
+> The days of my childhood were terrifying in the extreme. I seemed to live hundreds of years, and to see thousands of mental pictures of extraordinary complexity, pictures that were so vivid that I can recall many of them in the present day.
+
+The most disturbing of these experiences involved a seemingly endless globe:
+
+> But above all, for years I was haunted, in the streets and at home, by day and night, by a vast globe, which seemed to have endless surface, and I seemed to see myself climbing over and over it, until, from sheer fright I came to myself, and the vision went.
+
+It is worth noting that Wain explicitly describes these experiences as occurring both during the day and at night, rather than simply as recurring nightmares. At the same time, his own terms are "mental pictures" and "visions," and the precise nature of these experiences is difficult to establish retrospectively.
+
+Not all of them were unpleasant. Wain remembered himself as a rather peculiar child, describing his younger self as a "little old man" who was unusually capable of reasoning and who seemed to possess considerable mathematical ability. He claimed that in later years he had tried, with little success, to recover this ability.
+
+At the age of nine, according to what Wain had subsequently been told, he contracted scarlet fever. He believed that the illness had brought about a considerable change in his constitution: he became physically stronger, increasingly combative, and difficult to control.
+
+His relationships with other pupils were not particularly easy either. By the age of twelve, Wain recalled, he had already been involved in several serious school fights and had suffered a broken nose. Other boys subsequently made a habit of targeting his injured nose, which, according to Wain, taught him the art of self-defence.
+
+However, the unusual experiences of his childhood did not disappear altogether. In fact, Wain explicitly addressed their persistence in adulthood:
+
+> The visionising power did not go altogether; in fact, it remains to the present day, but the visions are more the visualising of thought, which I can reduce to practical ghostly visitations at the end of my brush or pencil, and render permanent on paper; for, after all, all human handicraft is just as much a ghostly manifestation and materialisation as is the spirit medium's attempt to materialise without the aid of material substances.
+
+This passage is particularly interesting for our purposes. Wain himself connects his childhood experiences with his artistic imagination, but describes their later form primarily as the visualisation of thought — something he could deliberately translate into a drawing or painting.
+
+He also placed considerable value on the "phantasms and dreams" of his youth, believing that they had opened up new avenues of knowledge and inspired many of his subsequent interests.
+
+Whether some of his childhood experiences could be classified as hallucinations in the modern clinical sense remains an open question. The autobiography does not provide enough information to establish their nature, much less to associate them with the psychiatric illness for which he would eventually be hospitalised.
+
+What we can establish, however, is that Wain was already discussing unusual visual experiences, spiritualist ideas, and their relationship to artistic creation in 1899, long before his admission to a psychiatric hospital.
+
+### Education, music, and scientific interests
+
+As he grew older, Wain became interested in politics, music, art, chemistry, and all sorts of scientific questions, and by his own account he spent a long time unable to decide which attracted him most.
+
+Conventional schooling held little appeal for him. Instead, he spent much of his time visiting museums, docks, workshops, and attending lectures at the old Polytechnic Institution. He was particularly fascinated by machinery and recalled observing various processes of printing, turning, and weaving, as well as visiting Woolwich Arsenal to see industrial machinery in operation.
+
+His interest in technical inventions also began remarkably early. In his autobiography, Wain recalled that he:
+
+> worried myself into fevers over perpetual motion and flying machines, a working clockmaker helping me with many of my schemes for simplifying mechanical contrivances.
+
+This is worth bearing in mind when considering his later involvement in technical inventions and, in particular, the Swiss patent issued in his name in 1913, which we will examine in a subsequent section.
+
+Wain appears to have been much more interested in discovering things independently than in acquiring knowledge through conventional education. As he put it:
+
+> I told myself that I could always keep a library stored away to refer to, and find out what was known, but they could not teach the unknown, and I meant finding out things for myself, in my own way.
+
+His scientific interests extended to rather speculative questions. Among the problems he remembered tackling was the possibility of achieving a balance between attraction and repulsion that would allow the poles of a globe, or a system of several globes, to reverse automatically and continuously. Unfortunately, he did not explain the proposed mechanism in sufficient detail for us to establish what exactly he had in mind.
+
+For a while, Wain seriously considered a musical career, learned to play the violin, and even wrote an opera that has not survived. In his autobiography, he specifically describes it as an opera composed entirely of choruses, quartettes, and duets. Dale remarks that its quality is difficult to judge, since nobody ever agreed to stage it.
+
+Even after deciding to pursue an artistic career, Wain continued to devote considerable attention to music, chemistry, medicine, and the physical sciences. He regarded these activities not as distractions from his art, but as different ways of pursuing his interest in knowledge and discovery.
+
+### Choosing an artistic career
+
+In the end, Wain chose drawing. He studied at the West London School of Art and later taught there for a time. By then his father had died, leaving Louis responsible for supporting his mother and five unmarried sisters.
+
+According to the 1925 article in *Time & Tide*, Wain showed considerable promise as an art student and would even have been awarded a gold medal had he not committed a rather curious breach of artistic technique: using a pocket knife to produce a highlight. Unfortunately, the article provides no further details, and I have been unable to find independent confirmation of this episode.
+
+Teaching did not suit him particularly well: Wain was shy and rather eccentric, while he felt increasingly drawn toward working as an artist. In his own account, he also explains that teaching others did not allow him to acquire knowledge as rapidly as he would have liked.
+
+In the summer of 1881, he even briefly left home, determined to make his own way in the world. Wain later described the moment in rather grand terms:
+
+> The fateful day when the real work of life commenced was when I broke away from home ties to force my way in the world. It seemed almost the prompting of a visionary other being which dangled an insight into knowledge in the skies far ahead, and said: "There is your road, there your goal; now fight for it!"
+
+The wording is worth preserving here. Wain describes the experience as being almost like the prompting of another, visionary being, rather than unequivocally claiming that an external entity appeared and spoke to him.
 
 Wain's autobiographical stories should, however, be treated with some caution. He claimed that as a young man he lived a luxurious social life in Mayfair, mixed with influential people, and could count on their patronage, even though he remained heavily dependent on his mother's money. Dale doubts that this account should be taken too literally: the "powerful and intellectual friends" Wain later remembered remain entirely unidentified.
 
-In any case, money was always short. After leaving home, Wain rented a furnished room, where he collected books and worked on his drawings; after his first professional successes, he returned to the family home. He later claimed that from around the age of twenty he had been taking commissions from small publications and producing work for colour printing, sometimes under different names.
+In any case, money was always short. According to his autobiography, after spending a fortnight offering Christmas card designs to publishers, Wain earned enough money to rent an unfurnished room and purchase a table and chair. His attempt to sleep in the chair over the table lasted only one night, after which he returned to the comfort of his bedroom at the family home while continuing to work in his rented room during the day.
+
+He occasionally still had to rely on his mother's financial assistance, but gradually worked his way towards independence and self-support. He also accumulated hundreds of books, many of them scientific in nature, alongside his artistic materials.
+
+Wain recalled that his first published drawing, depicting bullfinches, had been accepted by the editor of the *Illustrated Sporting and Dramatic News*. However, he claimed to have produced another thirty large and elaborate drawings before managing to secure a second commission from the same editor.
+
+He later claimed that from around the age of twenty he had been taking commissions from small publications and producing work for colour printing, sometimes under different names.
 
 {{< gallery
-
 src="https://catland.distin.org/_images/14d0e20af709bf294f0b5db55be115cd/9117%20-%206subjects%20bike%20bird%20bird%3Aduck%20black_and_white%20book%20cat%20clothes%20clothes%3Ahat%20color%3Ablack%20color%3Awhite%20frightened%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20police%20unhappy.jpg"
-
 preview="https://catland.distin.org/_thumbs/14d0e20af709bf294f0b5db55be115cd/thumb.jpg"
-
 alt="Title unknown"
-
 caption="Title unknown"
-
 >}}
 
-Dale also came across a children's book, *The Children's Tableaux*, published by Ernest Nister in 1895, containing several unsigned cat illustrations that struck him as similar to Wain's early work. He was later contacted by a woman whose older sisters had worked for Nister back in the 1880s. According to her, they used to bring home printed sheets of Louis Wain's drawings, which the children cut out and played with. On this basis, Dale suggested that some of the illustrations in *The Children's Tableaux* may have originated in earlier anonymous work by Wain.
+Dale also came across a children's book, **The Children's Tableaux**, published by Ernest Nister in 1895, containing several unsigned cat illustrations that struck him as similar to Wain's early work. He was later contacted by a woman whose older sisters had worked for Nister back in the 1880s. According to her, they used to bring home printed sheets of Louis Wain's drawings, which the children cut out and played with. On this basis, Dale suggested that some of the illustrations in **The Children's Tableaux** may have originated in earlier anonymous work by Wain.
+
+### Marriage to Emily Richardson
 
 Around the same time, a governess named Emily Richardson came to work in the Wain household. Louis fell in love with her, and the two soon moved together to Hampstead, although the family apparently disapproved of the relationship. The issue was not merely Emily's occupation, but also the fact that she was considerably older than Louis — something we will look at in the next section.
 
 In any case, the couple married on 30 January 1884 at St Mary's Chapel in Hampstead. None of their relatives attended the ceremony; according to Dale, the only witnesses were a woman and the artist Herbert Railton, a close friend of Wain.
+
+Interestingly, in his 1899 autobiography, Wain explicitly states that he married in 1883. The surviving marriage record, however, establishes the date as 30 January 1884. Whether Wain simply misremembered the year or associated their marriage with an earlier stage of their relationship is unclear.
+
+This small discrepancy serves as a useful reminder that even Wain's own autobiographical account, valuable though it is, should not automatically take precedence over contemporary documentary evidence.
 
 ### How old was Emily Richardson?
 
@@ -221,9 +293,21 @@ On the surviving documentary evidence, however, **6 June 1843** is by far the mo
 
 ## And Then Came the First Cat
 
-Soon after the marriage, there was a new addition to the Wain household: a certain Peter, whom the artist would later call his *household god*. As you may have guessed, Peter was a cat — one who would remain Wain's companion for fifteen years. Wain wrote about him with great affection and even claimed that “it is to him that the credit rightly belongs for laying the foundation of my career, developing my early efforts, and finally shaping my work.”
+Around the time of the marriage, there was a new addition to the Wain household: a certain Peter, whom the artist would later call his **household god**. As you may have guessed, Peter was a cat — one who would remain Wain's companion for approximately fifteen years.
 
-This meeting really did prove fateful, although it is still not entirely clear where exactly Peter — a black-and-white cat — had “come from.” Wain's sisters later claimed that the animal had been something like a wedding gift, though Dale doubts that version — enough to recall that none of the newlyweds' relatives attended the wedding at all. There is also a version according to which the artist received the cat as a gift for his twentieth birthday, but that clearly does not fit the chronology: Wain had turned twenty back in 1880. Finally, according to yet another story, Louis and Emily picked up a stray kitten mewing in the rain. In any case, Dale dates Peter's birth to around 1883.
+Interestingly, Peter was not the couple's first pet. In his 1899 autobiography, Wain recalls that they had previously kept a linnet, a small songbird that had grown old with him. Peter joined the household while the bird was still alive, and after its death became what Wain affectionately called "the one and only household god."
+
+Wain attributed much of his professional success to Peter, writing:
+
+> To him properly belongs the foundation of my career, the development of my initial efforts, and the establishing of my work.
+
+This meeting really did prove fateful, although it is still not entirely clear where exactly Peter — a black-and-white cat — had "come from." Wain's sisters later claimed that the animal had been something like a wedding gift, though Dale doubts that version — enough to recall that none of the newlyweds' relatives attended the wedding at all. There is also a version according to which the artist received the cat as a gift for his twentieth birthday, but that clearly does not fit the chronology: Wain had turned twenty back in 1880. Finally, according to yet another story, Louis and Emily picked up a stray kitten mewing in the rain.
+
+Wain himself does not explain how Peter came into their possession, merely stating in his autobiography that the kitten "came to us almost with his first sight of the world." Dale dates Peter's birth to around 1883, and this date is consistent with Wain's own account. On page 230 of the September 1899 issue of *Mainly About People*, the artist gives both Peter's year of birth and the month of his death:
+
+> Born in 1883, Peter lived to the March of 1898, and died in my hands, a baby kitten again, talking and answering me as of old. It was a few minutes lived in the past between us again, with all its memories alive.
+
+These dates therefore come from Wain himself, writing approximately eighteen months after Peter's death. The precise circumstances under which the kitten became part of the household, however, remain uncertain.
 
 {{< gallery
 
@@ -239,9 +323,21 @@ align="left"
 
 >}}
 
-Things at home, however, were far from happy: because of progressing cancer, Emily spent more and more time in bed. Peter was constantly by her side, and Louis later recalled that the presence of the warm, furry companion eased her pain and helped her fall asleep. Dale remarks, however, that “it is curious that he [Louis] seems to show almost no emotion over his wife's suffering: the important figure for him is Peter.”
+Things at home, however, were far from happy: because of progressing cancer, Emily spent more and more time in bed. Peter was constantly by her side, and Louis later recalled that the presence of the warm, furry companion eased her pain and helped her fall asleep. Dale remarks, however, that “it is curious that he (Louis) seems to show almost no emotion over his wife's suffering: the important figure for him is Peter.”
 
-Personally, I find that claim rather debatable, although it is true that Wain builds his account of his wife's difficult fate around Peter. To amuse Emily, Wain began teaching the cat tricks and drawing him in all sorts of situations. Louis often worked while sitting beside his sick wife's bed, and the cat proved to be an excellent “model.” Emily advised her husband to show these sketches to publishers, but he believed no one would be interested.
+Personally, I find that claim rather debatable, although it is true that Wain builds much of his account of his wife's difficult fate around Peter. His 1899 autobiography, however, suggests that he was deeply concerned about Emily's condition and, in his own rather peculiar way, actively sought a means of helping her. On page 230 of *Mainly About People*, Wain writes:
+
+> In the struggle against death, I had thought out many schemes, and always lived in hope of being able to discover a remedy in time. Virchow, Walsh, Marsden, and others, I read and re-read, seeking for light, and hoped on. But nothing came of it all.
+
+Apparently, Wain had been studying medical literature in the hope of finding a remedy himself. Perhaps even more interestingly, his observations of Peter's soothing effect on Emily led him to formulate an electrical hypothesis:
+
+> Salt seemed to have a soothing action on the system, but I speculated greatly upon an electrical hypothesis and theorised thusly: “Peter is a small electrical battery, my wife a larger one, the larger one attracts electricity from the smaller one; the passage of the fluid from one body to the other generating heat.” Whether this electricity was positive or negative I worked out in very many ways.
+
+Whatever the scientific merits of this hypothesis, it seems to me that these passages are rather difficult to reconcile with the suggestion that Wain was largely indifferent to his wife's suffering. His response to her illness appears to have involved something we have already encountered in his account of his youth: a desire to investigate things independently and to find solutions through his own reasoning, however unconventional.
+
+It is also worth bearing this passage in mind when considering Wain's later fascination with electricity. If his recollections are accurate, he was already attempting to explain the interaction between living organisms in electrical terms in the mid-1880s. At the very least, we have documentary evidence that he was publicly discussing such ideas in 1899, twenty-five years before his hospitalisation.
+
+To amuse Emily, Wain began teaching the cat tricks and drawing him in all sorts of situations. Louis often worked while sitting beside his sick wife's bed, and the cat proved to be an excellent “model.” Emily advised her husband to show these sketches to publishers, but he believed no one would be interested.
 
 {{< gallery
 src="https://catland.distin.org/_images/04a28f2f869e1a5b9f811cbae17da542/2401%20-%20black_and_white%20caption%20crab%20fish%20lobster%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20octopus%20profile%20realistic%20signature.jpg"
@@ -282,6 +378,34 @@ caption="Our Cats, a Domestic History"
 
 According to Praga, however, Wain's favourite subjects of conversation were not cats at all, but various mystical and "psychic" phenomena. That interest in mysticism was hardly unusual for the period in itself. Arthur Conan Doyle, for example, was already taking a serious interest in paranormal research in the 1890s and joined the Society for Psychical Research in 1893. In any case, it is striking that a man already inseparably associated with cats in the public imagination apparently spoke very little about them in ordinary conversation.
 
+### A portrait of Wain in 1899
+
+Interestingly, Praga's recollections are consistent with a much earlier description of the artist. The September 1899 issue of *Mainly About People*, containing Wain's autobiography that we have already discussed, also features an editorial introduction entitled "Mr. Louis Wain." Its author, who appears to have known Wain personally, offers a rather fascinating portrait of the man behind the famous cat illustrations.
+
+The writer describes Wain as naturally serious, sad, and even melancholic, yet endowed with a "will of iron" that allowed him to find happiness in his numerous interests and bring happiness to others through his art.
+
+His description of Wain's manner of speaking is particularly interesting:
+
+> He speaks rapidly, in a very low tone, and with few inflexions of voice. His face is as impassive as when, a moment before, he was silent. Strangest of all, he never smiles, nor, however animated he may become, does his face light up as he warms to a congenial theme.
+
+Despite this rather unusual manner, Wain evidently made a considerable impression as a conversationalist:
+
+> Whether he speaks to you of painting, of sport, of music, of fencing and boxing, of the animal kingdom, or that unseen world about which his reasonings are so original, so imaginative, and so reverent, you say to yourself, "Here is a man who thinks his own thoughts, a man who is determined to live every moment of his life so that he and others may be the wiser and the better for it."
+
+Here, then, we have another contemporary account of Wain's fascination with what the writer calls the "unseen world." Far from presenting this interest as something alarming or pathological, the author treats it as one of the many subjects on which Wain could offer original and imaginative observations.
+
+The writer does, however, describe Wain as a "neuropath," devoting an entire subsection to this aspect of his personality:
+
+> He is—I trust he will not be angry with me for saying it, but his own most vivid account of his childhood sufficiently shows it—he is a neuropath; a keen sufferer at times from a finely and highly strung nervous temperament.
+
+It is important not to read too much into this terminology. The writer was offering a personal characterisation rather than reporting a medical diagnosis. Indeed, he explicitly objects to the idea that a sensitive nervous temperament necessarily produces morbid art, citing Charles Dickens and Julius Caesar as examples of other "neuropaths" whose lives and achievements could hardly be described as morbid.
+
+The introduction concludes on a remarkably optimistic note. Its author believed that Wain possessed considerable literary talent and might eventually achieve a reputation as a writer equal to that which he had already established as an artist. He also hinted that Wain was pursuing other projects known only to his immediate circle of friends, though he did not disclose their nature.
+
+This portrait is particularly valuable because it was published when Wain was at a successful stage of his professional career, some twenty-five years before his hospitalisation. We encounter a somewhat unconventional, melancholic, intellectually curious man with a remarkably broad range of interests. His unusual mannerisms and mystical preoccupations were already noticeable to his contemporaries, but they were not necessarily regarded by them as manifestations of mental illness.
+
+### Wain cat
+
 By around 1890, the unmistakable "Wain cat" we recognize today had begun to take shape. The animals were becoming less like ordinary cats and more like human beings in feline form. Wain himself gave a rather interesting explanation of his method. At times he would take a sketchbook to a restaurant or some other crowded place, observe the people around him, and draw their poses and facial expressions while immediately imagining them as cats. According to Wain, he considered sketches of this kind his best humorous work. Dale likewise places the birth of the recognizable "Louis Wain cat" at around 1890.
 
 That same year, Wain was elected president of the National Cat Club, succeeding Harrison Weir, one of the founders of Britain's pedigree cat movement. It is interesting that Wain's rapid rise in popularity coincided with a period in which cats themselves were becoming increasingly fashionable as household pets. Of course, it would be far too simple to attribute that change to Wain alone: attitudes toward cats had already begun to shift before his rise to fame and were part of a much broader social trend.
@@ -320,6 +444,12 @@ Alongside these perfectly sensible recommendations, however, there are some far 
 Louis's views on the transformation of the cat from a useful mouser into a genuine household companion are particularly interesting. He believed that men had historically regarded cats mainly as a convenient means of controlling rodents, while women deserved most of the credit for raising their status in the home. Their patience and care, he argued, had "saved the cat from savagery" and ultimately secured it a permanent place in human households. Wain may have been drawing here, at least in part, on the traditional idea of the woman as the keeper of the home.
 
 At times, Wain's "cat science" took some rather strange forms. He speculated about the inheritance of temperament and coat colour, believed the feline brain to be especially vulnerable to powerful impressions, and claimed that a sudden change of surroundings could cause such severe stress that a cat might stop eating and even die. There is indeed a grain of truth in this: severe stress can cause cats to lose their appetite, and prolonged fasting can be dangerous for them. But Wain would then drift back into much shakier physiology, claiming that an intense fright could literally "paralyse its brain."
+
+Wain's interest in cats was not limited to questions of physiology, intelligence, and behaviour. He also considered the rather more philosophical question of whether animals might receive some reward in an afterlife. In the closing lines of his 1899 autobiography, he writes:
+
+> One would like to think that all living animals have their little bit of real happiness in a hereafter before their final effacement, as a reward for the trials and troubles they undergo in life while subject to the dominion of man. I cannot myself imagine or bring myself to believe that they have souls, which would mean an eternal hereafter, but I should like to hope for a reward for them, especially for my "Peter." It would seem justice that it should be so.
+
+Interestingly, despite his fascination with spiritualism and various mystical phenomena, Wain was reluctant to accept the idea that animals possessed immortal souls. His hope for some form of reward for them seems to have stemmed less from religious conviction than from a personal sense of justice and sympathy for creatures whose lives depended so heavily on human beings.
 
 Still, Dale notes that Wain's popularisation of cats probably did the animals far more good than harm.
 
@@ -369,27 +499,57 @@ Today, of course, all of this sounds thoroughly fantastical. But for our purpose
 
 His ideas did not remain purely theoretical. From time to time, Wain genuinely tried to invent things. Dale found three patent applications under his name in *The Illustrated Official Journal (Patents)* — for something called the *Steady Cycle* in 1894, a "new attachment for bicycles" in 1895, and a rangefinder in 1915. All three applications were later abandoned, and Dale was unable to find further details about the inventions themselves. The biographer is rather sceptical about Wain's engineering abilities and suspects that he was more likely to file applications in bursts of enthusiasm than to develop devices with serious plans for production.
 
-## Letters and recollections
+## Letters, literary work, and recollections
 
-Wain was also quite fond of writing to newspapers, especially when he believed he had identified some kind of social problem. One of the most curious examples appeared in the *Morning Post* on 15 October 1902 under the rather ominous title *The Doomed Empire*. His argument begins with free trade, then jumps to the King, poor nutrition, the structure of the feline brain, and tactics used in the Boer War, before returning to all of these subjects as part of an explanation of how the British Empire might be saved from destruction.
+### Letters to newspapers
+
+Wain was also quite fond of writing to newspapers, especially when he believed he had identified some kind of social problem. One of the most curious examples appeared in the **Morning Post** on 15 October 1902 under the rather ominous title **The Doomed Empire**. His argument begins with free trade, then jumps to the King, poor nutrition, the structure of the feline brain, and tactics used in the Boer War, before returning to all of these subjects as part of an explanation of how the British Empire might be saved from destruction.
 
 Not all of Wain's letters were quite so strange, however. In 1905, for example, he joined a newspaper debate surrounding Battersea Dogs' Home. Wain agreed with complaints about the conditions in which the animals were being kept, but immediately expanded the issue to the state of London's streets in general: in his view, dirt contributed to the spread of disease among dogs, and the city authorities should establish a regular service for cleaning and disinfecting the streets. This was fairly typical of him: he would start with a specific problem, quickly move on to a much larger theory, and almost immediately propose some kind of system or organization that ought to be created to fix it.
 
+### Animal welfare and charitable activities
+
+Wain's concern for animal welfare was not limited to writing letters to newspapers or offering advice to cat owners. The biographical article published in *Time & Tide* on 18 December 1925 provides some interesting details about his involvement in various charitable organizations.
+
+According to the article, Wain had been a member of the Grand Council of Our Dumb Friends' League from 1896 onwards. He was also a member of Receiving Shelters for Stray Animals and an active member of the National Antivivisection Society. Homes and shelters for abandoned and starving cats received his wholehearted support, and, as we have already seen, he frequently used his artistic talent to raise money for such causes.
+
+The author even remarks that Wain's involvement in feline affairs extended to London's cats-meat men — street vendors who sold meat intended for feeding domestic animals.
+
+It is somewhat ironic that a man who devoted a considerable part of his working life to helping others would eventually find himself dependent on a charitable campaign organized on his own behalf.
+
+### Wain as a writer
+
 {{< gallery
-
 src="https://catland.distin.org/_images/0ad02cea0087314397f1affddaf14413/8793%20-%203subjects%20book%20book%3Asomebodys_pussies%20cat%20cat%3Atabby%20color%3Agrey%20color%3Aorange%20meta%3Afeatured%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20outdoors%20sign%20signature%20smiling%20surreal%20tongue_out.jpg"
-
 preview="https://catland.distin.org/_thumbs/0ad02cea0087314397f1affddaf14413/thumb.jpg"
-
 alt="Milk and Saucer Land"
-
 caption="Milk and Saucer Land"
-
 align="left"
-
 >}}
 
-The recollections of Collingwood Ingram are particularly interesting. Ingram, who would later become a well-known ornithologist, spent a great deal of time walking with Wain in Westgate-on-Sea when he was young. Dale interviewed him personally, and Ingram remembered Louis as an extremely likeable but extraordinarily eccentric man. According to him, Wain was an excellent improviser at the piano, although he played strange, nervous melodies in a manner Ingram described as *agitato*. At other times, he would just as suddenly launch into completely wild improvised dances.
+As we have already seen, the author of the editorial introduction to Wain's 1899 autobiography believed that the artist possessed considerable literary talent and might eventually achieve as much fame as a writer as he had already achieved as an artist. Interestingly, some twenty-six years later, the author of the article in *Time & Tide* expressed much the same opinion:
+
+> The popularity of Louis Wain as an artist has obscured his merits as an author. His literary work is distinguished by rare originality and power of description.
+
+Quite unexpectedly, Wain appears to have been interested not only in humorous stories about animals but also in considerably darker literary subjects. The author of the article singles out a story entitled **The Devil's Dip**, in which a mariner struggles against fate aboard a derelict barque. According to the writer, the intensity of its descriptions and its atmosphere of horror approached those of Edgar Allan Poe's work.
+
+The article even quotes a passage in which the unfortunate mariner, having already endured an agonising struggle, is confronted by an enormous wave beneath whose crest appear two sharp eyes and an array of ugly, grinning teeth.
+
+The mystical and psychological aspects of Wain's literary work also reminded the author of another well-known writer of supernatural fiction:
+
+> The psychic nature of Louis Wain's literary work suggests a comparison with Algernon Blackwood.
+
+This is particularly interesting in light of what we already know about Wain's fascination with the sea, his childhood visions, his interest in spiritualism, and his frequent discussions of the "unseen world." His literary work seems to have provided him with another means of exploring subjects that interested him personally but were not necessarily compatible with his commercial reputation as a painter of amusing cats.
+
+The author concludes this discussion with an intriguing remark:
+
+> Louis Wain's literary works probe the deeper recesses of his nature. From among the pile of unpublished manuscripts lying in his study, a masterpiece may yet be disinterred.
+
+Unfortunately, I have not established what became of these unpublished manuscripts or how much of Wain's literary work of this kind has survived. It would certainly be interesting to examine these stories alongside his autobiographical writings and artwork.
+
+### Collingwood Ingram's recollections
+
+The recollections of Collingwood Ingram are particularly interesting. Ingram, who would later become a well-known ornithologist, spent a great deal of time walking with Wain in Westgate-on-Sea when he was young. Dale interviewed him personally, and Ingram remembered Louis as an extremely likeable but extraordinarily eccentric man. According to him, Wain was an excellent improviser at the piano, although he played strange, nervous melodies in a manner Ingram described as **agitato**. At other times, he would just as suddenly launch into completely wild improvised dances.
 
 Another side of Wain emerged during their walks. He liked to ask Ingram a riddle about the connection between oatmeal and an adder, and whenever Ingram gave up, Wain would triumphantly celebrate his victory — but never reveal the answer. Ingram had good reason to suspect that no answer existed in the first place. Wain also regularly pointed out sea serpents that he claimed to see offshore. Ingram saw only flocks of black sea ducks flying low over the waves, which from a distance really could create the impression of a long moving body. He could never convince Louis of this, however: according to Ingram, Wain genuinely believed that he was seeing sea monsters.
 
@@ -397,13 +557,23 @@ There is also a later recollection. Around 1922, Wain visited Ingram after givin
 
 Despite all this, Ingram remembered his friend with obvious affection. He described him as a man balanced on a thin line between genius and madness, but added: “He was a genius.” “I was very fond of Louis, and it grieved me to hear how his life ended, although the ending itself did not surprise me in the least,” Ingram concluded.
 
-In general, people who knew Wain described him as a rather unusual man long before he was hospitalized. Around 1898, *Punch* editor F. C. Burnand recalled that on first meeting him he was struck by the “deep sadness” of Wain's motionless face, which almost never smiled; Wain spoke quickly, quietly, and with very little intonation. His manner changed dramatically, however, as soon as the conversation turned to something that interested him. Painting, sport, boxing, fencing, or the “unseen world” transformed him, in Burnand's words, into a man of remarkable originality and imagination. At the age of 38, Wain seemed so versatile to him that Burnand believed the artist could have achieved as much fame in literature as he already had in art.
+### Eccentricity and the recollections of contemporaries
+
+In general, people who knew Wain described him as a rather unusual man long before he was hospitalised. We have already encountered a particularly detailed example of this in the editorial introduction to his autobiography published in *Mainly About People* on 9 September 1899. The author's description of Wain's almost motionless, unsmiling face, his quiet and rapid speech, his melancholy disposition, and his remarkably broad intellectual interests provides a useful point of comparison with Ingram's later recollections.
+
+There is, however, an important difference between these accounts. The author writing in 1899 was describing a successful artist and an intellectually stimulating conversationalist, whereas Ingram gave his recollections decades later, already knowing what had eventually happened to his friend.
+
+This does not invalidate Ingram's testimony, but it is worth bearing in mind when examining retrospective descriptions of Wain's eccentricities. Once a person's later psychiatric illness is known, earlier peculiarities can easily acquire a significance that they did not necessarily possess at the time.
+
+### Mental illness in the Wain family
 
 Despite Louis's success, the Wain family was constantly short of money. Their lives were also overshadowed by the fact that his sister Marie began to suffer from a serious mental disorder. By 1901, her condition had deteriorated to the point that the family was forced to place her in the East Kent County Lunatic Asylum at Chartham. Marie died there in 1913 without ever leaving the institution.
 
 At least, that is the account given by Dale, and I tried to verify it by contacting the Kent Archives. Judging by the archivist's response, the story may well be supported by surviving records: the `MH/T3` collection contains a female casebook for 1900–1901 (`MH/T3/Mc12`), as well as later casebooks and death registers covering the relevant period. The records themselves have not been digitized, however, and can only be consulted in the reading room or through the archive's paid research and copying service. So for now, I cannot claim to have personally verified Marie's individual record. Any sufficiently curious reader who wants to take this particular branch of the investigation further can contact the Kent Archives and request a search of the relevant volumes.
 
-## A note on his drawing technique
+While the history of Marie's illness is certainly relevant to our investigation, without access to her medical records it would be premature to speculate about the precise nature of her condition or its possible relationship to the illness for which Louis would later be hospitalised.
+
+## Drawing technique and artistic reputation
 
 {{< gallery
 
@@ -420,6 +590,14 @@ At least, that is the account given by Dale, and I tried to verify it by contact
 >}}
 
 Wain drew with astonishing speed. According to Collingwood Ingram, he could sketch one of his characteristic cat faces in about 45 seconds. He did not use this talent purely for entertainment: Wain gave public "lightning sketching" performances at schools, dances, and charity events, with the proceeds often going to cat shelters, the Red Cross, and soldiers during the First World War. In 1915, for example, he took part in the charity exhibition *Christmas in Wartime* at the Royal Albert Hall, where his drawings were auctioned in aid of wartime charities.
+
+The biographical article published in *Time & Tide* on 18 December 1925 describes Wain as an untiring worker who produced some six hundred sketches a year. The author also recalls that at cat shows Wain would sketch the prize winners and other exhibits with astonishing speed, sell the resulting drawings, and devote the proceeds to animal welfare.
+
+Interestingly, the same article offers a rather perceptive assessment of Wain's artistic talent, treating his drawings not merely as amusing pictures of cats but as genuine social satire:
+
+> Louis Wain's feline caricatures of social life are as poignant a satire on society as the novels of Thackeray. He knew his feline, and he knew his human; with unique genius he transmits the emotions of the one into the expression of the other without loss of identity.
+
+The author particularly singles out **The Harrogate Cure**, a caricature depicting the behaviour of visitors to a spa during a musical recital, as an example of Wain's subtlety in conveying human expressions. It is worth remembering that, although his work is often associated with children's literature, much of its humour relies on careful observation of adult society, its habits, prejudices, and pretensions.
 
 Equally curious is the fact that Wain appears to have been highly proficient with both hands. He usually drew with his left, but could switch to his right when the left became tired, and sometimes even produced two different pictures at the same time, one with each hand. Some witnesses claimed that he drew with his left hand but signed his work with his right; Wain could also write in mirror writing.
 
@@ -443,6 +621,13 @@ caption="The judge always has his own way"
 At the same time, America itself was far from entirely to Wain's liking. In his letters he wrote rather sharply about New York: he was irritated by social inequality, the hard lives of poor immigrants, the cult of money, and what he saw as a lack of tolerance toward foreigners. At times the American press presented these views in an even more caricatured form than Wain's own words justified, and Dale has to sort out the confusion that grew around one such newspaper retelling.
 
 ### Louis Wain as an inventor: the Swiss patent of 1913
+
+{{< gallery
+src="/img/wain_lamp.png"
+preview="img/wain_lamp.png"
+alt="Principal lamp scheme (patent)"
+caption="Principal lamp scheme (patent)"
+>}}
 
 Toward the end of the trip, Wain's love of the "physical sciences" reportedly got him into trouble once again. According to a story recounted by Dale, he met a man who promised to create some marvelous lamp that would work without oil and revolutionize the market. Wain believed the inventor and supposedly invested his savings in the failed scheme. Dale, however, was unable to confirm the story with confidence.
 
@@ -480,7 +665,19 @@ There is some confusion about the number of models. Dale writes of nine designs,
 
 Dale describes the figurines without much enthusiasm and suspects that Wain deliberately made them as provocative and absurd as possible in order to attract attention. For our purposes, however, they are interesting for another reason: well before the First World War, Wain was already quite consciously experimenting with unusual, distorted, and "futuristic" cat images. So the strangeness of his later work does not by itself give us any convenient scale of the artist's mental condition.
 
-In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. Dale, however, treats the story with caution: he was unable to identify the ship or find convincing confirmation that the episode really happened. I was unable to confirm it either.
+In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. Dale, however, treats the story with caution: he was unable to identify the ship or find convincing confirmation that the episode really happened.
+
+I was able to locate an early account of this supposed incident in the 18 December 1925 issue of *Time & Tide*, in a biographical article entitled "Personalities and Power: Louis Wain." The relevant passage reads as follows:
+
+> A cargo of futurist china cats designed by the artist for various firms and manufactured abroad was torpedoed.
+
+Interestingly, the original wording is considerably less specific than some of the later retellings. The author mentions neither the name of the vessel nor the date of the incident, its destination, or the nationality of the submarine. There is no explicit mention of America, either. The article does, however, state that the figurines had been designed for various firms and manufactured abroad.
+
+Thus, we can establish that the story was already circulating in December 1925, during the campaign to raise funds for Wain, rather than being an invention of his later biographers. Whether it originated during that campaign or had been circulating earlier remains unclear.
+
+There are, however, good reasons to treat this particular source with caution. The same article incorrectly dates Wain's admission to a psychiatric hospital to 1923 and the publication of his famous Christmas cat illustration to 1883 rather than 1886. It also contains several other inaccuracies concerning his family and marriage.
+
+Unfortunately, while the discovery of this article allows us to trace the story back to at least 1925, it brings us no closer to identifying the vessel or independently establishing whether the incident actually occurred.
 
 ## Head injury
 
@@ -510,6 +707,14 @@ After leaving the hospital, Wain was advised to rest for at least six months; ot
 
 Far more significant than a single injury was the general course of Wain's life during the war years. Westgate, where the family had lived for a long time, became increasingly uneasy as the war continued; demand for Wain's drawings fell sharply, paper was scarce, and trips to London became too expensive. In 1915, he still managed to file a patent application for his "Rangefinder", but that did little to improve the overall situation. By the end of 1916, the Wains decided to leave Westgate: the artist's health was not improving, money was short, and a considerable amount of his time was being consumed by endless attempts to settle debts and reassure creditors.
 
+Some interesting details of Wain's financial troubles can also be found in the previously mentioned biographical article published in *Time & Tide* on 18 December 1925:
+
+> On the outbreak of war the closing down of a company in which the whole of his savings were invested, left Wain a ruined man. At the very time he was called upon to adapt himself to changed conditions of life, a cinema contract which would have tided him over his difficulties fell through owing to an accident on an omnibus, which caused severe concussion.
+
+Unfortunately, the author identifies neither the company in which Wain had invested his money nor the parties involved in the cinema project. It is tempting to connect the former episode with the Swiss oil burner patent discussed earlier and Dale's account of Wain's unfortunate investment in an American inventor's scheme, but there is currently no documentary evidence linking these events.
+
+As for the cinema contract, this detail is particularly interesting in light of Wain's subsequent experiments with animation. If the author's account is accurate, an opportunity to work in the film industry had already presented itself to Wain in 1914.
+
 {{< gallery
 
 src="https://catland.distin.org/_images/19d5bc7b52085b9f6ee22590ca26c2e4/4122%20-%201subject%20cat%20cat%3Atabby%20color%3Agrey%20flower%20insect%20insect%3Abutterfly%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20outdoors%20realistic%20signature%20smiling.jpg"
@@ -525,6 +730,14 @@ caption="Watching the Butterfly"
 Money problems became a constant part of Wain's life during these years. Dale gives several recollections from people whose relatives had dealings with the artist. One official received a drawing from him as a kind of "peace offering" because Wain was unable to pay a bill. On another occasion, Wain paid his dentist by cheque and then immediately asked to borrow enough money for the journey home.
 
 Particularly revealing is the story told by the head of a publishing company. Wain once came to see him the day after receiving a cheque for around £100 and asked to borrow five shillings. To put the absurdity of the situation into perspective, average weekly earnings in Britain around 1915 were roughly £1.2. In other words, £100 represented about a year and a half of average wages, while five shillings amounted to just £0.25. These recollections do not explain where the money disappeared so quickly, but they do make it clear how badly Wain managed his finances and how difficult the situation had become for the family he was still supporting.
+
+The same article in *Time & Tide*, however, offers some insight into where the artist's earnings may have gone. Its author compares Wain to Wellwyn, a character in John Galsworthy's play **The Pigeon**, whose generosity was "simply immoral" and whose pockets were "one enormous hole." The writer goes on to explain:
+
+> The stream of nondescript callers at the Wain's house on Sunday morning—when the artist was usually at home—helped to drain the family resources. With the great-hearted benevolence of Louis Wain, to lend, was to give. Should he be waylaid with the payment in his pocket for work which had occupied several weeks, the recital of a piteous tale would cause the money to change hands.
+
+At the same time, according to the same author, Wain was remarkably moderate in his personal habits: he did not smoke, was practically a teetotaller, rarely indulged in anything more than a glass of wine, and did not hesitate to ask for a glass of milk at public dinners. A considerable proportion of his earnings, the article claims, also went towards alleviating the suffering of animals.
+
+Of course, we should bear in mind that the article was written during the fundraising campaign for Wain, and its author was clearly trying to elicit sympathy from readers. Nevertheless, this portrait is broadly consistent with the numerous recollections of Wain's character collected by Dale. Perhaps the problem was not merely his lack of business sense, but also his apparent inability to turn away people who approached him for help.
 
 Almost everyone who recalled incidents like these, however, spoke of Wain without irritation. Quite the opposite: the same tone appears repeatedly in Dale's account. People tended to see him as a victim of circumstances, sympathised with him sincerely, and tried to help. The contrast is rather strange — a man whose drawings were known to an enormous audience was sometimes literally paying his bills in cats and borrowing money for the journey back to London.
 
