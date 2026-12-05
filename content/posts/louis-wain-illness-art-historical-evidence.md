@@ -651,6 +651,8 @@ Whether this patent was connected to the American inventor mentioned by Dale rem
 
 ### The futuristic cats
 
+#### Design and production
+
 After returning to England, Wain continued to work a great deal, though not without difficulties. In 1914 he embarked on another rather unusual project: a series of ceramic figurines that he called "futurist cats". They were deliberately grotesque, brightly colored, and partly stylized after cubism, futurism, and Egyptian art; some also functioned as vases or curious good-luck charms.
 
 {{< gallery
@@ -661,13 +663,54 @@ caption="Ceramic cat figurine"
 align="left"
 >}}
 
-There is some confusion about the number of models. Dale writes of nine designs, and old auction catalogs also usually speak of a group of nine produced models. [However, a later study of registration records suggests](https://www.tennants.co.uk/discover/news-insights/louis-wain-his-lucky-mascots/) that Max Emanuel registered a total of nineteen designs in May and June 1914 — mostly cats, but also two pigs and a dog. How widely they were actually produced, and how successfully they sold, is much harder to say.
+There is some confusion about the number of models. Dale writes of nine designs, and old auction catalogs also usually speak of a group of nine produced models. [However, a later study of registration records suggests](https://www.tennants.co.uk/discover/news-insights/louis-wain-his-lucky-mascots/) that Max Emanuel registered a total of nineteen designs in May and June 1914 — mostly cats, but also two pigs and a dog.
+
+Research carried out by the [Catland project](https://beta.distin.org/) suggests that there were ten large and ten small designs overall. The discrepancy may reflect the distinction between registered designs and models that actually went into production, although the exact relationship between these figures remains unclear.
+
+The manufacturing history of the figurines also appears to have been considerably more complicated than Dale's account might suggest. Based on surviving examples, factory marks, and contemporary advertisements, the Catland researchers distinguish four principal production groups:
+
+- An English production run of both large and small figurines in 1914, manufactured by a studio whose identity has not yet been established.
+- A separate production run of large figurines by Imperial Amphora in Austria in 1914, on behalf of Max Emanuel.
+- A group of smaller figurines apparently manufactured around 1914 by Mosanic Bavaria, a German factory belonging to Max Emanuel.
+- A post-war production run of large figurines by Amphora in Czechoslovakia, dated approximately to 1919–1922.
+
+Interestingly, some of the post-war figurines were apparently rebranded as "Felix" cats, presumably in an attempt to capitalize on the growing popularity of Felix the Cat. Whether Wain himself received any financial benefit from this later production remains unknown.
+
+The original figurines were sometimes decorated with paper stickers in the shape of lucky horseshoes, bearing individual names and amusing slogans. A [1914 advertisement for John Walsh's department store](https://beta.distin.org/article/view/113) also indicates that the large models were available in six different colors. In other words, this was a fairly elaborate commercial venture, with multiple manufacturers, different sizes and color schemes, distinctive branding, and public appearances by the artist himself.
 
 Dale describes the figurines without much enthusiasm and suspects that Wain deliberately made them as provocative and absurd as possible in order to attract attention. For our purposes, however, they are interesting for another reason: well before the First World War, Wain was already quite consciously experimenting with unusual, distorted, and "futuristic" cat images. So the strangeness of his later work does not by itself give us any convenient scale of the artist's mental condition.
 
+#### Commercial distribution
+
+Although the outbreak of the First World War is often presented as having effectively put an end to Wain's ceramic venture, contemporary advertisements suggest a somewhat more complicated picture.
+
+For example, an advertisement published in the American newspaper [Cleveland Leader on 6 June 1915](https://beta.distin.org/article/view/180) offered Wain's creations under the heading "Good Luck Flower Vases":
+
+> Weird effects in the Futurist style designed by Louis Wain. Their charm lies largely in their unusualness and vivid colorings.
+>
+> Filled with appropriate flowers, they make most acceptable Gifts and lend themselves to unusual table decorations.
+
+The figurines were advertised by the Jones Russell Company in Cleveland, Ohio, at one dollar each. Rather than presenting them as works of art or collectors' items, the retailer emphasized their practical use as decorative flower vases.
+
+An even more interesting advertisement appeared in the New Zealand newspaper [Wellington Dominion on 31 October 1916](https://beta.distin.org/article/view/179), more than two years after the outbreak of the war. The Wellington department store Kirkcaldie & Stains announced a special display of Wain's ceramics in its china department:
+
+> In our China Department we are making a unique display of the popular Lucky Cats—each one is signed by the well-known ceramic artist, Louis Wain. These good luck mascots for the home are in grand variety—Mystic Cats, Master Cats, Maul-tease Cats; Futurist Cats; Good-luck Cats; Mascot Cats, Purrsian Cats; Sphinx Cats.
+
+The advertisement also reproduces the rather amusing slogan associated with the Master Cat:
+
+> Buck up—don't mope! There will be plenty of luck in the house while I am in it.
+
+Thus, we can establish that Wain's ceramic designs were offered for sale not only in Britain but also in the United States and as far away as New Zealand during the war itself.
+
+Of course, these advertisements tell us nothing about actual sales figures or the amount of money Wain received from the venture. Nor does the availability of the figurines in 1915 and 1916 necessarily mean that they were still being manufactured at that point: retailers could have been selling stock acquired earlier.
+
+Nevertheless, the surviving evidence suggests that the commercial distribution of Wain's ceramics was considerably more extensive than one might assume from reading some of his biographies.
+
+#### The mystery of the torpedoed cats
+
 In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. Dale, however, treats the story with caution: he was unable to identify the ship or find convincing confirmation that the episode really happened.
 
-I was able to locate an early account of this supposed incident in the 18 December 1925 issue of *Time & Tide*, in a biographical article entitled "Personalities and Power: Louis Wain." The relevant passage reads as follows:
+I was able to locate an early account of this supposed incident in the 18 December 1925 issue of **Time & Tide**, in a biographical article entitled ["Personalities and Power: Louis Wain"](https://beta.distin.org/article/view/112). The relevant passage reads as follows:
 
 > A cargo of futurist china cats designed by the artist for various firms and manufactured abroad was torpedoed.
 
@@ -677,7 +720,37 @@ Thus, we can establish that the story was already circulating in December 1925, 
 
 There are, however, good reasons to treat this particular source with caution. The same article incorrectly dates Wain's admission to a psychiatric hospital to 1923 and the publication of his famous Christmas cat illustration to 1883 rather than 1886. It also contains several other inaccuracies concerning his family and marriage.
 
-Unfortunately, while the discovery of this article allows us to trace the story back to at least 1925, it brings us no closer to identifying the vessel or independently establishing whether the incident actually occurred.
+Thanks to the Catland researchers, I subsequently came across another, considerably more interesting account of the incident. It appeared in the **Daily Express** on 18 May 1931, in an article entitled ["Sisters' Fight to Save Famous Artist's Home"](https://beta.distin.org/article/view/173).
+
+The journalist had personally visited the Wain family home in Brondesbury and interviewed Claire Wain about her brother's career, illness, and financial difficulties. While describing the collection of some three hundred cat figurines kept in the house, the journalist writes:
+
+> Louis stood to make a new fortune out of futurist cats just before the war broke out, but the ship carrying his models to England for them to be put on the market, was torpedoed by the Germans.
+
+Now, this is where the story becomes particularly interesting. According to this account, the ship was carrying Wain's models **to England, not to America**.
+
+This version would be consistent with what we know about the manufacture of the figurines outside Britain, particularly in Austria and Germany. The wording is still somewhat ambiguous, however: it is not entirely clear whether the "models" were finished ceramic figurines, samples, or something else.
+
+Given the circumstances in which the article was written, it seems reasonable to suppose that the information came from Claire or another member of the Wain family, although the passage itself is not presented as a direct quotation.
+
+We therefore have at least three versions of the story:
+
+| Detail | Time & Tide, 1925 | Daily Express, 1931 | Common later account |
+|---|---|---|---|
+| Cargo | Futurist china cats manufactured abroad | Wain's models | A shipment of ceramic figurines |
+| Destination | Not specified | England | America |
+| Responsibility | Not specified | The Germans | A German submarine |
+| Name of the vessel | Not specified | Not specified | Unknown |
+| Exact date | Not specified | Not specified | Usually associated with 1914 |
+
+The discrepancy concerning the destination is especially significant. If the 1931 account accurately reflects the family's recollection of the incident, then searching exclusively for a ship bound for America might mean looking in entirely the wrong direction.
+
+At the same time, the two early newspaper accounts should not necessarily be regarded as independent corroboration of the event. Both may ultimately derive from the same story circulated by Wain's family or the organizers of the fundraising campaign.
+
+The American and New Zealand advertisements discussed above add another dimension to the mystery. They demonstrate that, whatever happened to the allegedly torpedoed cargo, Wain's figurines continued to be offered for sale internationally during the war. This does not rule out the loss of a separate shipment bound for America, nor does it establish that the ceramic venture was financially successful. It does, however, make it difficult to accept an overly simplistic account in which the destruction of a single cargo immediately brought the entire enterprise to an end.
+
+Unfortunately, despite these additional discoveries, I have still been unable to identify the vessel or locate independent shipping records confirming the loss of Wain's ceramics. It also remains unclear how the American destination entered the later versions of the story, whether it resulted from a misunderstanding of the original account, or whether the different accounts refer to separate incidents.
+
+For now, the mystery of the torpedoed cats remains unresolved.
 
 ## Head injury
 
