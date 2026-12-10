@@ -18,6 +18,10 @@ R[x]
 
 То есть про polynomials with coefficients in a ring `R`.
 
+{{< video kxZ_eGzOJF0 >}}
+
+{{< video YFyxV4LikD8 >}}
+
 Теперь вопрос другой:
 
 > можно ли polynomial разложить на более простые множители?
