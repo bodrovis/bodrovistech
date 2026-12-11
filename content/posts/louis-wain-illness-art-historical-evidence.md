@@ -7,6 +7,8 @@ tags:
 - personal
 ---
 
+> Devoted to Sif.
+
 If you look at the first image in this article, you might recognize the artist's very distinctive style even if you do not know his name and think, “Oh, right — that's the guy who drew cats and then went mad!” You may even remember the familiar story that, as his illness progressed, he supposedly drew increasingly strange animals until they eventually dissolved into almost unimaginable forms. And someone might add: “The man was happily drawing cats, and then his evil sisters had him committed to an asylum.”
 
 <div class="callout">
@@ -658,8 +660,8 @@ After returning to England, Wain continued to work a great deal, though not with
 {{< gallery
 src="/img/porcelain-cat.jpg"
 preview="/img/porcelain-cat.jpg"
-alt="Ceramic cat figurine"
-caption="Ceramic cat figurine"
+alt="The Lucky Futurist Cat and his Meow Meow Notes"
+caption="The Lucky Futurist Cat and his Meow Meow Notes"
 align="left"
 >}}
 
@@ -674,6 +676,14 @@ The manufacturing history of the figurines also appears to have been considerabl
 - A group of smaller figurines apparently manufactured around 1914 by Mosanic Bavaria, a German factory belonging to Max Emanuel.
 - A post-war production run of large figurines by Amphora in Czechoslovakia, dated approximately to 1919–1922.
 
+{{< gallery
+src="/img/wain_cats_figurines.jpg"
+preview="/img/wain_cats_figurines.jpg"
+alt="Luis with his cat figurines"
+caption="Luis with his cat figurines"
+align="left"
+>}}
+
 Interestingly, some of the post-war figurines were apparently rebranded as "Felix" cats, presumably in an attempt to capitalize on the growing popularity of Felix the Cat. Whether Wain himself received any financial benefit from this later production remains unknown.
 
 The original figurines were sometimes decorated with paper stickers in the shape of lucky horseshoes, bearing individual names and amusing slogans. A [1914 advertisement for John Walsh's department store](https://beta.distin.org/article/view/113) also indicates that the large models were available in six different colors. In other words, this was a fairly elaborate commercial venture, with multiple manufacturers, different sizes and color schemes, distinctive branding, and public appearances by the artist himself.
@@ -681,6 +691,14 @@ The original figurines were sometimes decorated with paper stickers in the shape
 Dale describes the figurines without much enthusiasm and suspects that Wain deliberately made them as provocative and absurd as possible in order to attract attention. For our purposes, however, they are interesting for another reason: well before the First World War, Wain was already quite consciously experimenting with unusual, distorted, and "futuristic" cat images. So the strangeness of his later work does not by itself give us any convenient scale of the artist's mental condition.
 
 #### Commercial distribution
+
+{{< gallery
+src="/img/porcelain-cat2.jpg"
+preview="/img/porcelain-cat2.jpg"
+alt="The Lucky Maul-Tease Cat"
+caption="The Lucky Maul-Tease Cat"
+align="left"
+>}}
 
 Although the outbreak of the First World War is often presented as having effectively put an end to Wain's ceramic venture, contemporary advertisements suggest a somewhat more complicated picture.
 
@@ -707,6 +725,14 @@ Of course, these advertisements tell us nothing about actual sales figures or th
 Nevertheless, the surviving evidence suggests that the commercial distribution of Wain's ceramics was considerably more extensive than one might assume from reading some of his biographies.
 
 #### The mystery of the torpedoed cats
+
+{{< gallery
+src="/img/porcelain-dog.jpg"
+preview="/img/porcelain-dog.jpg"
+alt="The Lucky Bully Bulldog"
+caption="The Lucky Bully Bulldog"
+align="left"
+>}}
 
 In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. Dale, however, treats the story with caution: he was unable to identify the ship or find convincing confirmation that the episode really happened.
 
@@ -1316,25 +1342,25 @@ Taken as a whole, nearly five years of Bethlem records do not show any simple pa
 
 ### Letter
 
-Interestingly, the case file also contains a letter written by Wain himself to Dr John Porter-Phillips, one of the doctors at Bethlem. The exact date is unclear: it can be read either as *6 Oct* (6 October) or as *6th 26* (26 June).
+Interestingly, the case file also contains a letter written by Wain himself to Dr John Porter-Phillips, one of the doctors at Bethlem. The exact date is difficult to decipher: it could be read as *6 Oct* (6 October) or *6th 26* (26 June). Keegan of Catland, however, suggests that the handwritten date reads *Oct 26* (26 October), which would also agree with the date given by Dale. The year, *1928*, is clearly legible.
 
 The document is written in fairly neat and even handwriting and is undoubtedly of interest. Some words are still extremely difficult to make out, so the transcription below should be treated as provisional; uncertain readings are marked in brackets.
 
 > Dear Dr Phillips,
 >
 > In the central Dining Hall today a patient sitting  
-> next to me from our facility showed that [undercurrent?]  
-> condition of a sudden pull at my coat & talk under breath to sit down. As the present uncertain events bring the  
+> next to me from our facility showed that indeterminate  
+> condition of a sudden pull at my coat & talk under breath to sit down. As the present uncertain winds bring the  
 > change of temperature on the uncertain cases, I judged  
 > it advisable to shout in his ear “Be quiet!” and “Wake up!”  
-> as sharply as possible. This aroused him with quiet.
+> as sharply as possible. This aroused him into quiet.
 >
-> He was badly strained while at 6 months scullery work  
+> He was badly strained [steamed?] while at 6 months scullery work  
 > and then has had the condition of recovery made  
-> a matter of time as all the remaining amusement upset  
+> a matter of time as all the morning movements upset  
 > him and his difficulty now is to eat his good meal.
 >
-> His name is Mr [Neill?/Neall?]. Talking to the chief of the Hall  
+> His name is [Mr. Neill?/Mr. Neall?/Michael?]. I talked to the chief of the Hall  
 > about it so he will know the condition & the result  
 > of the few words. My own condition is a constant  
 > improvement by constant work and I am enabled  
