@@ -1221,7 +1221,7 @@ I have contacted the Victoria and Albert Museum to enquire about access to these
 
 I have also submitted enquiries to [GP Archives](https://gparchives.com/), which manages Gaumont's historical film collections, and the [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive). Apart from the films themselves, we are interested in any surviving production records, distribution catalogues, correspondence, animation drawings, photographs, or promotional materials associated with Wain's work.
 
-Keegan and I are continuing to investigate this largely forgotten aspect of Wain's career.
+Keegan and I are continuing to investigate this largely forgotten aspect of Wain's career. On 14 December 2026, GP Archives responded to my enquiry, confirming that they had searched their collections but had been unable to identify any films or documents relating to Wain's animation work.
 
 For the time being, his animated films must be regarded as unlocated rather than definitively lost. The fact that a fragment was known to exist several decades after its creation, and that we have the name of the person into whose possession it passed, gives us a reasonably concrete starting point for further archival research.
 
