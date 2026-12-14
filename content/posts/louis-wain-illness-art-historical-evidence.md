@@ -1264,17 +1264,21 @@ align="left"
 
 Even Wain's biographer found it difficult to determine when exactly his condition began to change in a noticeable way. At first, his sisters linked what was happening to the omnibus accident in 1914 and, according to Dale, told the doctors at Springfield about it. Later, however, when Louis was transferred to Bethlem, the family provided another important detail: after the injury he had fully recovered, and the noticeable changes in his character had begun only about two years before his first hospitalization — that is, around 1922.
 
-Wain himself placed the beginning of his strange experiences somewhat earlier. Already at Springfield, he told one of the doctors that certain spirits had been troubling him “day and night for six years”, which, relative to 1924, would push the beginning of such experiences back to about 1918. Dale suggests that there may not actually be a direct contradiction here: unusual beliefs may have appeared earlier, while the changes in his everyday behaviour only became obvious to the family several years later.
+Wain himself placed the beginning of his strange experiences somewhat earlier. At Springfield, he told one of the doctors that certain spirits had been troubling him "day and night for six years", which would place the beginning of these experiences around 1918. Dale suggests that there may not actually be a direct contradiction here: unusual beliefs may have appeared earlier, while changes in his everyday behaviour only became obvious to the family several years later.
 
-We can now add one more piece to the picture: the surviving Springfield admission register. In it, Wain's case is marked as a first attack (*1st attack*), which had lasted about twelve months by the time of his admission. If we take that entry literally, the beginning of the current episode was placed around the middle of 1923. So even the documents and recollections from the time do not give us a single exact date: Wain himself pointed roughly to 1918, the family to about 1922, and the Springfield register to approximately 1923.
+We can now add another piece of evidence: the surviving Springfield admission register, which we will examine in the following section. It describes Wain's condition as a first attack (*1st attack*) that had lasted approximately twelve months by the time of his admission in June 1924. Taken literally, this entry would place the beginning of the current episode around the middle of 1923.
 
-Perhaps the simplest explanation is that these sources were talking about different things: the first unusual experiences, the character changes visible to other people, and the beginning of the condition that doctors already considered the current attack of illness. So it probably makes little sense to search for one exact date after which Wain suddenly “became ill”. This picture broadly matches what we have already seen in the recollections of people who knew him: from the late 1910s into the early 1920s, Wain increasingly gave the impression of being not merely eccentric, but clearly unusual. At the same time, the 1914 accident can hardly explain everything that followed.
+We therefore have three different estimates of when Wain's difficulties began:
 
-Patricia Allderidge cautiously notes that the deterioration seems to have begun during the First World War, when the family was gradually becoming poorer and sinking into debt. How much that difficult financial situation affected the artist's health is now impossible to determine.
+- Around 1918, according to Wain's own account of his experiences.
+- Around 1922, according to the family's account of noticeable changes in his character.
+- Around 1923, according to the Springfield admission register's recorded duration of the first attack.
 
-Despite all this, Wain continued to draw at Springfield. He still accused his sisters of mistreating him, spoke about the electrical force contained within him, and even claimed to possess certain healing abilities. At the same time, life in the hospital did not in itself turn him into a helpless person: according to staff recollections, he had not lost his artistic skill and soon resumed working on drawings constantly. His sisters regularly brought him pencils and sketchbooks, and took finished works away with them.
+Perhaps the simplest explanation is that these sources were describing different stages of the same process: the first unusual experiences, behavioural changes visible to other people, and the onset of the episode recorded by the hospital. It therefore makes little sense to search for a single precise date on which Wain suddenly "became ill".
 
-According to Dale, Wain even absconded from the hospital one day in August, boarded a tram, and rode away, after which he had to be brought back.
+This interpretation is broadly consistent with the recollections of people who knew him, which we have already examined. From the late 1910s into the early 1920s, there appear to have been increasingly noticeable changes in his behaviour.
+
+Patricia Allderidge cautiously suggests that the deterioration began during the First World War, when the family was gradually becoming poorer and sinking into debt. How much these financial difficulties affected Wain's health is now impossible to determine. Likewise, the available evidence does not allow us to establish what role, if any, the 1914 head injury played in his subsequent psychiatric illness.
 
 ## Documents from Springfield
 
@@ -1350,23 +1354,25 @@ The following details can be made out in Louis Wain's entry under number 6272:
 
 * On 24 August 1925, he was transferred to another hospital. An additional entry appears under *Transferred — Not Improved*, meaning that no improvement in his condition had been recorded by the time of transfer.
 
-## Campaign for Wain and transfer to Bethlem
+## Life at Springfield
 
 {{< gallery
-
-  src="https://catland.distin.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
-
-  preview="https://catland.distin.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
-
-  alt="In All Eyes!"
-
-  caption="In All Eyes!"
-
-  align="left"
-
+src="https://catland.distin.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
+preview="https://catland.distin.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
+alt="In All Eyes!"
+caption="In All Eyes!"
+align="left"
 >}}
 
-Wain's sisters continued to visit him at Springfield almost every week. They brought him treats, supplied Louis with sketchbooks and crayons, and took his new drawings home after their visits — unless, of course, he had already given them away to people around him. Wain readily talked to visitors and sometimes entertained children with stories about animals and quick sketches. The popular version in which his sisters simply "dumped" an inconvenient relative in an asylum and forgot about him is therefore, at the very least, difficult to reconcile with what they did afterwards.
+Despite his psychiatric difficulties, Wain continued to draw at Springfield. He still accused his sisters of mistreating him, spoke about the electrical force contained within him, and even claimed to possess certain healing abilities. According to staff recollections, however, he had not lost his artistic skill and soon resumed working on drawings regularly.
+
+Wain's sisters continued to visit him almost every week. They brought him treats, supplied him with sketchbooks, pencils, and crayons, and took his new drawings home after their visits — unless, of course, he had already given them away to people around him. Wain readily talked to visitors and sometimes entertained children with stories about animals and quick sketches.
+
+The popular version in which his sisters simply "dumped" an inconvenient relative in an asylum and forgot about him is therefore, at the very least, difficult to reconcile with what they did afterwards.
+
+According to Dale, Wain even absconded from the hospital one day in August, boarded a tram, and rode away, after which he had to be brought back.
+
+### Campaign for Wain and transfer to Bethlem
 
 The turning point came almost by accident in 1925. During one of the regular inspections of Springfield Hospital, bookseller and public visitor Dan Rider noticed a quiet man drawing cats. Looking at his work, he exclaimed, "Good God, you draw like Louis Wain!" The patient calmly replied, "I am Louis Wain." Rider did not believe him at first, but soon realised that the famous artist really was at Springfield as a pauper patient whose care was being paid for from public funds.
 
@@ -1376,7 +1382,7 @@ Rider contacted Ada Elizabeth Chesterton, also known as Mrs Cecil Chesterton, an
 
 *Curiously, both Dale and Allderidge refer to MacDonald as Prime Minister when discussing the events of 1925. This is an error: MacDonald had left office in November 1924, and by the time of the campaign the government was headed by Stanley Baldwin.*
 
-The story attracted so much attention that even H. G. Wells spoke out in support of Wain. On 27 August, a radio address by Robert Loraine included a message written by Wells, who remarked that Wain had effectively created his own "cat style, cat society, and an entire cat world", and that English cats which did not resemble Wain's characters ought to be ashamed of themselves. The wording is playful, but it gives a good sense of just how famous Wain had once been.
+The story attracted so much attention that even H. G. Wells spoke out in support of Wain. On 27 August, a radio address by Robert Loraine included a message written by Wells, who remarked that Wain had effectively created his own "cat style, cat society, and an entire cat world", and that British cats which did not resemble Wain's characters ought to be ashamed of themselves. The wording is playful, but it gives a good sense of just how famous Wain had once been.
 
 ### Discharge and transfer register
 
@@ -1418,7 +1424,7 @@ The document therefore gives us a clear end point for Wain's stay at Springfield
 
 >}}
 
-In August 1925, Louis Wain was transferred from Springfield Hospital to Bethlem Royal Hospital. Conditions there were considerably better. Wain was given his own room and continued to draw. Despite his persistent unusual beliefs about electricity, spirits, and healing powers, he was generally calm and sociable in everyday life. Staff noted that his artistic abilities remained intact: he continued to draw cats, but also produced fantastical landscapes and architectural compositions.
+Conditions at Bethlem Royal Hospital were considerably better than those at Springfield. Wain was given his own room and continued to draw. Despite his persistent unusual beliefs about electricity, spirits, and healing powers, he was generally calm and sociable in everyday life. Staff noted that his artistic abilities remained intact: he continued to draw cats, but also produced fantastical landscapes and architectural compositions.
 
 His characteristic sense of humour survived as well. Dale tells a story in which Wain once took a German novel from another patient and gave him a Greek New Testament in exchange. When the other man objected that he could not read Greek, Wain replied that he could not read German either — so they were even.
 
@@ -1426,9 +1432,7 @@ The 1925 campaign effectively reintroduced Wain to the British public. An exhibi
 
 By this point, however, Wain himself was not the only one who needed help. His three surviving sisters — Claire, Josephine, and Felicie — were also living in very difficult circumstances. They tried to preserve the house on Brondesbury Road as Louis remembered it, but money was constantly short. According to Dale, they had to sell paintings and jewellery just to make ends meet. Following the renewed public interest, the fund began helping the sisters as well, and Ramsay MacDonald later assisted in securing them a small pension in recognition of their brother's contribution to British art.
 
-Wain remained at Bethlem for almost five years. In 1930, the hospital was preparing to move to new premises, and Louis was transferred to Napsbury Hospital near St Albans. It stood among extensive gardens and trees, and judging by later accounts, Wain settled in there fairly quickly. He would spend the remaining years of his life at Napsbury.
-
-Before moving on to this final period of his biography, however, let us look at what the surviving Bethlem medical records tell us about Wain's condition during those five years.
+Wain remained at Bethlem for almost five years. Before moving on to the final period of his biography, however, let us examine what the surviving Bethlem medical records tell us about his condition during those years.
 
 ## The Bethlem case record
 
