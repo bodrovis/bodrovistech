@@ -646,6 +646,13 @@ caption="There's Many A Slip Twixt Cup & Lip"
 
 #### The Cat's Rubaiyat (1915)
 
+{{< gallery
+src="https://catland.distin.org/_images/39800bc7fa5e0a6356f6dcb80bc8a74b/1617%20-%201subject%20cat%20cat%3Atabby%20color%3Aorange%20meta%3Aneedsyear%20portrait%20profile%20realistic%20signature.jpg"
+preview="https://catland.distin.org/_thumbs/39800bc7fa5e0a6356f6dcb80bc8a74b/thumb.jpg"
+alt="The Ginger Tom"
+caption="The Ginger Tom"
+>}}
+
 Опубликованный тремя годами позднее рассказ *The Cat's Rubaiyat* («Кошачьи рубаи») представляет собой произведение совсем иного рода и, на мой взгляд, значительно более интересное с литературной точки зрения.
 
 Для начала стоит несколько подробнее остановиться на самом названии. Слово *rubaiyat* (рубайят) представляет собой форму множественного числа от слова *rubai* (рубаи) — названия традиционной персидской поэтической формы, состоящей из четырёх строк.

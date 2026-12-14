@@ -675,6 +675,13 @@ Rather than telling a conventional story, he appears to be describing an enormou
 
 #### The Cat's Rubaiyat (1915)
 
+{{< gallery
+src="https://catland.distin.org/_images/39800bc7fa5e0a6356f6dcb80bc8a74b/1617%20-%201subject%20cat%20cat%3Atabby%20color%3Aorange%20meta%3Aneedsyear%20portrait%20profile%20realistic%20signature.jpg"
+preview="https://catland.distin.org/_thumbs/39800bc7fa5e0a6356f6dcb80bc8a74b/thumb.jpg"
+alt="The Ginger Tom"
+caption="The Ginger Tom"
+>}}
+
 Wain's *The Cat's Rubaiyat*, published three years later, is an altogether different and, in my opinion, considerably more interesting literary work.
 
 First, the title deserves a little explanation. The word *rubaiyat* is the plural form of *rubai*, a traditional Persian poetic form consisting of four lines. In the English-speaking world, the term is particularly associated with the *Rubáiyát of Omar Khayyám*, a collection of verses attributed to the Persian poet, mathematician, and astronomer Omar Khayyam (1048–1131).
