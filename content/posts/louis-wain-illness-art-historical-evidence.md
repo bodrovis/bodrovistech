@@ -1138,22 +1138,89 @@ More generally, various sources repeatedly describe Wain as having no business s
 ## The final years before hospitalization
 
 {{< gallery
-
   src="https://catland.distin.org/_images/7179edb6e69e93ebcd652d986e13bfe2/1950%20-%20bird%20bird%3ACanary%20bird%3Aowl%20cat%20cat%3Atabby%20clothes%20color%3Abrown%20color%3Agreen%20color%3Ayellow%20frightened%20humanised%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20moon%20night%20outdoors%20profile%20smiling.jpg"
-
   preview="https://catland.distin.org/_thumbs/7179edb6e69e93ebcd652d986e13bfe2/thumb.jpg"
-
   alt="Title unknown"
-
   caption="Title unknown"
-
 >}}
 
 In late 1916 or early 1917, the family moved to a house on Brondesbury Road in London. A few months later came another blow: Louis's eldest sister, Caroline, fell ill with influenza and died of bronchopneumonia at around the age of 55. Dale believed that her death affected Wain deeply and later became entangled with his increasingly suspicious attitude toward his other sisters.
 
-Despite his financial problems, Wain continued looking for new ways to earn money. In 1917, he even tried his hand at animation. Producer H. F. Wood brought him in to work on short cartoons for Gaumont-British, with George Pearson directing the project. Wain, who was used to producing individual drawings at great speed, struggled to adapt to the need to create large numbers of sequential frames. According to Pearson's recollections, three or four cartoons were completed, but they were not particularly successful and the project was eventually abandoned.
+### Wain's experiments with animation
 
-At least two short films made with Wain's involvement are known with certainty: *The Golfing Cat*, whose central character was a cat named Pussyfoot, and *The Hunter and the Dog*. The films themselves appear to be lost.
+Despite his financial problems, Wain continued looking for new ways to earn money. In 1917, he even tried his hand at animation. Producer H. F. Wood brought him in to work on short cartoons for Gaumont's British operations, with George Pearson directing the project.
+
+Wain, who was used to producing individual drawings at great speed, struggled to adapt to the need to create large numbers of sequential images. According to Pearson's recollections, three or four cartoons were completed, but the project was not particularly successful and was eventually abandoned.
+
+Two titles associated with Wain's animation work are currently known: **The Golfing Cat**, whose central character was a cat named Pussyfoot, and **The Hunter and the Dog**. However, the full extent of his involvement in animation remains uncertain.
+
+Thanks to additional research carried out by Keegan, the founder of Catland, we now have considerably more information about these films and their subsequent fate.
+
+#### The Golfing Cat and Wain's later animation work
+
+{{< gallery
+  src="/img/gaumont-films.png"
+  preview="/img/gaumont-films.png"
+  alt="Gaumont films"
+  caption="Gaumont films"
+>}}
+
+A surviving contemporary Gaumont advertisement lists *The Golfing Cat* as item No. 8 in the company's third set of "Exclusive Scenic and Interest Films". The advertisement explicitly credits Louis Wain as the artist and gives the length of the film as 340 feet. It was released in October 1917.
+
+Assuming standard 35 mm film and a projection speed of between 16 and 24 frames per second, this would correspond to a running time of approximately four to six minutes.
+
+Keegan has also located contemporary newspaper references to screenings of *The Golfing Cat* at a number of cinemas across England. Thus, there is little doubt that this particular cartoon was not merely an experimental production but was completed, commercially distributed, and shown to the public.
+
+Interestingly, Wain's involvement in animation does not appear to have ended in 1917. According to a report published in the **Daily Graphic on 28 September 1920**, located by Keegan, Wain was once again working on animated cartoons and was reportedly completing some twenty feet of film per day.
+
+Unfortunately, we have not yet established whether any of the material he was producing in 1920 was completed or publicly distributed. Nevertheless, this report suggests that his interest in animation persisted for considerably longer than the account of the unsuccessful 1917 project alone might suggest.
+
+#### The surviving film fragment and the 1972 exhibition
+
+The question of whether any of Wain's animated films have survived is particularly intriguing.
+
+In the original 1968 edition of his biography, Dale reported that he had been unable to trace any of the films. However, only a few years later, an important piece of evidence emerged.
+
+From 7 December 1972 to 14 January 1973, the Victoria and Albert Museum in London held an exhibition dedicated to Louis Wain. A surviving invitation to the exhibition, shared with me by Keegan, explicitly describes it as:
+
+> An exhibition of Louis Wain's paintings, drawings, illustrated books, ceramics, postcards and animated cartoons.
+
+Even more interesting information can be found in [the booklet accompanying the exhibition, written by Brian Reade](https://beta.distin.org/book/read/31), which Keegan has digitised and made available through Catland.
+
+Reade mentions that a portion of one of Wain's animated films, depicting the adventures of a dog, had survived in the possession of the Mortner family, along with a collection of puppets made by Wain. The surviving film fragment was subsequently given to Reade himself.
+
+Reade even describes the ending of the film, which apparently featured a still photograph of Wain laughing in what Reade regarded as a rather insincere manner.
+
+It seems tempting to identify this footage as a fragment of *The Hunter and the Dog*, particularly since the contemporary descriptions of *The Golfing Cat* do not appear to mention a dog. However, this identification remains hypothetical.
+
+Another interesting detail emerges from the revised 1991 edition of Dale's biography. Unlike the original edition, it acknowledges the existence of surviving footage:
+
+> The fragment of Louis Wain film surviving is interesting only for its existence.
+
+This raises the possibility that Dale had actually seen the footage, although his brief remark does not establish this with certainty.
+
+In any event, the available evidence indicates that at least one fragment of Wain's animated work survived into the 1970s, and it may still have existed when the revised edition of Dale's biography was being prepared.
+
+#### Searching for Wain's films
+
+Unfortunately, we have not yet been able to establish what subsequently became of the film fragment formerly in Brian Reade's possession.
+
+However, several promising avenues of investigation have emerged. In particular, the Victoria and Albert Museum's archive contains surviving documentation relating to the 1972 exhibition:
+
+- [MA/28/211 — Louis Wain exhibition records](https://collections.vam.ac.uk/archive/ARC204778), including correspondence with lenders, catalogue material, photographs, press cuttings, and publicity papers.
+- [MA/49/6/62 — Louis Wain](https://collections.vam.ac.uk/archive/ARC235092), a further archival file relating to the exhibition period.
+
+I have contacted the Victoria and Albert Museum to enquire about access to these materials. It is possible that the exhibition correspondence or lending records contain additional information about the film, the Mortner family, or Reade's acquisition of the footage.
+
+I have also submitted enquiries to [GP Archives](https://gparchives.com/), which manages Gaumont's historical film collections, and the [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive). Apart from the films themselves, we are interested in any surviving production records, distribution catalogues, correspondence, animation drawings, photographs, or promotional materials associated with Wain's work.
+
+Keegan and I are continuing to investigate this largely forgotten aspect of Wain's career.
+
+For the time being, his animated films must be regarded as unlocated rather than definitively lost. The fact that a fragment was known to exist several decades after its creation, and that we have the name of the person into whose possession it passed, gives us a reasonably concrete starting point for further archival research.
+
+Even if no actual footage can ultimately be recovered, additional documentation might allow us to reconstruct Wain's contribution to early British animation in considerably greater detail.
+
+### Wain's comeback
 
 After the war, the publisher Valentine & Sons attempted something of a comeback for Wain. He was commissioned to produce a series of four children's books, followed by several unusual publications with movable elements: when the pages were opened, figures would rise and sway, creating the impression that the illustrated animals' eyes were moving. The books, however, failed to achieve his earlier success. In 1921, Hutchinson published the final *Louis Wain's Annual*. As Dale rather harshly puts it, Wain's name no longer had the same magic, and his old formula had apparently begun to wear thin with the public.
 
