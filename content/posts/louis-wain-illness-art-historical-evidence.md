@@ -124,6 +124,13 @@ The most disturbing of these experiences involved a seemingly endless globe:
 
 > But above all, for years I was haunted, in the streets and at home, by day and night, by a vast globe, which seemed to have endless surface, and I seemed to see myself climbing over and over it, until, from sheer fright I came to myself, and the vision went.
 
+{{< gallery
+src="https://catland.distin.org/_images/b3ab9b143ab26b4e533482507972eba2/4329%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20humanised%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20signature%20smiling%20subject%3Atheatre%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/b3ab9b143ab26b4e533482507972eba2/thumb.jpg"
+alt="A Mixed Reaction"
+caption="A Mixed Reaction"
+>}}
+
 It is worth noting that Wain explicitly describes these experiences as occurring both during the day and at night, rather than simply as recurring nightmares. At the same time, his own terms are "mental pictures" and "visions," and the precise nature of these experiences is difficult to establish retrospectively.
 
 Not all of them were unpleasant. Wain remembered himself as a rather peculiar child, describing his younger self as a "little old man" who was unusually capable of reasoning and who seemed to possess considerable mathematical ability. He claimed that in later years he had tried, with little success, to recover this ability.
@@ -145,6 +152,13 @@ Whether some of his childhood experiences could be classified as hallucinations 
 What we can establish, however, is that Wain was already discussing unusual visual experiences, spiritualist ideas, and their relationship to artistic creation in 1899, long before his admission to a psychiatric hospital.
 
 ### Education, music, and scientific interests
+
+{{< gallery
+src="https://catland.distin.org/_images/e9680e1014276aad3891e8b95b8f7820/86%20-%207subjects%20cat%20cat%3Atuxedo%20color%3Ablack%20humanised%20kitten%20meta%3Aneedsyear%20mouse%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/e9680e1014276aad3891e8b95b8f7820/thumb.jpg"
+alt="Kitten and Mice's Playtime"
+caption="Kitten and Mice's Playtime"
+>}}
 
 The 1925 article in *Time & Tide* states that Wain was educated by the Christian Brothers and private tutors. The latter is consistent with Wain's own autobiography, although he does not specifically mention the Christian Brothers.
 
@@ -171,6 +185,13 @@ Interestingly, an additional detail emerges from Wain's obituary published in th
 Even after deciding to pursue an artistic career, Wain continued to devote considerable attention to music, chemistry, medicine, and the physical sciences. He regarded these activities not as distractions from his art, but as different ways of pursuing his interest in knowledge and discovery.
 
 ### Choosing an artistic career
+
+{{< gallery
+src="https://catland.distin.org/_images/3bfea87ae4828af316714ba765728009/661%20-%201935%203subjects%20cat%20cat%3Atabby%20christmas%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20flower%20humanised%20kitten%20meta%3Ahas_source%20meta%3Ascan_artifact%20meta%3Awallpaper%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
+preview="https://catland.distin.org/_thumbs/3bfea87ae4828af316714ba765728009/thumb.jpg"
+alt="Three Cats and a Plum Pudding"
+caption="Three Cats and a Plum Pudding"
+>}}
 
 In the end, Wain chose drawing. He studied at the West London School of Art and later taught there for a time. By then his father had died, leaving Louis responsible for supporting his mother and five unmarried sisters.
 
@@ -553,6 +574,13 @@ Unfortunately, I have not established what became of these unpublished manuscrip
 
 #### The literary side of Louis Wain's Annual
 
+{{< gallery
+src="https://catland.distin.org/_images/83ab1589327088d1975308ced5be1e8a/1616%20-%201subject%20caption%20cat%20cat%3Atabby%20color%3Abrown%20meta%3Aneedsyear%20meta%3Awallpaper%20orb%20portrait%20realistic%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/83ab1589327088d1975308ced5be1e8a/thumb.jpg"
+alt="Who's There?"
+caption="Who's There?"
+>}}
+
 Despite what their name and covers might suggest, the volumes of *Louis Wain's Annual* were not simply collections of Wain's cat drawings. They were substantial illustrated literary publications, often running to well over a hundred pages and containing stories by a variety of authors, accompanied by illustrations.
 
 Wain himself occasionally contributed stories, some of which appear to have been aimed at a considerably more mature audience than one might expect. Two particularly interesting examples are:
@@ -610,6 +638,13 @@ Neither this passage nor the derelict barque appears in the 1912 version I have 
 
 ##### A rather unusual writing style
 
+{{< gallery
+src="https://catland.distin.org/_images/6e7c034cd354d0641770dfcc18c2b66a/4863%20-%20bird%20bird%3Achicken%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Ablack%20color%3Abrown%20color%3Awhite%20farm%20humanised%20manysubjects%20meta%3Aneedsyear%20moon%20night%20outdoors%20profile%20signature%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/6e7c034cd354d0641770dfcc18c2b66a/thumb.jpg"
+alt="There's Many A Slip Twixt Cup & Lip"
+caption="There's Many A Slip Twixt Cup & Lip"
+>}}
+
 I should point out that I am neither a literary scholar nor a native English speaker, so the following observations should be regarded primarily as my personal impressions as a reader. Nevertheless, I found Wain's prose remarkably unusual. Some of his expressions are quite strange, and there were sentences I had to read several times before I could understand precisely what he was attempting to describe.
 
 Consider, for instance, the following description of the yacht struggling against the waves:
@@ -661,6 +696,13 @@ These passages correspond, with minor changes in spelling and punctuation, to qu
 This literary connection also helps explain Wain's deliberately archaic vocabulary and unusual sentence structure. The story is full of such expressions as *Lo*, *whence*, *athwart*, *methought*, and *ere*, and frequently reads like an attempt to reproduce the tone of philosophical poetry in prose.
 
 ##### The great beyond
+
+{{< gallery
+src="https://catland.distin.org/_images/1019fe6dc03299d839c215aa45a63f4a/3262%20-%208subjects%20book%3Aking_of_the_cat_artists%20cane%20caption%20cat%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20color%3Awhite%20house%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20moon%20music%3Adancing%20night%20outdoors%20profile%20smiling%20snow%20subject%3Amusic%20tongue_out%20waving%20wink%20winter.jpg"
+preview="https://catland.distin.org/_thumbs/1019fe6dc03299d839c215aa45a63f4a/thumb.jpg"
+alt="We Won't Go Home Till Morning!"
+caption="We Won't Go Home Till Morning!"
+>}}
 
 One expression that repeatedly appears throughout the story is **the great beyond**. Its meaning seems to evolve as the narrative progresses. Initially, the cat reflects on the mysterious world of dreams and supernatural beings:
 
@@ -744,6 +786,13 @@ The story concludes with the cat apparently having acquired a new understanding 
 
 #### Some observations on Wain's literary work
 
+{{< gallery
+src="https://catland.distin.org/_images/c639759725e72bc83f684ed20bd26c06/298%20-%207subjects%20bicycle%20clothes%3Abowtie%20color%3Abrown%20color%3Agrey%20color%3Awhite%20dog%20house%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20profile%20riding%20signature.jpg"
+preview="https://catland.distin.org/_thumbs/c639759725e72bc83f684ed20bd26c06/thumb.jpg"
+alt="And We're Off to See the Pictures"
+caption="And We're Off to See the Pictures"
+>}}
+
 Despite the considerable differences between these two stories, I came away from them with much the same impression of Wain as a writer. His imagination and philosophical interests are often more impressive than his handling of prose. In The Devil's Dip, this is particularly apparent in the accumulation of visual descriptions, while in The Cat's Rubaiyat it becomes noticeable when he attempts to express abstract ideas. In both works, the characters often seem secondary to the ideas they are there to convey.
 
 The comparison with Caroline's story is also revealing. Both siblings write about unusual forms of perception, supernatural intervention, and the relationship between the physical and unseen worlds. Both *The Sixth Sense* and *The Devil's Dip* even involve people being saved from disaster at sea by supernatural forces.
@@ -767,6 +816,13 @@ There is also a later recollection. Around 1922, Wain visited Ingram after givin
 Despite all this, Ingram remembered his friend with obvious affection. He described him as a man balanced on a thin line between genius and madness, but added: “He was a genius.” “I was very fond of Louis, and it grieved me to hear how his life ended, although the ending itself did not surprise me in the least,” Ingram concluded.
 
 ### Eccentricity and the recollections of contemporaries
+
+{{< gallery
+src="https://catland.distin.org/_images/0a8b8c0f70f937680bf0b109a75df8c9/74%20-%202subjects%20cat%20cat%3Atabby%20clothes%20clothes%3Ahat%20color%3Abrown%20humanised%20kitten%20meta%3Aneedsyear%20meta%3Awallpaper%20muff%20outdoors%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/0a8b8c0f70f937680bf0b109a75df8c9/thumb.jpg"
+alt="Out with Auntie"
+caption="Out with Auntie"
+>}}
 
 In general, people who knew Wain described him as a rather unusual man long before he was hospitalised. We have already encountered a particularly detailed example of this in the editorial introduction to his autobiography published in *Mainly About People* on 9 September 1899. The author's description of Wain's almost motionless, unsmiling face, his quiet and rapid speech, his melancholy disposition, and his remarkably broad intellectual interests provides a useful point of comparison with Ingram's later recollections.
 

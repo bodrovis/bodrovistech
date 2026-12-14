@@ -110,6 +110,13 @@ caption="Billiards"
 
 > Но прежде всего на протяжении многих лет меня преследовал — на улице и дома, днём и ночью — огромный шар, поверхность которого казалась бесконечной. Мне чудилось, что я снова и снова взбираюсь по нему, пока от одного лишь ужаса не приходил в себя и видение не исчезало.
 
+{{< gallery
+src="https://catland.distin.org/_images/b3ab9b143ab26b4e533482507972eba2/4329%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20humanised%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20signature%20smiling%20subject%3Atheatre%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/b3ab9b143ab26b4e533482507972eba2/thumb.jpg"
+alt="A Mixed Reaction"
+caption="A Mixed Reaction"
+>}}
+
 Стоит обратить внимание на то, что Уэйн говорит о переживаниях, возникавших как ночью, так и днём, поэтому сводить их исключительно к повторяющимся ночным кошмарам было бы не вполне корректно. Вместе с тем сам художник использует выражения «мысленные образы» (mental pictures) и «видения» (visions), а точную природу этих переживаний установить задним числом довольно трудно.
 
 Далеко не все видения были неприятными. Уэйн вспоминал себя довольно своеобразным ребёнком, называя своё детское «я» «маленьким старичком», способным рассуждать необычайно ясно и, как ему казалось, обладавшим весьма развитыми математическими способностями. По его словам, в последующие годы он почти безуспешно пытался вернуть себе эти способности.
@@ -136,6 +143,13 @@ caption="Billiards"
 
 ### Образование, музыка и научные интересы
 
+{{< gallery
+src="https://catland.distin.org/_images/e9680e1014276aad3891e8b95b8f7820/86%20-%207subjects%20cat%20cat%3Atuxedo%20color%3Ablack%20humanised%20kitten%20meta%3Aneedsyear%20mouse%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/e9680e1014276aad3891e8b95b8f7820/thumb.jpg"
+alt="Kitten and Mice's Playtime"
+caption="Kitten and Mice's Playtime"
+>}}
+
 В биографическом очерке Time & Tide за 1925 год сообщается, что Уэйн получил образование у братьев-христиан (Christian Brothers) и частных преподавателей. Последнее согласуется с воспоминаниями самого художника, хотя непосредственно о братьях-христианах он в своей автобиографии не упоминает.
 
 Повзрослев, Уэйн заинтересовался политикой, музыкой, искусством, химией и разнообразными научными вопросами и, по собственным словам, долго не мог решить, к чему его тянет сильнее.
@@ -161,6 +175,13 @@ caption="Billiards"
 Даже после того, как Уэйн решил посвятить себя искусству, он продолжал заниматься музыкой, химией, медициной и физическими науками. Судя по его автобиографии, эти занятия были для него не столько отвлечением от искусства, сколько различными способами познания окружающего мира.
 
 ### Выбор художественной карьеры
+
+{{< gallery
+src="https://catland.distin.org/_images/3bfea87ae4828af316714ba765728009/661%20-%201935%203subjects%20cat%20cat%3Atabby%20christmas%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20flower%20humanised%20kitten%20meta%3Ahas_source%20meta%3Ascan_artifact%20meta%3Awallpaper%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
+preview="https://catland.distin.org/_thumbs/3bfea87ae4828af316714ba765728009/thumb.jpg"
+alt="Three Cats and a Plum Pudding"
+caption="Three Cats and a Plum Pudding"
+>}}
 
 В конце концов Уэйн всё же выбрал рисование. Он учился в Западнолондонской школе искусств, а затем некоторое время преподавал там. К этому моменту его отец уже умер, и Луису пришлось содержать мать и пять незамужних сестёр.
 
@@ -516,6 +537,13 @@ align="left"
 
 #### Литературная сторона Louis Wain's Annual
 
+{{< gallery
+src="https://catland.distin.org/_images/83ab1589327088d1975308ced5be1e8a/1616%20-%201subject%20caption%20cat%20cat%3Atabby%20color%3Abrown%20meta%3Aneedsyear%20meta%3Awallpaper%20orb%20portrait%20realistic%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/83ab1589327088d1975308ced5be1e8a/thumb.jpg"
+alt="Who's There?"
+caption="Who's There?"
+>}}
+
 Вопреки тому, что можно было бы предположить по названию и обложкам ежегодников *Louis Wain's Annual*, они представляли собой отнюдь не просто сборники кошачьих рисунков Уэйна. Это были довольно объёмные иллюстрированные литературные издания, зачастую насчитывавшие более сотни страниц и содержавшие рассказы самых разных авторов.
 
 Сам Уэйн также время от времени публиковал в них свои произведения, причём некоторые из них, судя по содержанию, были рассчитаны на куда более зрелую аудиторию, чем можно было бы ожидать. В частности, мне хотелось бы обратить внимание на два рассказа:
@@ -577,6 +605,13 @@ align="left"
 
 ##### Весьма необычная литературная манера
 
+{{< gallery
+src="https://catland.distin.org/_images/6e7c034cd354d0641770dfcc18c2b66a/4863%20-%20bird%20bird%3Achicken%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Ablack%20color%3Abrown%20color%3Awhite%20farm%20humanised%20manysubjects%20meta%3Aneedsyear%20moon%20night%20outdoors%20profile%20signature%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/6e7c034cd354d0641770dfcc18c2b66a/thumb.jpg"
+alt="There's Many A Slip Twixt Cup & Lip"
+caption="There's Many A Slip Twixt Cup & Lip"
+>}}
+
 Прежде всего оговорюсь, что я не являюсь ни специалистом по литературе, ни носителем английского языка, поэтому последующие замечания следует воспринимать прежде всего как мои личные читательские впечатления.
 
 Тем не менее язык Уэйна показался мне весьма своеобразным. Некоторые выражения и сочетания слов выглядят довольно необычно, а отдельные предложения мне приходилось перечитывать по нескольку раз, прежде чем становилось понятно, что именно автор пытается описать.
@@ -634,6 +669,13 @@ align="left"
 Эта литературная связь отчасти объясняет и намеренно архаизированный язык самого Уэйна, и необычные синтаксические конструкции. В рассказе постоянно встречаются такие слова и выражения, как *Lo*, *whence*, *athwart*, *methought* и *ere*. Местами создаётся впечатление, что автор пытается воспроизвести интонацию философской поэзии средствами прозы.
 
 ##### Мир за гранью
+
+{{< gallery
+src="https://catland.distin.org/_images/1019fe6dc03299d839c215aa45a63f4a/3262%20-%208subjects%20book%3Aking_of_the_cat_artists%20cane%20caption%20cat%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20color%3Awhite%20house%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20moon%20music%3Adancing%20night%20outdoors%20profile%20smiling%20snow%20subject%3Amusic%20tongue_out%20waving%20wink%20winter.jpg"
+preview="https://catland.distin.org/_thumbs/1019fe6dc03299d839c215aa45a63f4a/thumb.jpg"
+alt="We Won't Go Home Till Morning!"
+caption="We Won't Go Home Till Morning!"
+>}}
 
 Одно из выражений, неоднократно встречающихся на протяжении рассказа, — **the great beyond**, которое здесь можно условно перевести как «мир за гранью». Любопытно, что его значение постепенно меняется по ходу повествования.
 
@@ -721,6 +763,13 @@ align="left"
 
 #### Некоторые замечания о литературном творчестве Уэйна
 
+{{< gallery
+src="https://catland.distin.org/_images/c639759725e72bc83f684ed20bd26c06/298%20-%207subjects%20bicycle%20clothes%3Abowtie%20color%3Abrown%20color%3Agrey%20color%3Awhite%20dog%20house%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20profile%20riding%20signature.jpg"
+preview="https://catland.distin.org/_thumbs/c639759725e72bc83f684ed20bd26c06/thumb.jpg"
+alt="And We're Off to See the Pictures"
+caption="And We're Off to See the Pictures"
+>}}
+
 Луис, несомненно, обладал богатым воображением, и некоторые из его мыслей действительно весьма интересны. Вместе с тем его проза зачастую неровная, излишне усложнённая и изобилует довольно необычными сочетаниями слов.
 
 В *The Devil's Dip* эти особенности наиболее заметны в бесконечном нагромождении зрительных образов. В *The Cat's Rubaiyat* они особенно бросаются в глаза тогда, когда Уэйн пытается выразить абстрактные философские идеи.
@@ -748,6 +797,13 @@ align="left"
 При всём этом Ингрэм вспоминал приятеля с очевидной теплотой. Он называл его человеком, стоявшим на тонкой границе между гениальностью и безумием, но добавлял: «Он был гением». «Я очень любил Луиса, и мне было горько слышать о том, как закончилась его жизнь, однако такой конец меня совершенно не удивляет», — заключает Ингрэм.
 
 ### Эксцентричность Уэйна и свидетельства современников
+
+{{< gallery
+src="https://catland.distin.org/_images/0a8b8c0f70f937680bf0b109a75df8c9/74%20-%202subjects%20cat%20cat%3Atabby%20clothes%20clothes%3Ahat%20color%3Abrown%20humanised%20kitten%20meta%3Aneedsyear%20meta%3Awallpaper%20muff%20outdoors%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/0a8b8c0f70f937680bf0b109a75df8c9/thumb.jpg"
+alt="Out with Auntie"
+caption="Out with Auntie"
+>}}
 
 В общем, современники задолго до госпитализации описывали Уэйна как человека довольно необычного. Один из наиболее подробных примеров мы уже рассмотрели ранее — это редакционное предисловие к автобиографии художника, опубликованное в журнале Mainly About People 9 сентября 1899 года. Описание почти неподвижного, неулыбчивого лица Уэйна, его тихой и быстрой речи, меланхоличного характера и чрезвычайно широкого круга интересов любопытно сопоставить с более поздними воспоминаниями Ингрэма.
 
