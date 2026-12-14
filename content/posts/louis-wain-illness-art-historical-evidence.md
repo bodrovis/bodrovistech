@@ -160,7 +160,9 @@ Wain appears to have been much more interested in discovering things independent
 
 His scientific interests extended to rather speculative questions. Among the problems he remembered tackling was the possibility of achieving a balance between attraction and repulsion that would allow the poles of a globe, or a system of several globes, to reverse automatically and continuously. Unfortunately, he did not explain the proposed mechanism in sufficient detail for us to establish what exactly he had in mind.
 
-For a while, Wain seriously considered a musical career, learned to play the violin, and even wrote an opera that has not survived. In his autobiography, he specifically describes it as an opera composed entirely of choruses, quartettes, and duets. Dale remarks that its quality is difficult to judge, since nobody ever agreed to stage it.
+For a while, Wain seriously considered a musical career, learned to play the violin, and even wrote an opera, the whereabouts of whose manuscript remain unknown. In his autobiography, he specifically describes it as an opera composed entirely of choruses, quartettes, and duets. Dale remarks that its quality is difficult to judge, since nobody ever agreed to stage it.
+
+Interestingly, an additional detail emerges from Wain's obituary published in the *Yorkshire Evening Post on 6 July 1939*. Drawing on an interview with his sister Claire published in the Daily Telegraph, the newspaper reports that Wain's opera had attracted the interest of Sir Henry Wood, the celebrated British conductor best known for his association with the Promenade Concerts (the Proms). Claire added that this had happened before the First World War and that the opera had never been produced. Unfortunately, the article provides neither the title of the opera nor any details of Wain's dealings with Wood.
 
 Even after deciding to pursue an artistic career, Wain continued to devote considerable attention to music, chemistry, medicine, and the physical sciences. He regarded these activities not as distractions from his art, but as different ways of pursuing his interest in knowledge and discovery.
 
@@ -529,13 +531,11 @@ caption="Milk and Saucer Land"
 align="left"
 >}}
 
-As we have already seen, the author of the editorial introduction to Wain's 1899 autobiography believed that the artist possessed considerable literary talent and might eventually achieve as much fame as a writer as he had already achieved as an artist. Interestingly, some twenty-six years later, the author of the article in *Time & Tide* expressed much the same opinion:
+As we have already seen, the author of the editorial introduction to Wain's 1899 autobiography believed that the artist possessed considerable literary talent and might eventually achieve as much fame as a writer as he had already achieved as an artist. Interestingly, some twenty-six years later, the author of the article in **Time & Tide** expressed much the same opinion:
 
 > The popularity of Louis Wain as an artist has obscured his merits as an author. His literary work is distinguished by rare originality and power of description.
 
-Quite unexpectedly, Wain appears to have been interested not only in humorous stories about animals but also in considerably darker literary subjects. The author of the article singles out a story entitled **The Devil's Dip**, in which a mariner struggles against fate aboard a derelict barque. According to the writer, the intensity of its descriptions and its atmosphere of horror approached those of Edgar Allan Poe's work.
-
-The article even quotes a passage in which the unfortunate mariner, having already endured an agonising struggle, is confronted by an enormous wave beneath whose crest appear two sharp eyes and an array of ugly, grinning teeth.
+Quite unexpectedly, Wain appears to have been interested not only in humorous stories about animals but also in considerably darker literary subjects. The author of the article singles out a story entitled **The Devil's Dip**, comparing the intensity of its descriptions and its atmosphere of horror to the work of Edgar Allan Poe.
 
 The mystical and psychological aspects of Wain's literary work also reminded the author of another well-known writer of supernatural fiction:
 
@@ -547,7 +547,216 @@ The author concludes this discussion with an intriguing remark:
 
 > Louis Wain's literary works probe the deeper recesses of his nature. From among the pile of unpublished manuscripts lying in his study, a masterpiece may yet be disinterred.
 
-Unfortunately, I have not established what became of these unpublished manuscripts or how much of Wain's literary work of this kind has survived. It would certainly be interesting to examine these stories alongside his autobiographical writings and artwork.
+Unfortunately, I have not established what became of these unpublished manuscripts. However, thanks to Keegan of Catland, I was able to examine some of Wain's published literary works.
+
+#### The literary side of Louis Wain's Annual
+
+Despite what their name and covers might suggest, the volumes of *Louis Wain's Annual* were not simply collections of Wain's cat drawings. They were substantial illustrated literary publications, often running to well over a hundred pages and containing stories by a variety of authors, accompanied by illustrations.
+
+Wain himself occasionally contributed stories, some of which appear to have been aimed at a considerably more mature audience than one might expect. Two particularly interesting examples are:
+
+- [The Devil's Dip, published in the 1912 Annual](https://beta.distin.org/book/read/19).
+- [The Cat's Rubaiyat, published in the 1915 Annual](https://beta.distin.org/book/view/21).
+
+Interestingly, Louis was not the only member of the Wain family to contribute literary material to these publications. While reading the 1912 Annual, I also came across a story entitled **The Sixth Sense**, explicitly attributed to Miss Caroline Wain, Louis's eldest sister.
+
+Caroline's story is a curious combination of aviation adventure, supernatural fiction, and moral drama. Its protagonist is an experienced aviator who claims to possess two personalities, one physical and the other psychic:
+
+> My hand was sure and without tremor, for my brain was skilled in the work of the physical personality; but the other, the psychic—for I have two personalities—was a thousand times more sensitive and impressionable.
+
+During his flights, he perceives mysterious shadowy beings invisible to ordinary people and attempts to understand their nature:
+
+> My physical courage was not strong enough yet to enable the psychic personality to materialize even one of those shadows.
+
+Eventually, one of these beings asks him to save her daughter, promising to save his life in return. Following an aeroplane crash at sea, the protagonist is indeed rescued under extraordinary circumstances and ultimately fulfils his promise by sacrificing his aviation career.
+
+What struck me about this story was how closely some of its themes resemble subjects discussed by Louis in his autobiography of 1899: flying machines, unusual forms of perception, the materialisation of visions, and the relationship between the physical and the unseen worlds.
+
+Naturally, Caroline's story is a work of fiction, and there is no reason to interpret it as a description of her own experiences. Nevertheless, it offers an interesting glimpse into the literary and intellectual interests of the Wain family. Louis's fascination with supernatural phenomena and the nature of consciousness may not have been quite as unusual within his immediate family as one might initially suppose.
+
+#### The Devil's Dip (1912)
+
+Having read Caroline's story, I turned to Louis's own contribution to the same Annual. I must admit that I was not quite prepared for what I found there. *The Devil's Dip* is a curious mixture of maritime adventure, speculative science, supernatural horror, and Christian religious imagery. There is not a single cat in the entire story.
+
+The narrator is aboard a yacht in the Atlantic when an extraordinary celestial event takes place. Two stars are visible in the sky, but suddenly the larger one separates from its companion, becomes surrounded by mysterious fiery objects, and begins its descent toward the Earth:
+
+> A thing of awful grandeur seemed to happen to the big star. Thousands of immense fiery red fireflies sparkled and sputtered around it, and it shot out great tongues of lightning which lit up the firmament.
+
+The star plunges into the Atlantic, producing an enormous rotating mass of water, half a mile above the normal sea level and thirty miles in circumference. The yacht is carried toward this gigantic whirlpool, while monstrous sea creatures are thrown into the air and the ocean itself appears to boil.
+
+Interestingly, Wain devotes considerable attention to the physical mechanics of this extraordinary phenomenon. He describes the rotation of the celestial body, the movement of the water, the formation of steam, the behaviour of the yacht and its sails, and even the attraction between the two celestial bodies.
+
+This reminded me of a passage in his 1899 autobiography, in which he describes his attempts to work out a relationship between the forces of attraction and repulsion that would allow the poles of one or more globes to reverse automatically and continuously. The physics of the story is, of course, entirely fantastic. Nevertheless, the underlying fascination with mechanical forces and rotating celestial bodies appears consistent with Wain's earlier scientific interests.
+
+The explanation for the catastrophe, however, turns out to be religious rather than scientific. The helmsman identifies the falling celestial body as the Star of Bethlehem and the gigantic whirlpool as the entrance to Hell:
+
+> That is the Star of Bethlehem [...] And that hole is the Devil's Dip of the Atlantic. It is the gates of Hell, and the devil was struggling to get free again on to the earth to wreak his vengeance upon humanity.
+
+The star has intervened to prevent the Devil from escaping and to give humanity an opportunity to regenerate. The helmsman himself appears to be guided by some supernatural intelligence:
+
+> I can look where I please, for someone has seized hold of me and guides my hands, as long as I keep upright in my strength.
+
+The story concludes with another rather mysterious passage:
+
+> Another being seemed to take possession of him. His voice softened and mellowed and he spoke but two words, "I know!"
+
+The comparison with Edgar Allan Poe made by the author of the 1925 Time & Tide article is certainly understandable. In particular, the enormous oceanic whirlpool immediately reminded me of Poe's *A Descent into the Maelström* (1841), although I have no evidence that Wain drew directly upon that particular story.
+
+There is, however, a curious discrepancy. The Time & Tide article describes *The Devil's Dip* as a story about a mariner struggling against fate aboard a derelict barque and quotes a passage involving an enormous wave beneath whose crest appear two eyes and an array of grinning teeth.
+
+Neither this passage nor the derelict barque appears in the 1912 version I have examined. Whether the author was familiar with a different version of the story or simply confused it with another of Wain's works remains unclear.
+
+##### A rather unusual writing style
+
+I should point out that I am neither a literary scholar nor a native English speaker, so the following observations should be regarded primarily as my personal impressions as a reader. Nevertheless, I found Wain's prose remarkably unusual. Some of his expressions are quite strange, and there were sentences I had to read several times before I could understand precisely what he was attempting to describe.
+
+Consider, for instance, the following description of the yacht struggling against the waves:
+
+> Light as a paper boat she played jokes with the angry waters, and toyed with the churlish puffs of wind.
+
+Or this description of the storm:
+
+> Thousands of wandering waterspouts, tangled in a network of lightning, were shaken and shivered by the detonation of awful thunder peals.
+
+Wain seems determined to make virtually every element of the scene come alive. The water is angry, the wind is ill-tempered, the yacht plays jokes, and the waterspouts become entangled in lightning.
+
+There is also a considerable accumulation of adjectives expressing size, intensity, and horror: *awful*, *immense*, *terrific*, *tremendous*, *horrible*, *mighty*, and *fearful*. Images follow one another at such a rate that the reader is given little opportunity to absorb one before being confronted with the next.
+
+Another curious feature of the story is the almost complete absence of individual personalities. Although it is narrated in the first person, we learn virtually nothing about the narrator. The other characters are identified simply as the owner, the captain, the helmsman, and the mariners.
+
+This reminded me somewhat of Stanisław Lem's novel *Eden* (1959), in which the members of a spaceship crew are likewise referred to almost exclusively by their professional roles. More generally, I was reminded of the Russian writer Dmitry Merezhkovsky, whose characters often serve as representatives of philosophical or religious ideas.
+
+These are merely literary associations of my own, rather than suggestions of any direct influence. What interests me is that Wain's characters seem considerably less important than the ideas and images they are there to convey. Even the deaths of numerous crew members receive relatively little attention:
+
+> Many of the yacht's crew had died of terror and their bodies had been swept overboard into the waters...
+
+The narrative then immediately returns to the spectacle unfolding around the survivors.
+
+My overall impression is that Wain writes very much like a visual artist. He seems to have an exceptionally vivid and detailed picture in his mind, but occasionally struggles to translate that picture into words. Colour, light, movement, geometry, and scale receive considerably more attention than character development or dialogue.
+
+Rather than telling a conventional story, he appears to be describing an enormous moving picture.
+
+#### The Cat's Rubaiyat (1915)
+
+Wain's *The Cat's Rubaiyat*, published three years later, is an altogether different and, in my opinion, considerably more interesting literary work.
+
+First, the title deserves a little explanation. The word *rubaiyat* is the plural form of *rubai*, a traditional Persian poetic form consisting of four lines. In the English-speaking world, the term is particularly associated with the *Rubáiyát of Omar Khayyám*, a collection of verses attributed to the Persian poet, mathematician, and astronomer Omar Khayyam (1048–1131).
+
+The English rendering of these verses by Edward FitzGerald, first published in 1859, became an enormously influential literary work in its own right. It deals with such subjects as the passage of time, mortality, fate, the limitations of human knowledge, and the mysteries of existence.
+
+Wain's story is not written in verse. It is a philosophical narrative told from the perspective of a cat and divided into six episodes. Nevertheless, the connection with FitzGerald's work goes considerably beyond the title.
+
+In the fourth episode, Wain directly quotes the following lines:
+
+> There was a door to which I found no key; there was a veil past which I could not see.
+
+He then quotes another passage:
+
+> Then to the rolling Heaven itself I cried, asking 'What lamp had Destiny to guide her little children, stumbling in the dark?' And—'a blind understanding!' Heaven replied.
+
+These passages correspond, with minor changes in spelling and punctuation, to quatrains XXXII and XXXIII of [the first edition of FitzGerald's Rubáiyát](https://rpo.library.utoronto.ca/content/rubaiyat-omar-khayyam-0).
+
+This literary connection also helps explain Wain's deliberately archaic vocabulary and unusual sentence structure. The story is full of such expressions as *Lo*, *whence*, *athwart*, *methought*, and *ere*, and frequently reads like an attempt to reproduce the tone of philosophical poetry in prose.
+
+##### The great beyond
+
+One expression that repeatedly appears throughout the story is **the great beyond**. Its meaning seems to evolve as the narrative progresses. Initially, the cat reflects on the mysterious world of dreams and supernatural beings:
+
+> He who said that sleep had no messages is mistaken, for nature is alive in the slumbering pall of night, and realises her messages in fairy ardour.
+
+Interestingly, this is the passage quoted by the author of the 1925 Time & Tide article when discussing the psychic nature of Wain's literary work and comparing him to Algernon Blackwood. We can now identify its original source.
+
+The cat goes on to describe encounters with a thousand gnomes, with whom it plays and discusses philosophy:
+
+> Then do we fall to talking philosophy. How scenes of night are but the opening to a grander day, how striving sees a greater heaven, how suffering chastens the mind to conceive the grander sentiments...
+
+In the subsequent episodes, however, the great beyond becomes something much closer to the ordinary world.
+
+The cat lives in luxurious surroundings but has very little understanding of what takes place outside its room. It wonders where its possessions and food come from, why human beings behave in certain ways, and where they go when they leave.
+
+Eventually, it encounters experiences and emotions that it cannot fully comprehend: love, grief, death, jealousy, and conscience. The great beyond thus seems to represent not simply a supernatural or spiritual realm but everything that lies outside the limits of the cat's present understanding.
+
+##### Grief, affection, and the death of a child
+
+The second and third episodes of the story are particularly touching and rather unexpected in a publication associated with Wain's humorous illustrations.
+
+A baby is brought into the room, and the cat initially regards the child with curiosity. It observes how the baby brings joy to the adults around it and wonders why it cannot produce the same emotional response.
+
+The cat gradually becomes attached to the child. Then, quite abruptly, the third episode begins:
+
+> BABY has gone. Gone for ever.
+
+Although the child's death is not explicitly stated, the mother's black clothing, her tears, and the behaviour of those around her leave little doubt about the intended meaning of the scene.
+
+The cat attempts to comfort the grieving woman:
+
+> Her hot tears fall upon my coat, and she calls me. Poor deary! I am so sorry for her. I love her.
+
+It continues:
+
+> I purr and tell her so, and she picks me up and presses me close to her soft, warm cheek, and kisses me, and I stroke her with my cheek, and put my arm round her soft neck, and she sighs, and stops crying.
+
+What I find particularly interesting here is the sudden change in Wain's language. Much of the elaborate vocabulary and convoluted sentence structure disappears, replaced by relatively simple, direct, and genuinely moving expressions of affection.
+
+It is difficult not to be reminded of Wain's own recollections of his dying wife Emily and their cat Peter, who provided her with companionship and comfort during her illness.
+
+I would not suggest that the episode is necessarily autobiographical, but the resemblance is certainly worth noting.
+
+##### Conscience and the nature of thought
+
+In the fifth episode, the cat finds itself struggling against its natural instinct to kill a canary belonging to its owners.
+
+Wain presents conscience almost as an additional faculty of perception:
+
+> Conscience, that strange warning from the great beyond.
+
+The conflict between instinct and conscience is expressed in a particularly memorable sentence:
+
+> Conscience slept, and the savage came to life.
+
+Fortunately, the cat discovers some cold plovers intended for the owners' luncheon and eventually decides to steal one of these rather than attack the living canary. As Wain puts it:
+
+> I was forgiven my choice of evils.
+
+The sixth and final episode contains what I consider one of the most interesting philosophical ideas in either of the two stories.
+
+The cat observes its own shadow, noticing how its shape and proportions change depending on the position of the sun. Wain then uses this observation as a metaphor for human thought:
+
+> There was a substance which was always the same, well defined and clear cut, made in the making to a pattern, then as the sun changed its position, so thought, but a shadow of itself, elongated or contracted, spread out on the ground in many contortions, very unlike the original.
+
+Once again, the sentence itself is rather awkwardly constructed. The idea behind it, however, is quite interesting: an object may remain unchanged while its shadow becomes distorted and increasingly unlike the original. Similarly, our understanding of reality may become distorted even when the underlying reality has not changed.
+
+Wain illustrates this idea through the jealousy of the cat's mistress, who becomes increasingly anxious about the attention her husband pays to a female guest:
+
+> She suffered untold contortions of thought, like unto the shadows on the ground. She built her own elongated fears...
+
+I particularly like the way Wain takes an ordinary visual phenomenon and uses it to explain something as abstract as the distortion of human thought. It is another example of his tendency to approach philosophical questions through concrete visual images.
+
+The resolution of the episode is somewhat less clear. The cat destroys an artificial bird decorating the guest's hat, and this incident somehow restores harmony within the household:
+
+> The rest happened in the great Beyond, The wife was happy. Peace reigned.
+
+The story concludes with the cat apparently having acquired a new understanding of the world:
+
+> The great Beyond has opened my eyes.
+
+#### Some observations on Wain's literary work
+
+Despite the considerable differences between these two stories, I came away from them with much the same impression of Wain as a writer. His imagination was clearly rich, and some of his ideas are genuinely fascinating. At the same time, his prose is often uneven, unnecessarily complicated, and filled with rather unconventional word combinations.
+
+In *The Devil's Dip*, these difficulties are particularly apparent in the accumulation of visual descriptions. In *The Cat's Rubaiyat*, they become more noticeable when Wain attempts to express abstract philosophical ideas.
+
+What is particularly interesting is that Wain's characters frequently seem to exist primarily as a means of exploring those ideas. Even the cat in *The Cat's Rubaiyat* is, to a considerable extent, a philosophical observer attempting to understand a world that lies beyond the limits of its perception.
+
+The comparison with Caroline's story is also revealing. Both siblings write about unusual forms of perception, supernatural intervention, and the relationship between the physical and unseen worlds. Both *The Sixth Sense* and *The Devil's Dip* even involve people being saved from disaster at sea by supernatural forces.
+
+Caroline's story, however, follows a much more conventional narrative structure. Its protagonist has a personal history, a conflict with another character, and a difficult moral decision to make. The supernatural elements serve the development of the plot, whereas in Louis's story the plot often seems secondary to the extraordinary images and ideas he wishes to convey.
+
+Whether Wain was a particularly accomplished literary writer is, of course, open to debate. Personally, I find his ideas and visual imagination more impressive than his handling of prose, although some passages demonstrate a remarkable degree of emotional sensitivity.
+
+Given the subject of this article, I should also stress that I do not regard the unusual language or supernatural content of these stories as evidence of mental illness. Mysticism, religious imagery, and unconventional philosophical speculation were hardly unique to Wain, as his sister's literary contribution rather neatly demonstrates.
+
+What these works do offer is another perspective on his creative personality. They reveal interests that extend well beyond the humorous depiction of cats: the nature of consciousness, the limitations of perception, the relationship between thought and reality, morality, death, and humanity's place in the universe.
 
 ### Collingwood Ingram's recollections
 
@@ -625,6 +834,14 @@ At the same time, America itself was far from entirely to Wain's liking. In his 
 ### Louis Wain as an inventor: the Swiss patent of 1913
 
 Toward the end of the trip, Wain's love of the "physical sciences" reportedly got him into trouble once again. According to a story recounted by Dale, he met a man who promised to create some marvelous lamp that would work without oil and revolutionize the market. Wain believed the inventor and supposedly invested his savings in the failed scheme. Dale, however, was unable to confirm the story with confidence.
+
+Interestingly, several contemporary publications mention financial losses of a similar nature. The 1925 biographical article in Time & Tide states that a company in which Wain had invested all his savings ceased operations following the outbreak of the First World War. The Daily Express of 18 May 1931 also mentions the loss of his savings in a company, although neither publication identifies the enterprise or explains what it was engaged in.
+
+A considerably more specific account appears in Wain's obituary published in the Yorkshire Evening Post on 6 July 1939, which draws on an interview with his sister Claire:
+
+> Mr. Wain was commercially interested, just before the war, in a scheme for using crude oil, but the war killed the venture and he suffered serious financial loss.
+
+Curiously, this account describes a commercial venture involving the use of crude oil rather than an invention intended to dispense with oil altogether. It also attributes the failure of the enterprise to the outbreak of the war.
 
 Interestingly, there is surviving documentary evidence of Wain's involvement in the development of an oil-burning device. A search of Espacenet, the patent database maintained by the European Patent Office (EPO), reveals [Swiss patent No. 61081 (CH61081A)](https://worldwide.espacenet.com/patent/search/family/004304384/publication/CH61081A?q=pn=CH61081A), entitled *Ölbrenner* (oil burner).
 
@@ -758,19 +975,29 @@ This version would be consistent with what we know about the manufacture of the 
 
 Given the circumstances in which the article was written, it seems reasonable to suppose that the information came from Claire or another member of the Wain family, although the passage itself is not presented as a direct quotation.
 
-We therefore have at least three versions of the story:
+A third early account of the incident was identified by Keegan of Catland, in Wain's obituary published in the Yorkshire Evening Post on 6 July 1939. Drawing on an interview with Claire Wain published in the Daily Telegraph, the newspaper provides the following account:
 
-| Detail | Time & Tide, 1925 | Daily Express, 1931 | Common later account |
-|---|---|---|---|
-| Cargo | Futurist china cats manufactured abroad | Wain's models | A shipment of ceramic figurines |
-| Destination | Not specified | England | America |
-| Responsibility | Not specified | The Germans | A German submarine |
-| Name of the vessel | Not specified | Not specified | Unknown |
-| Exact date | Not specified | Not specified | Usually associated with 1914 |
+> He had another war loss. Some of the big London stores were going to sell china cats made from his drawings, and the order was placed with a Continental firm. The ship was torpedoed and they were all lost.
 
-The discrepancy concerning the destination is especially significant. If the 1931 account accurately reflects the family's recollection of the incident, then searching exclusively for a ship bound for America might mean looking in entirely the wrong direction.
+This account is consistent with the 1931 version and adds two significant details: the figurines were intended for sale in major London stores, and the manufacturing order had been placed with a Continental firm. The latter is consistent with what we know about the production of Wain's ceramics in Austria and Germany.
 
-At the same time, the two early newspaper accounts should not necessarily be regarded as independent corroboration of the event. Both may ultimately derive from the same story circulated by Wain's family or the organizers of the fundraising campaign.
+Although the ship's destination is not explicitly stated here, the commercial circumstances of the shipment once again point toward the British rather than the American market. The newspaper does not, however, identify the manufacturer, the nationality of the vessel, or who was responsible for torpedoing it.
+
+We therefore have at least four accounts of the story:
+
+| Detail | Time & Tide, 1925 | Daily Express, 1931 | Yorkshire Evening Post, 1939 | Common later account |
+|---|---|---|---|---|
+| Cargo | Futurist china cats manufactured abroad | Wain's models | China cats | A shipment of ceramic figurines |
+| Manufacturer | Unnamed, based abroad | Not specified | A Continental firm | Not specified |
+| Destination | Not specified | England | Not explicitly stated, presumably England | America |
+| Intended market | Not specified | England | Major London stores | America |
+| Responsibility | Not specified | The Germans | Not specified | A German submarine |
+| Name of the vessel | Not specified | Not specified | Not specified | Unknown |
+| Exact date | Not specified | Not specified | Not specified | Usually associated with 1914 |
+
+The discrepancy concerning the destination is especially significant. Two newspaper accounts published during Wain's lifetime or immediately after his death associate the shipment with the British market, while none of the three early sources mentions America at all. If these publications accurately reflect the Wain family's recollections, then searching exclusively for a ship bound for America might mean looking in entirely the wrong direction.
+
+At the same time, the three early accounts should not necessarily be regarded as independent corroboration of the event. All three may ultimately derive from the same story circulated by Wain's family or the organizers of the fundraising campaign. In particular, the 1931 and 1939 publications are associated with interviews given by Claire Wain. Nevertheless, the consistency with which the British market appears in these two accounts deserves attention.
 
 The American and New Zealand advertisements discussed above add another dimension to the mystery. They demonstrate that, whatever happened to the allegedly torpedoed cargo, Wain's figurines continued to be offered for sale internationally during the war. This does not rule out the loss of a separate shipment bound for America, nor does it establish that the ceramic venture was financially successful. It does, however, make it difficult to accept an overly simplistic account in which the destruction of a single cargo immediately brought the entire enterprise to an end.
 
@@ -1342,7 +1569,7 @@ Taken as a whole, nearly five years of Bethlem records do not show any simple pa
 
 ### Letter
 
-Interestingly, the case file also contains a letter written by Wain himself to Dr John Porter-Phillips, one of the doctors at Bethlem. The exact date is difficult to decipher: it could be read as *6 Oct* (6 October) or *6th 26* (26 June). Keegan of Catland, however, suggests that the handwritten date reads *Oct 26* (26 October), which would also agree with the date given by Dale. The year, *1928*, is clearly legible.
+Interestingly, the case file also contains a letter written by Wain himself to Dr John Porter-Phillips, one of the doctors at Bethlem. The exact date is difficult to decipher: it could be read as **6 Oct** (6 October) or **6th 26** (26 June). Keegan, the founder of Catland, initially suggested reading it as **Oct 26** (26 October), but subsequently noted that Dale dates the letter to 28 October and considers his reading more reliable, given that he likely had better access to the original document. The year, **1928**, is clearly legible.
 
 The document is written in fairly neat and even handwriting and is undoubtedly of interest. Some words are still extremely difficult to make out, so the transcription below should be treated as provisional; uncertain readings are marked in brackets.
 
@@ -1438,6 +1665,10 @@ align="left"
 >}}
 
 He continued to draw cats, but now also turned to other subjects — producing brightly coloured landscapes, strange scenes with rivers, and decorative compositions in which stylised feline forms were sometimes hidden. His sisters rather dismissively called some of these patterned works "wallpaper rubbish", since they did not consider them suitable for sale. Yet the complexity and detail of such drawings also show just how delicate and intricate the work Louis was still capable of producing could be.
+
+This is also supported by Claire's recollections published in the Yorkshire Evening Post on 6 July 1939, shortly after her brother's death:
+
+> All the years he was in Napsbury Mental Hospital Louis painted, but many of his works he gave away to patients and the staff. That was his pleasure.
 
 Interestingly, Dale says that when drawing cats, Wain continued to use an old professional trick: he would find human faces in magazines with the expression he wanted and transfer that expression to a cat's face. He was particularly fond of the face of Bull Montana, a popular film actor of the period.
 
