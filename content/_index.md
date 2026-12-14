@@ -56,6 +56,9 @@ draft: false
       <a href="https://catandmouseteam.xyz/" target="_blank" rel="noopener">Cat &amp; Mouse team</a> &mdash; translations, writing &amp; research
     </li>
     <li>
+      <a href="/posts/louis-wain-illness-art-historical-evidence/" target="_blank" rel="noopener">Louis Wain: Life, Art, and Mental Illness</a> &mdash; an extensive historical study of the British cat artist, based on archival documents, medical records, contemporary newspapers, and original research.
+    </li>
+    <li>
       <a href="/tags/witcher-return-to-elysium/" target="_blank" rel="noopener">The Witcher: Return to Elysium</a> &mdash; a fanfiction inspired by the worlds of The Witcher and Disco Elysium. A detective story mixed with various philosophical reflections.
     </li>
     <li>
