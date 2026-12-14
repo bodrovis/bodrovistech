@@ -108,9 +108,11 @@ Louis appears to have been a rather sickly child. He was also born with a cleft 
 
 One particularly valuable source for this period of Wain's life is his autobiographical article, **"In the Days of My Youth. Chapters of Autobiography. LXV.—Louis Wain,"** published in *Mainly About People* (M.A.P.) on 9 September 1899, pp. 228–230. I was able to locate the original issue through NewspaperArchive and examine the complete article. Written when Wain was 39, some twenty-five years before his hospitalisation, it provides a remarkably detailed account of his childhood, intellectual interests, early career, and personal experiences.
 
-A biographical article published in *Time & Tide* on 18 December 1925, under the heading "Personalities and Power: Louis Wain," also states that Wain was educated by the Christian Brothers and private tutors. The latter is consistent with Wain's own autobiography, although he does not specifically mention the Christian Brothers. Although this article was published during Wain's lifetime, it contains several identifiable biographical inaccuracies, including the date of his hospitalisation and the year of publication of his famous Christmas illustration. Its other claims should therefore be treated with some caution.
+As we will see, some of Wain's recollections are difficult to verify, and others contain identifiable inaccuracies. Nevertheless, his autobiography is especially valuable because it allows us to examine his own account of his experiences before they became the subject of later psychiatric and biographical interpretations.
 
-As we will see, some of these recollections are difficult to verify, and others contain identifiable inaccuracies. Nevertheless, the article is especially valuable because it allows us to examine Wain's own account of his experiences before they became the subject of later psychiatric and biographical interpretations.
+Another source to which we will return on several occasions is the biographical article ["Personalities and Power: Louis Wain"](https://beta.distin.org/article/view/112), published in *Time & Tide* on 18 December 1925. It contains a number of interesting details concerning Wain's education, personality, artistic and literary work, and financial difficulties.
+
+Although this article was published during Wain's lifetime, it contains several identifiable biographical inaccuracies. For instance, it incorrectly dates his admission to a psychiatric hospital to 1923 rather than 1924 and the publication of his famous Christmas cat illustration to 1883 rather than 1886. There are also inaccuracies concerning his family and marriage. Its other claims should therefore be treated with some caution, particularly where independent corroboration is unavailable.
 
 ### Childhood visions and unusual experiences
 
@@ -143,6 +145,8 @@ Whether some of his childhood experiences could be classified as hallucinations 
 What we can establish, however, is that Wain was already discussing unusual visual experiences, spiritualist ideas, and their relationship to artistic creation in 1899, long before his admission to a psychiatric hospital.
 
 ### Education, music, and scientific interests
+
+The 1925 article in *Time & Tide* states that Wain was educated by the Christian Brothers and private tutors. The latter is consistent with Wain's own autobiography, although he does not specifically mention the Christian Brothers.
 
 As he grew older, Wain became interested in politics, music, art, chemistry, and all sorts of scientific questions, and by his own account he spent a long time unable to decide which attracted him most.
 
@@ -178,9 +182,7 @@ In the summer of 1881, he even briefly left home, determined to make his own way
 
 > The fateful day when the real work of life commenced was when I broke away from home ties to force my way in the world. It seemed almost the prompting of a visionary other being which dangled an insight into knowledge in the skies far ahead, and said: "There is your road, there your goal; now fight for it!"
 
-The wording is worth preserving here. Wain describes the experience as being almost like the prompting of another, visionary being, rather than unequivocally claiming that an external entity appeared and spoke to him.
-
-Wain's autobiographical stories should, however, be treated with some caution. He claimed that as a young man he lived a luxurious social life in Mayfair, mixed with influential people, and could count on their patronage, even though he remained heavily dependent on his mother's money. Dale doubts that this account should be taken too literally: the "powerful and intellectual friends" Wain later remembered remain entirely unidentified.
+The wording is worth preserving here. Wain describes the experience as being almost like the prompting of another, visionary being, rather than unequivocally claiming that an external entity appeared and spoke to him. He claimed that as a young man he lived a luxurious social life in Mayfair, mixed with influential people, and could count on their patronage, even though he remained heavily dependent on his mother's money. Dale doubts that this account should be taken too literally: the "powerful and intellectual friends" Wain later remembered remain entirely unidentified.
 
 In any case, money was always short. According to his autobiography, after spending a fortnight offering Christmas card designs to publishers, Wain earned enough money to rent an unfurnished room and purchase a table and chair. His attempt to sleep in the chair over the table lasted only one night, after which he returned to the comfort of his bedroom at the family home while continuing to work in his rented room during the day.
 
@@ -473,7 +475,7 @@ caption="Scholar At Work"
 
 >}}
 
-As you have probably gathered by now, Wain's scientific ideas were, to put it mildly, rather unconventional. For example, he tried to explain Peter's calming effect on the sick Emily through electricity — a subject that, in those days, seemed to fascinate almost everyone. In Wain's view, the cat was a small "electric battery," his wife a larger one, and the transfer of some kind of electrical fluid from one body to the other supposedly produced that pleasant warmth. Wain even tried to determine the nature of this electricity and work out the role of positive and negative charges, although the exact course of his reasoning has not survived.
+As we have already seen, Wain's interest in electricity had manifested itself in his attempts to explain Peter's soothing effect on Emily. Over the following years, he developed increasingly elaborate theories about the electrical and magnetic properties of cats.
 
 The journalist Stanhope Sprigg wrote about these ideas in an article from the late 1890s. Wain seriously argued that cats possessed a kind of magnetic property: at one point, he became convinced that they preferred to move northward and even aligned their bodies with the points of the compass. He connected this with the "electrical force" of their fur and imagined the cat as a kind of miniature lightning conductor whose orientation depended on the animal's positive or negative "temperament." According to Wain, these ideas were inspired in part by observations of London cats, which supposedly preferred to travel along walls running in particular directions.
 
@@ -742,11 +744,7 @@ The story concludes with the cat apparently having acquired a new understanding 
 
 #### Some observations on Wain's literary work
 
-Despite the considerable differences between these two stories, I came away from them with much the same impression of Wain as a writer. His imagination was clearly rich, and some of his ideas are genuinely fascinating. At the same time, his prose is often uneven, unnecessarily complicated, and filled with rather unconventional word combinations.
-
-In *The Devil's Dip*, these difficulties are particularly apparent in the accumulation of visual descriptions. In *The Cat's Rubaiyat*, they become more noticeable when Wain attempts to express abstract philosophical ideas.
-
-What is particularly interesting is that Wain's characters frequently seem to exist primarily as a means of exploring those ideas. Even the cat in *The Cat's Rubaiyat* is, to a considerable extent, a philosophical observer attempting to understand a world that lies beyond the limits of its perception.
+Despite the considerable differences between these two stories, I came away from them with much the same impression of Wain as a writer. His imagination and philosophical interests are often more impressive than his handling of prose. In The Devil's Dip, this is particularly apparent in the accumulation of visual descriptions, while in The Cat's Rubaiyat it becomes noticeable when he attempts to express abstract ideas. In both works, the characters often seem secondary to the ideas they are there to convey.
 
 The comparison with Caroline's story is also revealing. Both siblings write about unusual forms of perception, supernatural intervention, and the relationship between the physical and unseen worlds. Both *The Sixth Sense* and *The Devil's Dip* even involve people being saved from disaster at sea by supernatural forces.
 
@@ -882,9 +880,23 @@ caption="The Lucky Futurist Cat and his Meow Meow Notes"
 align="left"
 >}}
 
-There is some confusion about the number of models. Dale writes of nine designs, and old auction catalogs also usually speak of a group of nine produced models. [However, a later study of registration records suggests](https://www.tennants.co.uk/discover/news-insights/louis-wain-his-lucky-mascots/) that Max Emanuel registered a total of nineteen designs in May and June 1914 — mostly cats, but also two pigs and a dog.
+There has long been some confusion about the number of designs and models produced as part of this project. Dale mentions nine designs, and older auction catalogues often refer to a series of nine models. However, [a later examination of the British design registration records](https://www.tennants.co.uk/discover/news-insights/louis-wain-his-lucky-mascots/) puts the number of designs registered by Max Emanuel at nineteen — mostly cats, but also two pigs and a dog.
 
-Research carried out by the [Catland project](https://beta.distin.org/) suggests that there were ten large and ten small designs overall. The discrepancy may reflect the distinction between registered designs and models that actually went into production, although the exact relationship between these figures remains unclear.
+Thanks to additional research carried out by Keegan, the founder of [Catland](https://beta.distin.org/), it is now possible to explain this discrepancy in considerably greater detail. According to her findings, the designs were registered in three stages:
+
+- May 1914: nine designs for large figurines.
+- June 1914: nine designs for small figurines.
+- November 1914: one additional design for an ashtray.
+
+This brings the total number of registered designs to nineteen. Keegan suggests that the figure of nine given in the original 1968 edition of Dale's biography may have resulted from his having identified only the second group of registrations, concerning the smaller figurines.
+
+Curiously, the confusion is also apparent in Wain's own biographical entries in *Who's Who*. Earlier editions mention nineteen designs, whereas in the 1923 edition this number was inexplicably reduced to nine, a figure that was subsequently carried over into later editions. Both Dale's biography and these later entries may have contributed to the widespread belief that the series consisted of only nine designs.
+
+There is, however, a further distinction to be made between the number of registered designs and the number of actual ceramic models. One of the registered designs was used to produce two substantially different models: a [large version](https://beta.distin.org/ceramics/view/8) and a [small version](https://beta.distin.org/ceramics/view/9).
+
+The smaller version is consistent with the other small figurines in terms of its manufacturing origins, simpler detailing, and more limited colour palette, while the larger version shares the characteristics of the other large figurines. It therefore makes sense to regard them as two distinct ceramic models, despite their sharing a registered design.
+
+In other words, the figures of nineteen and twenty are not contradictory: Wain produced nineteen registered designs for Max Emanuel, which resulted in twenty distinct ceramic models — ten large and ten small, according to Catland's classification.
 
 The manufacturing history of the figurines also appears to have been considerably more complicated than Dale's account might suggest. Based on surviving examples, factory marks, and contemporary advertisements, the Catland researchers distinguish four principal production groups:
 
@@ -896,8 +908,8 @@ The manufacturing history of the figurines also appears to have been considerabl
 {{< gallery
 src="/img/wain_cats_figurines.jpg"
 preview="/img/wain_cats_figurines.jpg"
-alt="Luis with his cat figurines"
-caption="Luis with his cat figurines"
+alt="Louis with his cat figurines"
+caption="Louis with his cat figurines"
 align="left"
 >}}
 
@@ -905,7 +917,7 @@ Interestingly, some of the post-war figurines were apparently rebranded as "Feli
 
 The original figurines were sometimes decorated with paper stickers in the shape of lucky horseshoes, bearing individual names and amusing slogans. A [1914 advertisement for John Walsh's department store](https://beta.distin.org/article/view/113) also indicates that the large models were available in six different colors. In other words, this was a fairly elaborate commercial venture, with multiple manufacturers, different sizes and color schemes, distinctive branding, and public appearances by the artist himself.
 
-Dale describes the figurines without much enthusiasm and suspects that Wain deliberately made them as provocative and absurd as possible in order to attract attention. For our purposes, however, they are interesting for another reason: well before the First World War, Wain was already quite consciously experimenting with unusual, distorted, and "futuristic" cat images. So the strangeness of his later work does not by itself give us any convenient scale of the artist's mental condition.
+Dale describes the figurines without much enthusiasm and suspects that Wain deliberately made them as provocative and absurd as possible in order to attract attention. For our purposes, however, they are interesting for another reason: before the outbreak of the First World War, Wain was already quite consciously experimenting with unusual, distorted, and "futuristic" cat images. So the strangeness of his later work does not by itself give us any convenient scale of the artist's mental condition.
 
 #### Commercial distribution
 
@@ -961,7 +973,7 @@ Interestingly, the original wording is considerably less specific than some of t
 
 Thus, we can establish that the story was already circulating in December 1925, during the campaign to raise funds for Wain, rather than being an invention of his later biographers. Whether it originated during that campaign or had been circulating earlier remains unclear.
 
-There are, however, good reasons to treat this particular source with caution. The same article incorrectly dates Wain's admission to a psychiatric hospital to 1923 and the publication of his famous Christmas cat illustration to 1883 rather than 1886. It also contains several other inaccuracies concerning his family and marriage.
+As noted earlier, the Time & Tide article contains several identifiable biographical inaccuracies, so its account of the incident should also be treated with caution.
 
 Thanks to the Catland researchers, I subsequently came across another, considerably more interesting account of the incident. It appeared in the **Daily Express** on 18 May 1931, in an article entitled ["Sisters' Fight to Save Famous Artist's Home"](https://beta.distin.org/article/view/173).
 
@@ -1037,9 +1049,7 @@ Some interesting details of Wain's financial troubles can also be found in the p
 
 > On the outbreak of war the closing down of a company in which the whole of his savings were invested, left Wain a ruined man. At the very time he was called upon to adapt himself to changed conditions of life, a cinema contract which would have tided him over his difficulties fell through owing to an accident on an omnibus, which caused severe concussion.
 
-Unfortunately, the author identifies neither the company in which Wain had invested his money nor the parties involved in the cinema project. It is tempting to connect the former episode with the Swiss oil burner patent discussed earlier and Dale's account of Wain's unfortunate investment in an American inventor's scheme, but there is currently no documentary evidence linking these events.
-
-As for the cinema contract, this detail is particularly interesting in light of Wain's subsequent experiments with animation. If the author's account is accurate, an opportunity to work in the film industry had already presented itself to Wain in 1914.
+We have already discussed the possible identity of this company in connection with Wain's Swiss oil burner patent. The reference to a cinema contract, however, is particularly interesting in light of his subsequent experiments with animation. If the author's account is accurate, an opportunity to work in the film industry had already presented itself to Wain in 1914. Unfortunately, the article does not identify the parties involved in the project.
 
 {{< gallery
 
@@ -1145,7 +1155,7 @@ According to Dale, Wain even absconded from the hospital one day in August, boar
 
 ## Documents from Springfield
 
-To learn more about the first period of Wain's hospitalization, we contacted The London Archives, which holds the records of Springfield Hospital under the reference `H46/SP`. No individual case file comparable to the surviving Bethlem material could be found: Wain's name does not appear among the available case papers in series `H46/SP/B/09/002`.
+Wain does, however, appear in several surviving registers covering his admission, treatment, and eventual transfer to Bethlem Royal Hospital.
 
 {{< gallery
 
