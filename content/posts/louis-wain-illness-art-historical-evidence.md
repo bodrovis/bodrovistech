@@ -839,9 +839,52 @@ This does not invalidate Ingram's testimony, but it is worth bearing in mind whe
 
 ### Mental illness in the Wain family
 
-Despite Louis's success, the Wain family was constantly short of money. Their lives were also overshadowed by the fact that his sister Marie began to suffer from a serious mental disorder. By 1901, her condition had deteriorated to the point that the family was forced to place her in the East Kent County Lunatic Asylum at Chartham. Marie died there in 1913 without ever leaving the institution.
+Despite Louis's success, the Wain family was constantly short of money. Their lives were also overshadowed by the fact that his sister Marie began to suffer from a serious mental disorder. According to Dale, by 1901 her condition had deteriorated to the point that the family was forced to place her in the East Kent County Lunatic Asylum at Chartham, where she was admitted on 4 March 1901. Marie died on 3 March 1913 without ever leaving the institution.
 
-At least, that is the account given by Dale, and I tried to verify it by contacting the Kent Archives. Judging by the archivist's response, the story may well be supported by surviving records: the `MH/T3` collection contains a female casebook for 1900–1901 (`MH/T3/Mc12`), as well as later casebooks and death registers covering the relevant period. The records themselves have not been digitized, however, and can only be consulted in the reading room or through the archive's paid research and copying service. So for now, I cannot claim to have personally verified Marie's individual record. Any sufficiently curious reader who wants to take this particular branch of the investigation further can contact the Kent Archives and request a search of the relevant volumes.
+I attempted to verify these claims independently and, in the process, discovered a rather curious discrepancy in the official records concerning Marie's age.
+
+#### Census records and Marie's age
+
+In the 1871 census of England and Wales, Marie appears as a four-year-old daughter of the Wain family, born in Marylebone, Middlesex. In the [1881 census](https://www.familysearch.org/ark:/61903/1:1:Q273-CBBH?lang=en), she is recorded as Marie L. Wain, aged fourteen, with the same place of birth. In both cases, her occupation is given as *Scholar*.
+
+The information provided by these two censuses, conducted ten years apart, is therefore consistent and places Marie's birth in approximately 1866–1867.
+
+Unfortunately, despite fairly extensive searches of the General Register Office (GRO) and FreeBMD indexes, I have been unable to locate her birth registration. I searched both by the surname Wain and using her mother's maiden surname (Boiteux), although I was able to locate birth registrations for some of Louis's other sisters.
+
+My searches of the Roman Catholic baptismal registers available online were equally unsuccessful. However, not all parish registers have been digitised, so the question of Marie's exact date of birth remains open.
+
+#### Marie's death registration
+
+I was, however, able to locate and purchase a digital image of Marie's original death registration through the [General Register Office](https://www.gro.gov.uk/gro/content/certificates/). The document provides the following information:
+
+- Name: Marie Wain.
+- Date of death: 3 March 1913.
+- Place of death: Kent County Lunatic Asylum, Chartham.
+- Age: 42 years.
+- Marital status and place of origin: *A Spinster from Westgate-on-Sea*.
+- Causes of death: colitis (7 days) and pleurisy (3 weeks).
+- Causes of death certified by G. C. FitzGerald, M.D.
+- Informant: Norman H. Sibley, Resident Clerk & Steward, Kent County Asylum, Chartham.
+- Date of registration: 7 March 1913.
+
+Archival reference: General Register Office, Bridge registration district, March quarter 1913, vol. 2a, p. 1242, entry no. 398.
+
+The date and place of Marie's death given by Dale are thus independently confirmed by the original civil registration record. As for the causes of death, the document lists two physical illnesses rather than a psychiatric condition.
+
+Curiously, however, Marie's recorded age of 42 is inconsistent with the information provided by both censuses. If the census records are accurate, she would have been 45 or 46 at the time of her death. Given that the death was registered on information supplied by a hospital official rather than a family member, it is possible that an incorrect age had been entered into Marie's hospital records at some earlier point. This is, of course, only a hypothesis that remains to be tested against the surviving documentation.
+
+#### Searching for Marie's medical records
+
+In August 2026, I contacted the Kent Archives and Local History Service to establish whether any of Marie's medical records had survived. According to the archivist's response, the `MH/T3` collection contains at least two volumes of case notes that are of particular interest to our investigation:
+
+- `MH/T3/Mc12` — Case book L: female patients (indexed), 1900–1901, available on microfilm `MF56`.
+- `MH/T3/Mc19` — Continuation of case books: female patients (indexed), 1909–1924.
+
+The records are not available to consult online, but the archive offers a paid research and copying service.
+
+On 14 December 2026, having obtained the census information and Marie's original death registration, I submitted a formal research request to the archive. I am particularly interested in locating her initial case notes, the diagnosis recorded by her doctors, the circumstances of her admission, any recorded family medical history, and subsequent clinical observations.
+
+At the time of writing, Marie's presence in the aforementioned casebooks has yet to be confirmed. Nor have I been able to independently verify the admission date given by Dale or establish whether she remained at the hospital continuously until her death.
 
 While the history of Marie's illness is certainly relevant to our investigation, without access to her medical records it would be premature to speculate about the precise nature of her condition or its possible relationship to the illness for which Louis would later be hospitalised.
 
