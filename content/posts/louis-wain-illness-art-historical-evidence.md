@@ -632,9 +632,11 @@ The story concludes with another rather mysterious passage:
 
 The comparison with Edgar Allan Poe made by the author of the 1925 Time & Tide article is certainly understandable. In particular, the enormous oceanic whirlpool immediately reminded me of Poe's *A Descent into the Maelström* (1841), although I have no evidence that Wain drew directly upon that particular story.
 
-There is, however, a curious discrepancy. The Time & Tide article describes *The Devil's Dip* as a story about a mariner struggling against fate aboard a derelict barque and quotes a passage involving an enormous wave beneath whose crest appear two eyes and an array of grinning teeth.
+There is, however, one curious discrepancy. The author of the Time & Tide article describes *The Devil's Dip* as a story about a mariner struggling against fate aboard a derelict barque and quotes a passage in which two eyes and an array of ugly, grinning teeth appear beneath the crest of an enormous wave.
 
-Neither this passage nor the derelict barque appears in the 1912 version I have examined. Whether the author was familiar with a different version of the story or simply confused it with another of Wain's works remains unclear.
+Neither this passage nor the derelict barque appears in the 1912 version of the story that I examined. Initially, I wondered whether the author of the article might have been familiar with a different version of the work. However, thanks to additional material supplied by Keegan, the mystery has now been resolved: both the quoted passage and the description of the derelict barque appear in another of Wain's stories, *Where Mystery Reigns Supreme*, published in 1907.
+
+It therefore appears that the author of the Time & Tide article simply confused two of Wain's literary works. We will return to the 1907 story shortly.
 
 ##### A rather unusual writing style
 
@@ -811,6 +813,38 @@ Whether Wain was a particularly accomplished literary writer is, of course, open
 Given the subject of this article, I should also stress that I do not regard the unusual language or supernatural content of these stories as evidence of mental illness. Mysticism, religious imagery, and unconventional philosophical speculation were hardly unique to Wain, as his sister's literary contribution rather neatly demonstrates.
 
 What these works do offer is another perspective on his creative personality. They reveal interests that extend well beyond the humorous depiction of cats: the nature of consciousness, the limitations of perception, the relationship between thought and reality, morality, death, and humanity's place in the universe.
+
+#### Other works of fantasy fiction by Wain
+
+In December 2026, Keegan sent me copies of two more fantasy stories written and illustrated by Wain and published in his annuals.
+
+The first, *Where Mystery Reigns Supreme*, appeared in the 1907 edition of *Louis Wain's Annual* and, according to Keegan, was the first story written by Wain himself to be published in one of his annuals.
+
+The protagonist is a helmsman named Bill who, following a terrible storm in the Atlantic Ocean, is swept overboard along with the ship's wheel and a shark whose jaws have closed around it. Miraculously finding himself inside an enormous air bubble at the bottom of the ocean, he witnesses a series of fantastic underwater phenomena, including a volcanic eruption. Eventually, he is rescued by a passing ocean liner, whose crew he warns of the impending danger.
+
+Of all the literary works by Wain that I have read, this one is perhaps the closest to conventional adventure fiction with elements of fantasy. Particularly interesting are the author's attempts to explain extraordinary events through physical phenomena, including water pressure and the thermal expansion of air. This brings to mind Wain's scientific interests, which he discussed in his autobiography.
+
+Moreover, it was in this very story that I discovered the passage about a green wave with eyes and grinning teeth quoted in the 1925 Time & Tide article. As we have already seen, the author of that article apparently confused *Where Mystery Reigns Supreme* with *The Devil's Dip*.
+
+The second story, *The Phantom Ship*, was published in the 1914 edition of *Louis Wain's Annual*. This is a considerably more abstract work, taking the form of something akin to a philosophical allegory.
+
+Its unnamed protagonist finds himself aboard a phantom ship inhabited by supernatural beings. Having retained something of his earthly nature, he resists the destructive activities of the crew and saves mariners from certain death. However, he can only free himself from the ship's influence by overcoming his own obstinacy and recovering the love of a woman whom he drove away during his earthly life.
+
+What I find particularly interesting is that love is presented here almost as a fundamental force of the universe:
+
+> There was but one key which could conquer all nature and its powers—Love; and love never lives and thrives with obstinacy.
+
+This story provides a particularly striking example of Wain's tendency, already noted above, to write about ideas rather than people. The characters have neither names nor clearly defined individual personalities, while spectacular natural and cosmic phenomena serve as expressions of the protagonist's inner moral struggle.
+
+Equally characteristic is Wain's description of the inhabitants of the phantom ship:
+
+> Strange indefinable colours belonging to another world, which had music and movement as an essential part of them.
+
+Such imagery is particularly interesting in light of Wain's passion for music and his own remarks about his ability to visualise his thoughts.
+
+Both stories also share a number of recurring motifs with *The Devil's Dip*: the ocean, mysterious natural phenomena, sea monsters, extraordinary visual effects, and forces beyond human comprehension. Such imagery appears to have occupied a considerable place in Wain's literary imagination.
+
+At the same time, the mystical and fantastic elements of these stories should hardly be regarded in themselves as evidence of mental illness. These are deliberately constructed works of fiction with their own internal logic and philosophical content.
 
 ### Collingwood Ingram's recollections
 
@@ -1069,7 +1103,7 @@ caption="The Lucky Bully Bulldog"
 align="left"
 >}}
 
-In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. Dale, however, treats the story with caution: he was unable to identify the ship or find convincing confirmation that the episode really happened.
+In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. However, as we shall see, the early sources tell a somewhat different story, and the American destination appears in Dale's biography merely as a hypothesis.
 
 I was able to locate an early account of this supposed incident in the 18 December 1925 issue of **Time & Tide**, in a biographical article entitled ["Personalities and Power: Louis Wain"](https://beta.distin.org/article/view/112). The relevant passage reads as follows:
 
@@ -1101,25 +1135,46 @@ This account is consistent with the 1931 version and adds two significant detail
 
 Although the ship's destination is not explicitly stated here, the commercial circumstances of the shipment once again point toward the British rather than the American market. The newspaper does not, however, identify the manufacturer, the nationality of the vessel, or who was responsible for torpedoing it.
 
-We therefore have at least four accounts of the story:
+##### Where did the American version come from?
 
-| Detail | Time & Tide, 1925 | Daily Express, 1931 | Yorkshire Evening Post, 1939 | Common later account |
-|---|---|---|---|---|
-| Cargo | Futurist china cats manufactured abroad | Wain's models | China cats | A shipment of ceramic figurines |
-| Manufacturer | Unnamed, based abroad | Not specified | A Continental firm | Not specified |
-| Destination | Not specified | England | Not explicitly stated, presumably England | America |
-| Intended market | Not specified | England | Major London stores | America |
-| Responsibility | Not specified | The Germans | Not specified | A German submarine |
-| Name of the vessel | Not specified | Not specified | Not specified | Unknown |
-| Exact date | Not specified | Not specified | Not specified | Usually associated with 1914 |
+In December 2026, Keegan drew my attention to a particularly significant passage in the first edition of Rodney Dale's biography of Wain, published in 1968. Discussing the loss of the ceramic figurines, Dale writes:
 
-The discrepancy concerning the destination is especially significant. Two newspaper accounts published during Wain's lifetime or immediately after his death associate the shipment with the British market, while none of the three early sources mentions America at all. If these publications accurately reflect the Wain family's recollections, then searching exclusively for a ship bound for America might mean looking in entirely the wrong direction.
+> It is usually said that the cargo of china cats was on its way from America to England. I cannot see why [...] It seems more likely that the cargo was on its way to America, where Louis Wain still had some novelty value. I have not been able to find out anything on the ship.
+
+This distinction is particularly important for our investigation. Dale does not cite any documentary evidence that the cargo was bound for America. Rather, he considers such a destination more plausible from a commercial perspective. Moreover, he explicitly acknowledges that he was unable to find out anything about the vessel itself.
+
+It is also interesting that Dale refers to an apparently established version of the story according to which the figurines were being shipped from America to England. None of the three early accounts we have examined contains this particular detail: two associate the shipment with the British market, but neither identifies America as the point of departure. On the contrary, the reference to overseas manufacturing in Time & Tide, and particularly the mention of a Continental firm in the Yorkshire Evening Post, are consistent with what we know about the European production of Wain's ceramics.
+
+We are therefore dealing with more than a discrepancy between early and later accounts of the same incident. We can now identify at least one specific source in which America as the intended destination appears explicitly as the author's hypothesis. It is quite possible that, through subsequent retellings, this hypothesis gradually lost its speculative character and came to be accepted as an established biographical fact.
+
+Of course, this does not establish that Dale was the first to suggest the American destination or that all subsequent biographers derived their accounts directly from his work. Establishing that would require a separate investigation into the history of publications about Wain. Nevertheless, citing Dale himself as documentary evidence that the shipment was bound for America would be misleading.
+
+##### Summary
+
+Let us now compare the information contained in the early publications with Dale's reasoning and the common later account:
+
+| Detail | Time & Tide, 1925 | Daily Express, 1931 | Yorkshire Evening Post, 1939 | Dale, 1968 | Common later account |
+|---|---|---|---|---|---|
+| Cargo | Futurist china cats manufactured abroad | Wain's models | China cats | China cats | A shipment of ceramic figurines |
+| Manufacturer | Unnamed, based abroad | Not specified | A Continental firm | Not specified in the quoted passage | Not specified |
+| Point of departure | Not specified | Not specified | Not explicitly stated | Mentions an existing account in which the cargo came from America | Usually not specified |
+| Destination | Not specified | England | Not explicitly stated, presumably England | America (author's hypothesis) | America |
+| Intended market | Not specified | England | Major London stores | America (author's hypothesis) | America |
+| Responsibility | Not specified | The Germans | Not specified | Not specified in the quoted passage | A German submarine |
+| Name of the vessel | Not specified | Not specified | Not specified | Unable to identify it | Unknown |
+| Exact date | Not specified | Not specified | Not specified | Not specified in the quoted passage | Usually associated with 1914 |
+
+The discrepancy concerning the destination is especially significant. Two newspaper accounts published during Wain's lifetime or immediately after his death associate the shipment with the British market, while none of the three early sources mentions America at all. Dale, on the other hand, argues for an American destination on commercial grounds rather than on the basis of shipping records. If the early publications accurately reflect the Wain family's recollections, then searching exclusively for a ship bound for America might mean looking in entirely the wrong direction.
 
 At the same time, the three early accounts should not necessarily be regarded as independent corroboration of the event. All three may ultimately derive from the same story circulated by Wain's family or the organizers of the fundraising campaign. In particular, the 1931 and 1939 publications are associated with interviews given by Claire Wain. Nevertheless, the consistency with which the British market appears in these two accounts deserves attention.
 
 The American and New Zealand advertisements discussed above add another dimension to the mystery. They demonstrate that, whatever happened to the allegedly torpedoed cargo, Wain's figurines continued to be offered for sale internationally during the war. This does not rule out the loss of a separate shipment bound for America, nor does it establish that the ceramic venture was financially successful. It does, however, make it difficult to accept an overly simplistic account in which the destruction of a single cargo immediately brought the entire enterprise to an end.
 
-Unfortunately, despite these additional discoveries, I have still been unable to identify the vessel or locate independent shipping records confirming the loss of Wain's ceramics. It also remains unclear how the American destination entered the later versions of the story, whether it resulted from a misunderstanding of the original account, or whether the different accounts refer to separate incidents.
+Unfortunately, despite these additional discoveries, I have still been unable to identify the vessel or locate independent shipping records confirming the loss of Wain's ceramics.
+
+We have, however, come somewhat closer to understanding how the familiar American version of the story may have developed. In at least one of the most influential biographical studies of Wain, the American destination was presented as the author's hypothesis rather than as an established circumstance of the incident.
+
+In my view, further research should pay particular attention to the possibility that the ceramics were being shipped from Continental Europe to Britain, without ruling out other destinations. Nor can we yet exclude the possibility that accounts of several separate incidents became conflated in subsequent retellings.
 
 For now, the mystery of the torpedoed cats remains unresolved.
 
@@ -1198,13 +1253,39 @@ In late 1916 or early 1917, the family moved to a house on Brondesbury Road in L
 
 ### Wain's experiments with animation
 
-Despite his financial problems, Wain continued looking for new ways to earn money. In 1917, he even tried his hand at animation. Producer H. F. Wood brought him in to work on short cartoons for Gaumont's British operations, with George Pearson directing the project.
+Despite his financial problems, Wain continued looking for new ways to earn money. In 1917, he even tried his hand at animation. Producer H. F. Wood brought him in to work on short cartoons for Gaumont's British operations, with George Pearson overseeing the project.
 
-Wain, who was used to producing individual drawings at great speed, struggled to adapt to the need to create large numbers of sequential images. According to Pearson's recollections, three or four cartoons were completed, but the project was not particularly successful and was eventually abandoned.
+Thanks to additional research carried out by Keegan, the founder of Catland, we now have access to the recollections of two people who worked directly with Wain on his animated films. These accounts provide a fascinating insight into both the commercial circumstances of the venture and the practical difficulties Wain encountered while adapting his artistic skills to a new medium.
 
-Two titles associated with Wain's animation work are currently known: **The Golfing Cat**, whose central character was a cat named Pussyfoot, and **The Hunter and the Dog**. However, the full extent of his involvement in animation remains uncertain.
+{{< video RXnoGaj0OMg >}}
 
-Thanks to additional research carried out by Keegan, the founder of Catland, we now have considerably more information about these films and their subsequent fate.
+#### Recollections of George Pearson and Harvey Harrison
+
+In his autobiography *Flashback*, George Pearson describes the circumstances that led to the collaboration with Wain (pp. 64–65). According to Pearson, Wood was interested in experimenting with animated cartoons because they were relatively economical to produce, requiring only a cartoonist, a cameraman, and Pearson himself.
+
+The British animation industry was already facing considerable competition from American productions, which had flooded the relatively small domestic market. Nevertheless, Wood decided to give Wain a trial, presumably hoping to capitalise on the enormous popularity of his cat illustrations.
+
+Pearson remembers Wain as a modest and unassuming man who was genuinely surprised by the demand for his work. Interestingly, when Pearson asked him how he had become so interested in cats, Wain himself apparently told him the now familiar story of his wife's illness and the drawings he produced to entertain her at her bedside.
+
+As for the animation project itself, Pearson recalls:
+
+> I did my utmost to help his cartoon work, but the strange technique was difficult for him, though he strove with painful slowness to produce the animation he knew was essential. Some three or four cartoons were completed, but their cinema success was not great, and in the end the venture was quietly abandoned.
+
+There is a certain irony here. Wain, who was renowned for his extraordinary speed when producing individual drawings, apparently found the process of creating animated sequences considerably more demanding.
+
+Another particularly interesting account was located by Keegan in a newspaper article entitled ["Makers of the Moving Picture Industry: Early Struggles of Cinema Pioneers"](https://beta.distin.org/article/view/189), published shortly after Wain's death in 1939 (*Portsmouth Evening News*, 21 July 1939).
+
+The article contains an interview with Harvey Harrison, a cameraman who had worked with Wain for a considerable period during the early days of his animation experiments. Harrison provides some rather unusual details about their working arrangements:
+
+> Wain always worked on the floor, with the camera and cameraman on a flat trestle above him. As he did a picture so Mr. Harrison would make one turn on his camera and take the picture.
+
+Harrison also recalls an amusing incident that occurred during a particularly hot day at the studio. Wain was working on a difficult drawing, and the heat generated by the arc lights eventually caused Harrison to fall asleep. When he woke with a start, he discovered that Wain himself had fallen asleep while drawing and had spilt his ink all over his work.
+
+Apart from being an amusing anecdote, Harrison's account is valuable because it provides a rare description of the actual working process behind Wain's animated films, including the positioning of the artist and the camera, the lighting equipment, and the method of photographing successive drawings.
+
+The recollections of Pearson and Harrison complement each other remarkably well. Both describe the considerable amount of time Wain sometimes needed to produce the drawings required for animation. Pearson also explains the commercial circumstances in which the project was eventually abandoned.
+
+Neither man attributes these difficulties to Wain's mental health. Their accounts instead describe an established illustrator attempting to master an unfamiliar artistic technique within the constraints of early film production.
 
 #### The Golfing Cat and Wain's later animation work
 
@@ -1215,11 +1296,19 @@ Thanks to additional research carried out by Keegan, the founder of Catland, we 
   caption="Gaumont films"
 >}}
 
+Of the three or four cartoons mentioned by Pearson, only one title has so far been securely established through contemporary documentary evidence: *The Golfing Cat*.
+
 A surviving contemporary Gaumont advertisement lists *The Golfing Cat* as item No. 8 in the company's third set of "Exclusive Scenic and Interest Films". The advertisement explicitly credits Louis Wain as the artist and gives the length of the film as 340 feet. It was released in October 1917.
 
 Assuming standard 35 mm film and a projection speed of between 16 and 24 frames per second, this would correspond to a running time of approximately four to six minutes.
 
 Keegan has also located contemporary newspaper references to screenings of *The Golfing Cat* at a number of cinemas across England. Thus, there is little doubt that this particular cartoon was not merely an experimental production but was completed, commercially distributed, and shown to the public.
+
+Another title frequently associated with Wain's animation work is *The Hunter and the Dog*. However, despite our efforts, neither Keegan nor I have been able to establish the origin of this title. We have not located any contemporary advertisements, cinema programmes, trade publications, or other historical documents identifying a film by this name as one of Wain's productions.
+
+Nor has Keegan been able to locate the title in the biographies of Wain she has consulted. It is therefore possible that *The Hunter and the Dog* is an erroneous title that entered circulation at some later point, although precisely when and how this might have happened remains unclear.
+
+For the time being, I would hesitate to include it in Wain's filmography as an established title. This does not mean that Wain never produced a cartoon involving a hunter and a dog, merely that the title itself has yet to be substantiated.
 
 Interestingly, Wain's involvement in animation does not appear to have ended in 1917. According to a report published in the **Daily Graphic on 28 September 1920**, located by Keegan, Wain was once again working on animated cartoons and was reportedly completing some twenty feet of film per day.
 
@@ -1241,15 +1330,17 @@ Reade mentions that a portion of one of Wain's animated films, depicting the adv
 
 Reade even describes the ending of the film, which apparently featured a still photograph of Wain laughing in what Reade regarded as a rather insincere manner.
 
-It seems tempting to identify this footage as a fragment of *The Hunter and the Dog*, particularly since the contemporary descriptions of *The Golfing Cat* do not appear to mention a dog. However, this identification remains hypothetical.
+It might be tempting to associate this footage with the purported film *The Hunter and the Dog*. However, given the uncertain origin of that title, such an identification would be premature. Reade's account establishes that a fragment of a film involving the adventures of a dog had survived, but it does not establish the original title of the film.
+
+One possibility worth considering is that a description of the subject matter of one of Wain's cartoons was subsequently mistaken for its actual title. Whether this is how *The Hunter and the Dog* entered circulation is, however, entirely speculative.
 
 Another interesting detail emerges from the revised 1991 edition of Dale's biography. Unlike the original edition, it acknowledges the existence of surviving footage:
 
 > The fragment of Louis Wain film surviving is interesting only for its existence.
 
-This raises the possibility that Dale had actually seen the footage, although his brief remark does not establish this with certainty.
+This raises the possibility that Dale had actually seen the footage, although his brief remark does not establish this with certainty. Nor does it establish that the film fragment was still physically available in 1991, rather than Dale simply having incorporated information published by Reade in 1972.
 
-In any event, the available evidence indicates that at least one fragment of Wain's animated work survived into the 1970s, and it may still have existed when the revised edition of Dale's biography was being prepared.
+In any event, the available evidence indicates that at least one fragment of Wain's animated work survived into the 1970s. Its original title and present whereabouts remain unknown.
 
 #### Searching for Wain's films
 
