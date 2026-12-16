@@ -9,12 +9,12 @@
     "redirects": [
       {
         "source": "/en/categories/:category/posts/:post",
-        "destination": "/posts/:post",
+        "destination": "/posts/:post/",
         "type": 301
       },
       {
         "source": "/ru/categories/:category/posts/:post",
-        "destination": "/posts/:post",
+        "destination": "/posts/:post/",
         "type": 301
       },
       {
@@ -29,24 +29,6 @@
       }
     ],
     "headers": [
-      {
-        "source": "**/*.@(jpg|jpeg|gif|png|css|js|svg|ttf|woff2|webp|eot|woff)",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "public, max-age=31536000, immutable"
-          }
-        ]
-      },
-      {
-        "source": "404.html",
-        "headers": [
-          {
-            "key": "Cache-Control",
-            "value": "no-cache"
-          }
-        ]
-      },
       {
         "source": "**",
         "headers": [
@@ -72,7 +54,34 @@
           },
           {
             "key": "Permissions-Policy",
-            "value": "accelerometer=(), ambient-light-sensor=(), autoplay=(), camera=(), clipboard-read=(), clipboard-write=(), display-capture=(), document-domain=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), web-share=(), xr-spatial-tracking=()"
+            "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(xml|json|webmanifest)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(css|js|mjs|svg|ttf|woff2|webp|avif|eot|woff|png|jpg|jpeg|gif|ico)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
+      },
+      {
+        "regex": ".*\\.[a-f0-9]{64}\\.(css|js|mjs)$",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       }
