@@ -34,17 +34,11 @@ Well, this really is “that guy” — the English artist **Louis Wain**, whose
 In my humble opinion, Wain was ahead of his time. His work would fit perfectly into the internet culture of the 2010s and 2020s, with its memes, stickers, and endless cat merchandise. Cats were already common household animals in Victorian Britain, but it was during this period that their social status began to change rapidly. Alongside their traditional role as mousers, they were increasingly becoming full-fledged companions, while pedigree breeding, cat clubs, and cat shows began to emerge. The first major modern cat show in Britain, which we will return to later, [was held in London in 1871](https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/british/).
 
 {{< gallery
-
   src="/img/fractal-cats.jpeg"
-
   preview="/img/fractal-cats.jpeg"
-
   alt="The famous \"kaleidoscopic cats\""
-
   caption="The famous \"kaleidoscopic cats\""
-
   align="left"
-
 >}}
 
 I started working on this article because I wanted to understand Wain's life and ideas better, while also checking some of the myths surrounding him. Unfortunately, people are generally very good at believing all sorts of legends, whether beautiful or horrifying — something I have already seen while working on several true crime stories.
@@ -60,17 +54,11 @@ Before going any further, it is worth briefly listing the main sources I will be
 First, there is **Rodney Dale, *Louis Wain: The Man Who Drew Cats*, revised edition, 1991** — probably the single most important biographical source, directly or indirectly relied upon by most authors writing about Wain. Dale was his first full-scale biographer: the original edition of the book appeared back in 1968. Interestingly, the section dealing with Wain's illness was originally written by psychiatrist David L. Davies. For the revised 1991 edition, however, those chapters were substantially reworked, and Dale took responsibility for the final text himself.
 
 {{< gallery
-
 src="https://catland.distin.org/_images/3f085e84a723bf93f94b30e71251c922/3141%20-%201subject%20caption%20cat%20clothes%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20humanised%20meta%3Aneedsyear%20portrait%20postcard%20signature%20smiling%20smoking.png"
-
 preview="https://catland.distin.org/_thumbs/3f085e84a723bf93f94b30e71251c922/thumb.jpg"
-
 alt="Real Festive! Eh?"
-
 caption="Real Festive! Eh?"
-
 align="left"
-
 >}}
 
 The difficulty is that in several important parts of the book — particularly those dealing with Wain's illness — Dale does not cite specific documents and instead refers only to conversations with people who knew the story well. I wanted to understand where exactly this information came from and how accurately he had reproduced it. At first, I hoped to send a few questions to Rodney Dale himself, but sadly, he died in 2020. That left only one option: contacting British archives and looking for the documents myself.
@@ -87,7 +75,7 @@ Dale explicitly states that while preparing the revised edition of his book, he 
 
 There is still a gap when it comes to the final period of Wain's life. In 1930, he was transferred from Bethlem to Napsbury Hospital, where he remained until his death in 1939. The hospital archive survives only in part and is now divided between several repositories. I have already contacted the Wellcome Collection, which holds a small collection of Napsbury records from 1927–1956 (`GC/135`), but staff confirmed that it contains no individual patient case files. The main Napsbury collection (`H50`) is held by The London Archives; some registration records relating to Wain survive there, but so far I have been unable to locate his medical record from this period.
 
-Most of the artwork reproduced in this article comes from [Catland](https://catland.distin.org/), whose creators deserve a separate thank-you.
+Most of the artwork reproduced in this article comes from [Catland](https://catland.distin.org/). A special thank-you goes to Keegan, with whom I've been conducting what has gradually turned into a joint historical investigation. Together, we've been digging through old newspapers, tracking down forgotten publications, sharing archival discoveries, and trying to separate fact from fiction in the many accounts of Wain's life.
 
 With all the necessary preliminaries out of the way, let us move on to the main part of the article.
 
@@ -148,8 +136,6 @@ This passage is particularly interesting for our purposes. Wain himself connects
 He also placed considerable value on the "phantasms and dreams" of his youth, believing that they had opened up new avenues of knowledge and inspired many of his subsequent interests.
 
 Whether some of his childhood experiences could be classified as hallucinations in the modern clinical sense remains an open question. The autobiography does not provide enough information to establish their nature, much less to associate them with the psychiatric illness for which he would eventually be hospitalised.
-
-What we can establish, however, is that Wain was already discussing unusual visual experiences, spiritualist ideas, and their relationship to artistic creation in 1899, long before his admission to a psychiatric hospital.
 
 ### Education, music, and scientific interests
 
@@ -588,7 +574,7 @@ Wain himself occasionally contributed stories, some of which appear to have been
 - [The Devil's Dip, published in the 1912 Annual](https://beta.distin.org/book/read/19).
 - [The Cat's Rubaiyat, published in the 1915 Annual](https://beta.distin.org/book/view/21).
 
-Interestingly, Louis was not the only member of the Wain family to contribute literary material to these publications. While reading the 1912 Annual, I also came across a story entitled **The Sixth Sense**, explicitly attributed to Miss Caroline Wain, Louis's eldest sister.
+Interestingly, Louis was not the only member of the Wain family to contribute literary material to these publications. While reading the 1912 Annual, I also came across a story entitled **The Sixth Sense**, explicitly attributed to Miss Caroline Wain, the eldest of the sisters.
 
 Caroline's story is a curious combination of aviation adventure, supernatural fiction, and moral drama. Its protagonist is an experienced aviator who claims to possess two personalities, one physical and the other psychic:
 
@@ -1022,7 +1008,7 @@ align="left"
 
 There has long been some confusion about the number of designs and models produced as part of this project. Dale mentions nine designs, and older auction catalogues often refer to a series of nine models. However, [a later examination of the British design registration records](https://www.tennants.co.uk/discover/news-insights/louis-wain-his-lucky-mascots/) puts the number of designs registered by Max Emanuel at nineteen — mostly cats, but also two pigs and a dog.
 
-Thanks to additional research carried out by Keegan, the founder of [Catland](https://beta.distin.org/), it is now possible to explain this discrepancy in considerably greater detail. According to her findings, the designs were registered in three stages:
+Thanks to additional research carried out by Keegan, the founder of Catland, it is now possible to explain this discrepancy in considerably greater detail. According to her findings, the designs were registered in three stages:
 
 - May 1914: nine designs for large figurines.
 - June 1914: nine designs for small figurines.
@@ -1213,15 +1199,10 @@ Some interesting details of Wain's financial troubles can also be found in the p
 We have already discussed the possible identity of this company in connection with Wain's Swiss oil burner patent. The reference to a cinema contract, however, is particularly interesting in light of his subsequent experiments with animation. If the author's account is accurate, an opportunity to work in the film industry had already presented itself to Wain in 1914. Unfortunately, the article does not identify the parties involved in the project.
 
 {{< gallery
-
 src="https://catland.distin.org/_images/19d5bc7b52085b9f6ee22590ca26c2e4/4122%20-%201subject%20cat%20cat%3Atabby%20color%3Agrey%20flower%20insect%20insect%3Abutterfly%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20outdoors%20realistic%20signature%20smiling.jpg"
-
 preview="https://catland.distin.org/_thumbs/19d5bc7b52085b9f6ee22590ca26c2e4/thumb.jpg"
-
 alt="Watching the Butterfly"
-
 caption="Watching the Butterfly"
-
 >}}
 
 Money problems became a constant part of Wain's life during these years. Dale gives several recollections from people whose relatives had dealings with the artist. One official received a drawing from him as a kind of "peace offering" because Wain was unable to pay a bill. On another occasion, Wain paid his dentist by cheque and then immediately asked to borrow enough money for the journey home.
@@ -1249,13 +1230,13 @@ More generally, various sources repeatedly describe Wain as having no business s
   caption="Title unknown"
 >}}
 
-In late 1916 or early 1917, the family moved to a house on Brondesbury Road in London. A few months later came another blow: Louis's eldest sister, Caroline, fell ill with influenza and died of bronchopneumonia at around the age of 55. Dale believed that her death affected Wain deeply and later became entangled with his increasingly suspicious attitude toward his other sisters.
+In late 1916 or early 1917, the family moved to a house on Brondesbury Road in London. A few months later came another blow: the eldest sister, Caroline, fell ill with influenza and died of bronchopneumonia at around the age of 55. Dale believed that her death affected Wain deeply and later became entangled with his increasingly suspicious attitude toward his other sisters.
 
 ### Wain's experiments with animation
 
 Despite his financial problems, Wain continued looking for new ways to earn money. In 1917, he even tried his hand at animation. Producer H. F. Wood brought him in to work on short cartoons for Gaumont's British operations, with George Pearson overseeing the project.
 
-Thanks to additional research carried out by Keegan, the founder of Catland, we now have access to the recollections of two people who worked directly with Wain on his animated films. These accounts provide a fascinating insight into both the commercial circumstances of the venture and the practical difficulties Wain encountered while adapting his artistic skills to a new medium.
+Thanks to additional research carried out by Keegan of Catland we now have access to the recollections of two people who worked directly with Wain on his animated films.
 
 {{< video RXnoGaj0OMg >}}
 
