@@ -1921,11 +1921,17 @@ The next section of the case record deals with Wain's family history. A sister i
 
 The beginning of the entry cannot be deciphered in full. The doctor says something about Louis's father's background and notes that his mother had artistic inclinations; the family as a whole is then described as having "gone in for art". This is not far from the truth: Patricia Allderidge, for example, notes that two of Wain's sisters were accomplished artists. The record also mentions that the family had once been well off but later suffered a financial collapse.
 
-The following passage is particularly interesting:
+The following passage is of particular interest:
 
-> One sister was admitted to a mental hospital suffering from melancholia. No other cases of confinement in mental hospitals are recorded in the family.
+> One sister went to Mental Hospital suffering from Melancholia. Otherwise no one in family actually in Mental Homes.
 
-The sister is not named, but this almost certainly refers to Marie Wain, who, according to the biographical evidence, spent many years in a psychiatric institution.
+Although the sister is not named, now that we have examined Marie Wain's own medical records in some detail, we can be almost certain that the reference is to her.
+
+There is, however, an interesting discrepancy between the medical records of the two siblings. While Louis's case notes identify his sister's illness as *Melancholia*, this diagnosis does not appear once in Marie's surviving medical records.
+
+Indeed, the original case book contains a separate column specifically for *Melancholia*, which has been left blank. As we have already seen, Marie's diagnosis upon admission was *Ordinary Dementia*, subsequently recorded as *Primary Dementia*.
+
+It is worth noting, however, that during the first few weeks following Marie's admission, her doctors repeatedly described her as being depressed. This may account for the reference to melancholia in Louis's family history. It is also possible that the information concerning his sister's illness was supplied to the doctor from memory by a relative. By the time Louis himself was admitted to a psychiatric hospital, more than eleven years had passed since Marie's death.
 
 This finally resolves the oddity on the first page of the case record. In the initial summary, the field concerning mental illness among Wain's relatives was effectively marked "unknown", whereas a few pages later the more detailed family history explicitly records the hospitalization of one of his sisters. Perhaps the summary was completed before a fuller family history had been obtained and was simply never corrected. In any case, even within the same medical record, the brief summary and the more detailed history do not entirely agree.
 
