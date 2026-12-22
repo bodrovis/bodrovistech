@@ -841,6 +841,13 @@ caption="Out with Auntie"
 
 ## Психическое заболевание в семье Уэйнов
 
+{{< gallery
+src="https://catland.distin.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
+preview="https://catland.distin.org/_thumbs/9d982d691f88383eec00ac1e97542643/thumb.jpg"
+alt="But, Oh! 'Twas Newly Painted"
+caption="But, Oh! 'Twas Newly Painted"
+>}}
+
 Несмотря на славу Луиса, Уэйнам постоянно не хватало денег. Жизнь семьи омрачало и серьёзное психическое расстройство, которым страдала одна из младших сестёр художника, Мари. По сведениям Дейла, к 1901 году её состояние настолько ухудшилось, что родственники были вынуждены поместить её в East Kent County Lunatic Asylum в Чартхэме. Мари поступила туда 4 марта 1901 года и скончалась 3 марта 1913 года, не дожив всего одного дня до двенадцатой годовщины госпитализации.
 
 Мне удалось независимо подтвердить обе даты и заодно обнаружить довольно любопытное расхождение в официальных документах, касающееся возраста Мари.
@@ -871,6 +878,13 @@ caption="Out with Auntie"
 
 Архивная ссылка: General Register Office, Bridge registration district, March quarter 1913, vol. 2a, p. 1242, entry no. 398.
 
+{{< gallery
+src="https://catland.distin.org/_images/7987ba909059da8c9811a02738aee2cf/9010%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20portrait%20profile%20realistic%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/7987ba909059da8c9811a02738aee2cf/thumb.jpg"
+alt="Название неизвестно"
+caption="Название неизвестно"
+>}}
+
 Таким образом, приведённые Дейлом дата и место смерти Мари полностью подтверждаются оригинальным документом. Что же касается непосредственно причин смерти, то в регистрационной записи указаны два соматических заболевания — колит и плеврит.
 
 Любопытно, однако, что указанный в документе возраст (42 года) не согласуется со сведениями обеих переписей населения. Если верить последним, на момент смерти Мари должно было быть 45 или 46 лет.
@@ -897,6 +911,13 @@ caption="Out with Auntie"
 Содержание этих документов и вопрос о том, в какой мере они позволяют судить о характере заболевания Мари и его возможной связи с психическим расстройством Луиса, я подробно рассмотрю ниже.
 
 ### Дело из больницы Кента
+
+{{< gallery
+src="https://catland.distin.org/_images/4f8ad61f04d6a341fc0a4ec2a5047655/8974%20-%201912%202subjects%20black_and_white%20book%20book%3Aannual1912%20cat%20clothes%20color%3Awhite%20humanised%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/4f8ad61f04d6a341fc0a4ec2a5047655/thumb.jpg"
+alt="Название неизвестно"
+caption="Название неизвестно"
+>}}
 
 Итак, передо мной личное дело Мари. С приложенной фотографии на меня смотрит уставшая женщина с собранными в пучок волосами. Она выглядит значительно старше своих лет.
 
@@ -939,6 +960,13 @@ caption="Out with Auntie"
 Таким образом, уже в первых записях врачей мы встречаем довольно подробное описание бредовых представлений Мари, связанных преимущественно с состоянием собственного тела и убеждённостью в наличии у неё тяжёлого заразного заболевания.
 
 #### История болезни
+
+{{< gallery
+src="https://catland.distin.org/_images/bee00574c37dcf62673b52c9d759410a/1394%20-%205subjects%20cards%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Ablue%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20meta%3Awallpaper%20signature%20smiling%20smoking%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/bee00574c37dcf62673b52c9d759410a/thumb.jpg"
+alt="The Card Game"
+caption="The Card Game"
+>}}
 
 Далее в документе содержится множество датированных записей, в которых врачи фиксируют изменения в состоянии пациентки. К сожалению, они рисуют печальную картину постепенного распада личности Мари. Я приведу лишь некоторые выдержки.
 
@@ -988,6 +1016,13 @@ caption="Out with Auntie"
 
 Примерно в это же время в документе заметно меняется почерк, по всей видимости, в связи со сменой наблюдавшего Мари врача. В записи от 30 октября 1905 года отмечается, что пациентка ничем не интересуется и целыми днями сидит во дворе лечебницы.
 
+{{< gallery
+src="https://catland.distin.org/_images/54e0d3ee6bb95f64357bce324e30fdea/1386%20-%204subjects%20bird%20bird%3Agoose%20bird%3Aowl%20book%20book%3Asomebodys_pussies%20cane%20cat%20cat%3Atabby%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Abrown%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20pointing%20profile%20signature%20smiling%20subject%3Afairy_tales.jpg"
+preview="https://catland.distin.org/_thumbs/54e0d3ee6bb95f64357bce324e30fdea/thumb.jpg"
+alt="Mother Goose at Home"
+caption="Mother Goose at Home"
+>}}
+
 Однако весной 1906 года, после нескольких лет относительной стабильности, в записях врачей появляются свидетельства дальнейшего ухудшения состояния Мари.
 
 > **28 апреля 1906 года.** Совершенно потеряна. Ничем не интересуется. Временами злобна. Крайне неопрятна в быту. Физическое состояние удовлетворительное.
@@ -1025,6 +1060,13 @@ caption="Out with Auntie"
 Ниже следует пометка *Continued. See CCB 2. Fol 24.* («Продолжение см. в книге № 2, лист 24»).
 
 #### Вторая часть истории болезни
+
+{{< gallery
+src="https://catland.distin.org/_images/eca7bf7f338e22716507ad3ac058a233/1371%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Awhite%20flower%20fruit%20garden%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/eca7bf7f338e22716507ad3ac058a233/thumb.jpg"
+alt="Berry Picking"
+caption="Berry Picking"
+>}}
 
 Продолжение истории болезни Мари действительно обнаруживается на листе 24 другой книги, хранящейся в архиве Кента под шифром `MH/T3/Mc19`.
 
@@ -1066,6 +1108,13 @@ caption="Out with Auntie"
 
 #### Уведомление о смерти
 
+{{< gallery
+src="https://catland.distin.org/_images/02f464a4dac2908761cae872fb3deeb4/1381%20-%202subjects%20black_and_white%20candle%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20prehensile_tail%20signature%20smiling%20subject%3Alove%20tongue_out%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/02f464a4dac2908761cae872fb3deeb4/thumb.jpg"
+alt="The Advance"
+caption="The Advance"
+>}}
+
 К истории болезни Мари прилагается ещё один документ — официальное уведомление о смерти (*Notice of Death*), датированное 3 марта 1913 года и адресованное коронеру Восточного Кента.
 
 Из него мы узнаём, что распоряжение о помещении Мари в лечебницу (*Reception Order*) было выдано 2 марта 1901 года, за два дня до её фактического поступления.
@@ -1079,6 +1128,13 @@ caption="Out with Auntie"
 Замечу, что между двумя больничными документами имеется небольшое расхождение. Если в истории болезни временем смерти Мари указано 7:15 утра, то в официальном уведомлении — 7:30.
 
 #### Что означал диагноз Мари?
+
+{{< gallery
+src="https://catland.distin.org/_images/8a1e40680ef483fb5d1056fc9662bdd0/1370%20-%201subject%20black_and_white%20cat%20color%3Awhite%20humanised%20meta%3Aneedsyear%20signature%20unhappy%20wet.jpg"
+preview="https://catland.distin.org/_thumbs/8a1e40680ef483fb5d1056fc9662bdd0/thumb.jpg"
+alt="An Unhappy Bath"
+caption="An Unhappy Bath"
+>}}
 
 Теперь, когда мы ознакомились с историей болезни Мари Уэйн, попробуем разобраться, что именно подразумевали врачи, поставившие ей диагноз *Dementia*, а позднее — *Primary Dementia*.
 
@@ -1109,6 +1165,13 @@ caption="Out with Auntie"
 - Постепенную утрату способности к самостоятельному обслуживанию.
 
 Отдельно мне хотелось бы обратить внимание на некоторые особенности двигательного поведения Мари. В январе 1909 года врач отмечает, что она постоянно сидит в одной и той же позе (*Sits in same position continually*). В апреле того же года она почти целыми днями лежит на скамье, а в июле 1912 года — проводит весь день сидя, съёжившись (*She sits huddled up all day*).
+
+{{< gallery
+src="https://catland.distin.org/_images/8de0cc2546d1eef8a94e5737ff21f4c7/1378%20-%203subjects%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Aneedsyear%20mushroom%20night%20profile%20signature.jpg"
+preview="https://catland.distin.org/_thumbs/8de0cc2546d1eef8a94e5737ff21f4c7/thumb.jpg"
+alt="Meeting by Moonlight"
+caption="Meeting by Moonlight"
+>}}
 
 Подобные описания заставляют задуматься о возможном наличии кататонических симптомов.
 

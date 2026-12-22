@@ -860,6 +860,13 @@ This does not invalidate Ingram's testimony, but it is worth bearing in mind whe
 
 ### Mental illness in the Wain family
 
+{{< gallery
+src="https://catland.distin.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
+preview="https://catland.distin.org/_thumbs/9d982d691f88383eec00ac1e97542643/thumb.jpg"
+alt="But, Oh! 'Twas Newly Painted"
+caption="But, Oh! 'Twas Newly Painted"
+>}}
+
 Despite Louis's success, the Wain family was constantly short of money. Their lives were also overshadowed by a serious mental disorder affecting one of Louis's younger sisters, Marie. According to Dale, by 1901 her condition had deteriorated to the point that the family was forced to place her in the East Kent County Lunatic Asylum at Chartham. Marie was admitted on 4 March 1901 and died there on 3 March 1913, just one day short of the twelfth anniversary of her admission.
 
 I was able to verify both dates independently and, in the process, discovered a rather curious discrepancy in the official records concerning Marie's age.
@@ -890,6 +897,13 @@ I was, however, able to locate and purchase a digital image of Marie's original 
 
 Archival reference: General Register Office, Bridge registration district, March quarter 1913, vol. 2a, p. 1242, entry no. 398.
 
+{{< gallery
+src="https://catland.distin.org/_images/7987ba909059da8c9811a02738aee2cf/9010%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20portrait%20profile%20realistic%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/7987ba909059da8c9811a02738aee2cf/thumb.jpg"
+alt="Title Unknown"
+caption="Title Unknown"
+>}}
+
 The date and place of Marie's death given by Dale are thus independently confirmed by the original civil registration record. Both recorded causes of death, colitis and pleurisy, were physical illnesses.
 
 Curiously, however, Marie's recorded age of 42 is inconsistent with the information provided by both censuses. If the census records are accurate, she would have been 45 or 46 at the time of her death.
@@ -918,6 +932,13 @@ The documents cover virtually the entire twelve years Marie spent at the asylum,
 Below, I shall examine these documents in detail and consider what they might tell us about the nature of Marie's illness and its possible relationship to Louis's own psychiatric condition.
 
 ### The case notes from Kent County Asylum
+
+{{< gallery
+src="https://catland.distin.org/_images/4f8ad61f04d6a341fc0a4ec2a5047655/8974%20-%201912%202subjects%20black_and_white%20book%20book%3Aannual1912%20cat%20clothes%20color%3Awhite%20humanised%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/4f8ad61f04d6a341fc0a4ec2a5047655/thumb.jpg"
+alt="Title Unknown"
+caption="Title Unknown"
+>}}
 
 And so, I finally have Marie's case notes in front of me. Looking back at me from the accompanying photograph is a tired-looking woman with her hair tied up in a bun. She looks considerably older than her years.
 
@@ -960,6 +981,13 @@ Of particular interest is the description of Marie's mental state, which I shall
 Thus, even the earliest observations provide a fairly detailed account of Marie's delusions, which appear to have centred largely on the state of her own body and her conviction that she was suffering from a serious contagious disease.
 
 #### The course of Marie's illness
+
+{{< gallery
+src="https://catland.distin.org/_images/bee00574c37dcf62673b52c9d759410a/1394%20-%205subjects%20cards%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Ablue%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20meta%3Awallpaper%20signature%20smiling%20smoking%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/bee00574c37dcf62673b52c9d759410a/thumb.jpg"
+alt="The Card Game"
+caption="The Card Game"
+>}}
 
 The remainder of the document consists of numerous dated entries recording changes in Marie's condition. Sadly, they paint a bleak picture of her gradual mental deterioration. I shall reproduce only a selection of them here.
 
@@ -1009,6 +1037,13 @@ The special report dated 9 February 1905 does, however, provide a few additional
 
 Around this time, there is a noticeable change in the handwriting, presumably because another doctor had taken over Marie's care. An entry dated 30 October 1905 states that she has no interests and spends the entire day sitting in the asylum courtyard.
 
+{{< gallery
+src="https://catland.distin.org/_images/54e0d3ee6bb95f64357bce324e30fdea/1386%20-%204subjects%20bird%20bird%3Agoose%20bird%3Aowl%20book%20book%3Asomebodys_pussies%20cane%20cat%20cat%3Atabby%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Abrown%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20pointing%20profile%20signature%20smiling%20subject%3Afairy_tales.jpg"
+preview="https://catland.distin.org/_thumbs/54e0d3ee6bb95f64357bce324e30fdea/thumb.jpg"
+alt="Mother Goose at Home"
+caption="Mother Goose at Home"
+>}}
+
 In the spring of 1906, however, following several years of relative stability, the doctors begin to record signs of further deterioration.
 
 > **28 April 1906.** Quite lost. No interest. Spiteful at times. Habits very faulty. P.S. fair.
@@ -1046,6 +1081,13 @@ The first volume of Marie's case notes ends with three brief entries for 1911. I
 Below it is the following note: *Continued. See CCB 2. Fol 24.*
 
 #### The second volume of case notes
+
+{{< gallery
+src="https://catland.distin.org/_images/eca7bf7f338e22716507ad3ac058a233/1371%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Awhite%20flower%20fruit%20garden%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://catland.distin.org/_thumbs/eca7bf7f338e22716507ad3ac058a233/thumb.jpg"
+alt="Berry Picking"
+caption="Berry Picking"
+>}}
 
 Sure enough, Marie's case notes continue on folio 24 of another volume held by Kent Archives under the reference `MH/T3/Mc19`.
 
@@ -1089,6 +1131,13 @@ And so Marie Wain's case notes come to an end. She died just one day short of th
 
 #### The notice of death
 
+{{< gallery
+src="https://catland.distin.org/_images/02f464a4dac2908761cae872fb3deeb4/1381%20-%202subjects%20black_and_white%20candle%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20prehensile_tail%20signature%20smiling%20subject%3Alove%20tongue_out%20unhappy.jpg"
+preview="https://catland.distin.org/_thumbs/02f464a4dac2908761cae872fb3deeb4/thumb.jpg"
+alt="The Advance"
+caption="The Advance"
+>}}
+
 Another document accompanies Marie's case notes — an official *Notice of Death*, dated 3 March 1913 and addressed to the Coroner for East Kent.
 
 From this document, we learn that the Reception Order authorising Marie's admission to the asylum was issued on 2 March 1901, two days before she was actually admitted.
@@ -1102,6 +1151,13 @@ The document specifically states that no mechanical restraint had been applied d
 I should also point out a minor discrepancy between the two hospital documents. While the case notes give the time of Marie's death as 7.15 a.m., the official notice records it as 7.30 a.m.
 
 #### What did Marie's diagnosis mean?
+
+{{< gallery
+src="https://catland.distin.org/_images/8a1e40680ef483fb5d1056fc9662bdd0/1370%20-%201subject%20black_and_white%20cat%20color%3Awhite%20humanised%20meta%3Aneedsyear%20signature%20unhappy%20wet.jpg"
+preview="https://catland.distin.org/_thumbs/8a1e40680ef483fb5d1056fc9662bdd0/thumb.jpg"
+alt="An Unhappy Bath"
+caption="An Unhappy Bath"
+>}}
 
 Now that we have examined Marie Wain's medical records, let us try to establish what her doctors might have meant when they diagnosed her with *Dementia* and, subsequently, *Primary Dementia*.
 
@@ -1132,6 +1188,13 @@ Turning to the actual descriptions of Marie's symptoms, a number of features des
 - A gradual loss of the ability to care for herself.
 
 I would also like to draw attention to certain aspects of Marie's motor behaviour. In January 1909, the doctor notes that she "sits in same position continually". In April of the same year, she "lies on a bench almost all day", while in July 1912 we are told that she "sits huddled up all day".
+
+{{< gallery
+src="https://catland.distin.org/_images/8de0cc2546d1eef8a94e5737ff21f4c7/1378%20-%203subjects%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Aneedsyear%20mushroom%20night%20profile%20signature.jpg"
+preview="https://catland.distin.org/_thumbs/8de0cc2546d1eef8a94e5737ff21f4c7/thumb.jpg"
+alt="Meeting by Moonlight"
+caption="Meeting by Moonlight"
+>}}
 
 These descriptions raise the question of whether Marie might have exhibited catatonic symptoms.
 
