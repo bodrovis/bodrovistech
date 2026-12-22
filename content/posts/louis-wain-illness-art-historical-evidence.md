@@ -5,6 +5,7 @@ meta_desc: "What do we actually know about Louis Wain's illness? We compare his 
 date: 2026-08-28T01:00:00
 tags:
 - personal
+- Louis Wain
 ---
 
 > Devoted to Sif.
@@ -859,19 +860,19 @@ This does not invalidate Ingram's testimony, but it is worth bearing in mind whe
 
 ### Mental illness in the Wain family
 
-Despite Louis's success, the Wain family was constantly short of money. Their lives were also overshadowed by the fact that his sister Marie began to suffer from a serious mental disorder. According to Dale, by 1901 her condition had deteriorated to the point that the family was forced to place her in the East Kent County Lunatic Asylum at Chartham, where she was admitted on 4 March 1901. Marie died on 3 March 1913 without ever leaving the institution.
+Despite Louis's success, the Wain family was constantly short of money. Their lives were also overshadowed by a serious mental disorder affecting one of Louis's younger sisters, Marie. According to Dale, by 1901 her condition had deteriorated to the point that the family was forced to place her in the East Kent County Lunatic Asylum at Chartham. Marie was admitted on 4 March 1901 and died there on 3 March 1913, just one day short of the twelfth anniversary of her admission.
 
-I attempted to verify these claims independently and, in the process, discovered a rather curious discrepancy in the official records concerning Marie's age.
+I was able to verify both dates independently and, in the process, discovered a rather curious discrepancy in the official records concerning Marie's age.
 
 #### Census records and Marie's age
 
 In the 1871 census of England and Wales, Marie appears as a four-year-old daughter of the Wain family, born in Marylebone, Middlesex. In the [1881 census](https://www.familysearch.org/ark:/61903/1:1:Q273-CBBH?lang=en), she is recorded as Marie L. Wain, aged fourteen, with the same place of birth. In both cases, her occupation is given as *Scholar*.
 
-The information provided by these two censuses, conducted ten years apart, is therefore consistent and places Marie's birth in approximately 1866–1867.
+The information provided by these two censuses, conducted ten years apart, is entirely consistent and places Marie's birth in approximately 1866–1867. She would therefore have been 33 or 34 years old at the time of her admission in March 1901.
 
-Unfortunately, despite fairly extensive searches of the General Register Office (GRO) and FreeBMD indexes, I have been unable to locate her birth registration. I searched both by the surname Wain and using her mother's maiden surname (Boiteux), although I was able to locate birth registrations for some of Louis's other sisters.
+Unfortunately, despite fairly extensive searches of the General Register Office (GRO) and FreeBMD indexes, I have been unable to locate her birth registration. I searched both under the surname Wain and using her mother's maiden surname (Boiteux). I was, however, able to locate birth registrations for some of Louis's other sisters.
 
-My searches of the Roman Catholic baptismal registers available online were equally unsuccessful. However, not all parish registers have been digitised, so the question of Marie's exact date of birth remains open.
+My searches of the Roman Catholic baptismal registers available online were equally unsuccessful. However, many parish registers have yet to be digitised, so the question of Marie's exact date of birth remains open.
 
 #### Marie's death registration
 
@@ -881,7 +882,7 @@ I was, however, able to locate and purchase a digital image of Marie's original 
 - Date of death: 3 March 1913.
 - Place of death: Kent County Lunatic Asylum, Chartham.
 - Age: 42 years.
-- Marital status and place of origin: *A Spinster from Westgate-on-Sea*.
+- Marital status and former place of residence: *A Spinster from Westgate-on-Sea*.
 - Causes of death: colitis (7 days) and pleurisy (3 weeks).
 - Causes of death certified by G. C. FitzGerald, M.D.
 - Informant: Norman H. Sibley, Resident Clerk & Steward, Kent County Asylum, Chartham.
@@ -889,24 +890,260 @@ I was, however, able to locate and purchase a digital image of Marie's original 
 
 Archival reference: General Register Office, Bridge registration district, March quarter 1913, vol. 2a, p. 1242, entry no. 398.
 
-The date and place of Marie's death given by Dale are thus independently confirmed by the original civil registration record. As for the causes of death, the document lists two physical illnesses rather than a psychiatric condition.
+The date and place of Marie's death given by Dale are thus independently confirmed by the original civil registration record. Both recorded causes of death, colitis and pleurisy, were physical illnesses.
 
-Curiously, however, Marie's recorded age of 42 is inconsistent with the information provided by both censuses. If the census records are accurate, she would have been 45 or 46 at the time of her death. Given that the death was registered on information supplied by a hospital official rather than a family member, it is possible that an incorrect age had been entered into Marie's hospital records at some earlier point. This is, of course, only a hypothesis that remains to be tested against the surviving documentation.
+Curiously, however, Marie's recorded age of 42 is inconsistent with the information provided by both censuses. If the census records are accurate, she would have been 45 or 46 at the time of her death.
 
-#### Searching for Marie's medical records
+Since the information used to register Marie's death was supplied by an official of the asylum, I initially suspected that an incorrect age might have been entered into her medical records at the time of admission.
 
-In August 2026, I contacted the Kent Archives and Local History Service to establish whether any of Marie's medical records had survived. According to the archivist's response, the `MH/T3` collection contains at least two volumes of case notes that are of particular interest to our investigation:
+With the assistance of the Kent Archives and Local History Service, I subsequently obtained digital copies of the surviving entries concerning Marie in two volumes of female patients' case notes. As it turned out, her age upon admission in 1901 was indeed recorded as 30. The same age at admission appears in the second volume. Finally, a notice of death addressed to the Coroner for East Kent and preserved alongside her medical records gives her age at death as 42.
 
-- `MH/T3/Mc12` — Case book L: female patients (indexed), 1900–1901, available on microfilm `MF56`.
-- `MH/T3/Mc19` — Continuation of case books: female patients (indexed), 1909–1924.
+The discrepancy can therefore be traced back to the time of Marie's admission, almost twelve years before her death. The records kept by the asylum are internally consistent and suggest a birth year of 1870 or 1871. All of these entries, however, may ultimately derive from the same information supplied at the time of admission.
 
-The records are not available to consult online, but the archive offers a paid research and copying service.
+Personally, I am inclined to give greater weight to the census records, given their proximity to Marie's birth and the consistency of the ages recorded ten years apart. Until a birth registration or baptismal record comes to light, however, the discrepancy is unlikely to be resolved conclusively.
 
-On 14 December 2026, having obtained the census information and Marie's original death registration, I submitted a formal research request to the archive. I am particularly interested in locating her initial case notes, the diagnosis recorded by her doctors, the circumstances of her admission, any recorded family medical history, and subsequent clinical observations.
+### Searching for Marie's medical records
 
-At the time of writing, Marie's presence in the aforementioned casebooks has yet to be confirmed. Nor have I been able to independently verify the admission date given by Dale or establish whether she remained at the hospital continuously until her death.
+In August 2026, I contacted the Kent Archives and Local History Service to establish whether any of Marie's medical records had survived. I was particularly interested in two volumes of case notes from the `MH/T3` collection:
 
-While the history of Marie's illness is certainly relevant to our investigation, without access to her medical records it would be premature to speculate about the precise nature of her condition or its possible relationship to the illness for which Louis would later be hospitalised.
+- `MH/T3/Mc12` — *Case book L: female patients*, 1900–1901, indexed and available on microfilm `MF56`.
+- `MH/T3/Mc19` — *Continuation of case books: female patients*, 1909–1924, also indexed.
+
+On 14 December 2026, having obtained the census information and Marie's original death registration, I submitted a formal research request to the archive.
+
+Fortunately, entries for Marie were located in both volumes (folios 162 and 24 respectively). Shortly afterwards, I received digital copies of the relevant pages, including a photograph of Marie and a notice of her death addressed to the Coroner for East Kent, both preserved among her medical records.
+
+The documents cover virtually the entire twelve years Marie spent at the asylum, from her admission on 4 March 1901 until her death on 3 March 1913. I was therefore able to independently confirm both dates given by Dale.
+
+Below, I shall examine these documents in detail and consider what they might tell us about the nature of Marie's illness and its possible relationship to Louis's own psychiatric condition.
+
+### The case notes from Kent County Asylum
+
+And so, I finally have Marie's case notes in front of me. Looking back at me from the accompanying photograph is a tired-looking woman with her hair tied up in a bun. She looks considerably older than her years.
+
+The following information appears at the top of the first page (`MH/T3/Mc12`, fol. 162):
+
+- Patient's name — Marie Wain.
+- Date of admission — 4 March 1901.
+- Age on admission — 30.
+- Marital status — single.
+- Height — 4 ft 11 in (approximately 150 cm).
+- Weight — 9 st 1 lb (approximately 57.6 kg).
+- Number of attacks — first (*1st*).
+- Profession or occupation — none.
+- Mental disease — *Dementia*.
+- Form of mental disease — *Ordinary Dementia*.
+- Suffering from epilepsy — a question mark appears in this column.
+- Having suicidal propensity — yes.
+- Whether dangerous to others — no.
+- Habits — clean.
+- Religious persuasion — Roman Catholic.
+- Duration of mental illness prior to admission — six months.
+- Relatives — Mr Louis Wain (brother), 7 Collingwood Terrace, Westgate-on-Sea.
+
+The columns intended to record the predisposing and precipitating factors of the illness (*Cause of Insanity: Predisposing, Exciting*) have been left blank. No information is provided regarding a family history of tuberculosis (*Phthisical Family History*) or alcohol abuse (*Family History of Intemperance*).
+
+#### Medical examination and admission to the asylum
+
+Immediately below Marie's photograph are extracts from the medical certificate drawn up prior to her admission, under the heading *The medical certificate states*.
+
+The doctors report that Marie is suffering from delusions. She believes herself to be afflicted with leprosy. They note her "obstinate taciturnity and unreasonable resistance to physical examination of heart and lungs". Her conversation is described as vague and difficult to understand. She claims to have witnessed several murders and suddenly strips herself naked.
+
+The following section (*History*) states that Marie had spent a year at what appears to have been an institution, the name of which I have so far been unable to decipher. She had left a fortnight earlier but had been "unmanageable at home".
+
+This is followed by a description of Marie's physical condition upon admission (*On admission*). She is well nourished, with brown hair, blue-grey eyes and pupils of equal size. Acne is noted on her shoulders and face. Her heart sounds are normal, although her heart rate increases readily. She has a cough, and a few scattered râles are heard over her chest. Her pulse is 90 beats per minute and her temperature is 100.2 °F (approximately 37.9 °C). By the following day, her temperature has returned to normal.
+
+Of particular interest is the description of Marie's mental state, which I shall reproduce in full.
+
+> **Mentally.** Deluded. Asks me not to come near her as she has leprosy inside & out. She has it on her tongue. Her heart & lungs also are in a general shake. "Don't come too near me". Has a microbe at the bottom of each tooth & when she eats it pains her. Says that an operation has to be done on her lungs &c.
+
+Thus, even the earliest observations provide a fairly detailed account of Marie's delusions, which appear to have centred largely on the state of her own body and her conviction that she was suffering from a serious contagious disease.
+
+#### The course of Marie's illness
+
+The remainder of the document consists of numerous dated entries recording changes in Marie's condition. Sadly, they paint a bleak picture of her gradual mental deterioration. I shall reproduce only a selection of them here.
+
+The first entry is dated 8 March 1901, four days after Marie's admission to the asylum.
+
+> **8 March. Copy of Statement.** She is suffering from Dementia. She has a fatuous expression and manner. Memory impaired. Exhibits no interest in her surroundings. Has delusions. E.g. that she is a married woman and that she has leprosy. Health fair.
+
+> **15 March.** Clean. Does not dress herself properly. Takes food. Dull & depressed at times. Sleeps fairly well.
+
+> **22 March.** Confused & deluded. One germ she has she says is very dangerous. Depressed at times.
+
+> **4 April. Copy of Monthly Report.** She is suffering from Dementia, is dull in manner. Has delusions. E.g. that there will be war about her. Says she has leprosy which is not the case. Health fair.
+
+> **6 May.** Has no idea how long she has been here. Says she still has a little leprosy about her. Dresses herself. Clean.
+
+> **24 July.** Clean. Dresses herself. Meddlesome at times. Still says she has leprosy. Says she has been here 3 weeks. Dull. Health fair.
+
+As we can see, Marie was already having considerable difficulty keeping track of time. By her own account, she had been at the asylum for just three weeks, although almost five months had elapsed since her admission.
+
+> **19 October.** Clean. Dresses herself. Sews. Sometimes restless & excited. Dull. Memory impaired. Health good.
+
+> **5 February 1902. Copy of Spec. Rep. & Cer.** She is Demented. Has little memory. Is dull and apathetic. At times is obstinate and inclined to be violent. She is in good health & condition.
+
+This is the first of many references to Marie's tendency towards violence.
+
+In August 1902, Marie developed serious physical health problems.
+
+> **24 August.** In bed since 17th with temp. raised. At 1st to 102. Now goes to 100 each evening, falling in morning. Cough troublesome now rather better.
+>
+> Left side of chest aspirated on 18th, 19th & 21st. 54 [unit not specified] of fluid drawn off.
+
+The unit of measurement appears to have been omitted. In British medical literature of the period, the volume of fluid removed during such procedures was commonly expressed in fluid ounces (see, for example, [this account of 24 cases of pleural effusion published in 1889](https://pmc.ncbi.nlm.nih.gov/articles/PMC5284792/)). Assuming Marie's doctor followed the same convention, approximately a litre and a half of fluid was removed in total.
+
+> **16 October.** Up & about. Health moderate. Does not dress herself. Dull & slow. At times impulsive & violent.
+
+> **14 January 1903.** Is at times violent to others & has struck & bruised patients. Dull, slow, aggressive & obstinate. Health fair.
+
+Here we find the first explicit account of Marie physically assaulting other patients. It is worth recalling that, upon her admission to the asylum, the question *Whether Dangerous to Others* had been answered in the negative.
+
+Over the next few years, the entries become less frequent and increasingly brief. The doctors regularly mention impulsiveness, obstinacy and occasional bouts of violence. Marie continues to have difficulty dressing herself, and her memory is severely impaired. Her physical health, however, remains generally satisfactory.
+
+Some entries consist of a single sentence. On 28 July 1904, for instance, the doctor simply writes, "There is no change to note."
+
+The special report dated 9 February 1905 does, however, provide a few additional details.
+
+> She is suffering from Dementia. She cannot talk coherently or answer questions. Is noisy. Laughs aloud without reason. Health fair.
+
+Around this time, there is a noticeable change in the handwriting, presumably because another doctor had taken over Marie's care. An entry dated 30 October 1905 states that she has no interests and spends the entire day sitting in the asylum courtyard.
+
+In the spring of 1906, however, following several years of relative stability, the doctors begin to record signs of further deterioration.
+
+> **28 April 1906.** Quite lost. No interest. Spiteful at times. Habits very faulty. P.S. fair.
+
+In July, the doctor notes that Marie is becoming "more untidy and lost", and in October reports that she has been violent towards a nurse and another patient.
+
+> **14 January 1907.** Seems more violent than ever. Untidy. Destructive. Faulty habits. P.S. good.
+
+A rather serious incident occurs on 28 February. Marie puts her right hand through three panes of glass, sustaining two cuts, each of which requires a stitch. Fortunately, no important anatomical structures are severed. The circumstances of the incident are not described.
+
+By April, the wounds have healed, but Marie's speech has become almost unintelligible. That summer, the doctor makes a particularly bleak entry.
+
+> **28 July 1907.** Noisy. Quite incoherent. Unemployed. No intellect left.
+
+The doctor repeats much the same assessment in October. Shortly afterwards, the handwriting changes once again.
+
+Throughout 1908, the doctors repeatedly describe Marie as having lost virtually all memory and intellectual capacity. Her response to attempts to engage her in conversation is also worth noting.
+
+> **8 February 1908. Copy of Spec. Rep. & Cer.** She is Demented. She laughs in a silly way when spoken to. Is restless, noisy and at times violent. Health fair.
+
+By the end of the year, we learn that Marie no longer mixes with the other patients and spends her time alone.
+
+> **15 January 1909.** Noisy. Sits in same position continually. Grins when spoken [to] but does not reply. Mutters incoherently. Unemployed. Health fair.
+
+In April of the same year, the doctor reports that Marie lies on a bench for almost the entire day. Her speech remains incoherent.
+
+An interesting detail appears in the entry dated 21 July 1909. Marie had suffered a mild bout of colitis, from which she had recovered by the time the entry was made. Less than four years later, colitis would be listed as the first cause of her death.
+
+Throughout 1910, the doctors record no improvement in Marie's mental condition. In October, we encounter the first mention of some weakness in her legs, although her physical health is otherwise described as fair.
+
+The first volume of Marie's case notes ends with three brief entries for 1911. I shall reproduce the last of these in full.
+
+> **27 June 1911.** Cannot converse intelligently. Noisy and helpless. Health fair.
+
+Below it is the following note: *Continued. See CCB 2. Fol 24.*
+
+#### The second volume of case notes
+
+Sure enough, Marie's case notes continue on folio 24 of another volume held by Kent Archives under the reference `MH/T3/Mc19`.
+
+The heading once again gives the patient's name, her date of admission (4 March 1901) and her age at the time (30), together with a reference to the previous case book and folio (L, 162).
+
+There is, however, one detail worth noting. Whereas Marie's original diagnosis was recorded as *Dementia*, with *Ordinary* specified as its form, we now encounter a slightly different term — **Primary Dementia**.
+
+We shall return to the question of what British psychiatrists of the early twentieth century meant by this term.
+
+The first entry in the second volume is dated 1 December 1911.
+
+> She is suffering from Dementia, her manner is fatuous & she smiles inanely when addressed, & does not appear to understand anything. She sits in a chair muttering incoherently to herself. She lacks all interest & is utterly unemployable. Sometimes noisy at night. Hlth good.
+
+Over the following seven months, however, Marie's physical health deteriorates considerably. In December 1911, the doctor still describes her health as *good*. On 1 April 1912, it is *fair*. By July, we find the following entry.
+
+> **1 July 1912.** She is demented. She sits huddled up all day & cannot understand the simplest questions. Mutters to herself. Cannot dress herself. Habits wet & dirty. In feeble health.
+
+On 4 October 1912, the doctor notes that Marie has grown weaker still (*Health more feeble*).
+
+> **1 January 1913.** She sits by herself all day, muttering to herself. She does not understand what is said to her. She will not keep tidy for five minutes. Is dirty in habits. In poor health.
+
+In February, a copy of the final special report appears in the case notes, containing the first explicit mention of pleurisy.
+
+> She is suffering from Dementia. She does not understand the simplest questions sentences. She cannot speak rationally. Her habits are wet, dirty and destructive. She is at present suffering from Pleurisy.
+
+Events now unfold rapidly.
+
+> **24 February.** Pt has become much weaker during the last week. She has definite signs of fluid at the Left base & has now Colitis.
+
+> **28 February.** Stools frequent & offensive, containing much mucus.
+
+> **2 March.** Pt has passed into a condition of Coma.
+
+> **3 March.** Pt died today at 7.15 A.M. in the presence of Nurse Easterbrook.
+
+It is worth recalling that, as early as August 1902, Marie had undergone three aspirations of the left side of her chest. More than ten years later, in the final days of her life, fluid was once again detected on the same side. Whether there was any connection between these two episodes is impossible to establish from the surviving records, particularly in the absence of a post-mortem examination.
+
+Immediately below this entry, Dr H. B. Richmond records the causes of Marie's death as colitis and pleurisy. Both agree with those given in the civil death registration we examined earlier. No autopsy was performed.
+
+And so Marie Wain's case notes come to an end. She died just one day short of the twelfth anniversary of her admission to the asylum.
+
+#### The notice of death
+
+Another document accompanies Marie's case notes — an official *Notice of Death*, dated 3 March 1913 and addressed to the Coroner for East Kent.
+
+From this document, we learn that the Reception Order authorising Marie's admission to the asylum was issued on 2 March 1901, two days before she was actually admitted.
+
+Her previous place of residence is given as "Bendigo", 7 Collingwood Terrace, Westgate-on-Sea. This is the same address given for Louis Wain in the first volume of Marie's case notes.
+
+Marie's age is once again recorded as 42. The document also gives the duration of the illnesses that caused her death (seven days for colitis and three weeks for pleurisy), as well as the full name of the nurse who was present when she died — Annie Easterbrook.
+
+The document specifically states that no mechanical restraint had been applied during the last seven days of Marie's life. No unusual circumstances surrounding her death or physical injuries were reported.
+
+I should also point out a minor discrepancy between the two hospital documents. While the case notes give the time of Marie's death as 7.15 a.m., the official notice records it as 7.30 a.m.
+
+#### What did Marie's diagnosis mean?
+
+Now that we have examined Marie Wain's medical records, let us try to establish what her doctors might have meant when they diagnosed her with *Dementia* and, subsequently, *Primary Dementia*.
+
+To a modern reader, the word *dementia* will probably bring to mind Alzheimer's disease and other neurodegenerative conditions predominantly associated with old age. Psychiatric terminology at the turn of the twentieth century, however, differed considerably from that of today.
+
+In the late nineteenth century, the German psychiatrist Emil Kraepelin grouped a number of psychiatric disorders, including hebephrenia, catatonia and paranoid dementia, under the collective term *dementia praecox* ("premature dementia"). Kraepelin regarded the onset of the illness at a relatively young age, followed by a progressive decline in mental functioning, as one of its characteristic features.
+
+In 1908, the Swiss psychiatrist Eugen Bleuler proposed the term *schizophrenia* for this group of disorders. In 1911, he published his seminal work *Dementia praecox oder Gruppe der Schizophrenien* (*Dementia Praecox or the Group of Schizophrenias*).
+
+But what does any of this have to do with Marie's diagnosis?
+
+In the course of my research, I came across an interesting detail in the history of British psychiatry. In 1906, the Medico-Psychological Association of Great Britain and Ireland proposed a new classification of mental disorders. Under this classification, Kraepelin's *dementia praecox* was given the English name **Primary Dementia**.
+
+This is explicitly stated in a [2008 paper by David Healy and his colleagues](https://madnessofnorthwales.com/wp-content/uploads/2016/07/Healy-et-al-08-Kraeplins-impact-on-psychiatry-EAPCN.pdf). The history of the development of this classification is also discussed in considerable detail in [Kevin Matthew Jones's doctoral thesis](https://etheses.whiterose.ac.uk/26356/1/Thesis%20Final%20Revisons.pdf) (2019, pp. 158–169).
+
+The diagnosis appearing in the second volume of Marie's case notes could therefore quite plausibly have corresponded to what was known in continental European psychiatry at the time as *dementia praecox*.
+
+There is, however, an important qualification to be made here. Even within Britain, psychiatrists of the period were far from consistent in their use of terminology. For example, in [Isabella Galloway Emslie's 1912 thesis](https://era.ed.ac.uk/server/api/core/bitstreams/eb2c62f4-71c7-4f3b-bd26-d867b5b8197e/content), *dementia praecox* and *primary dementia* are treated as two distinct diagnostic categories. I have so far been unable to establish precisely which classification the doctors at Chartham followed.
+
+Turning to the actual descriptions of Marie's symptoms, a number of features deserve particular attention:
+
+- The onset of the illness at a relatively young age.
+- Persistent delusions, including the conviction that she was suffering from a serious disease.
+- A gradual loss of interest in her surroundings.
+- Increasingly disorganised speech and apparent disturbances of thought.
+- Emotional responses seemingly inappropriate to the circumstances, particularly laughter for no apparent reason.
+- Periods of pronounced inactivity interspersed with episodes of agitation and aggression.
+- A gradual loss of the ability to care for herself.
+
+I would also like to draw attention to certain aspects of Marie's motor behaviour. In January 1909, the doctor notes that she "sits in same position continually". In April of the same year, she "lies on a bench almost all day", while in July 1912 we are told that she "sits huddled up all day".
+
+These descriptions raise the question of whether Marie might have exhibited catatonic symptoms.
+
+Catatonia is a psychomotor syndrome that can manifest itself in a number of ways, including the prolonged maintenance of a particular posture, a marked reduction in motor activity, an absence of verbal responses when addressed, resistance to attempts to reposition the body and, in some cases, pronounced motor agitation.
+
+Of particular interest here is the fact that catatonia was one of the principal forms of Kraepelin's *dementia praecox*.
+
+Of course, remaining in the same position for extended periods is insufficient in itself to establish the presence of catatonia. Marie's case notes lack the detailed observations of her motor behaviour that would be necessary to draw such a conclusion. Furthermore, according to our [current understanding of catatonia](https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/), the syndrome can occur in association with a wide range of psychiatric, neurological and other medical conditions.
+
+Could Marie Wain have suffered from schizophrenia? In my view, both the historical terminology and the clinical picture that emerges from her medical records give us good reason to take this possibility seriously. It would, however, be unjustifiable to make a definitive diagnosis on the basis of the surviving case notes alone, more than a century after the patient's death.
+
+What is already significant for our investigation is that, long before Louis Wain's own admission to a psychiatric hospital, his younger sister had a documented history of severe, chronic mental illness accompanied by pronounced psychotic symptoms.
 
 ## Drawing technique and artistic reputation
 
