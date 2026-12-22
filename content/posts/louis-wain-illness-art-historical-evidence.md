@@ -858,7 +858,7 @@ There is, however, an important difference between these accounts. The author wr
 
 This does not invalidate Ingram's testimony, but it is worth bearing in mind when examining retrospective descriptions of Wain's eccentricities. Once a person's later psychiatric illness is known, earlier peculiarities can easily acquire a significance that they did not necessarily possess at the time.
 
-### Mental illness in the Wain family
+## Mental illness in the Wain family
 
 {{< gallery
 src="https://catland.distin.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
@@ -871,7 +871,7 @@ Despite Louis's success, the Wain family was constantly short of money. Their li
 
 I was able to verify both dates independently and, in the process, discovered a rather curious discrepancy in the official records concerning Marie's age.
 
-#### Census records and Marie's age
+### Census records and Marie's age
 
 In the 1871 census of England and Wales, Marie appears as a four-year-old daughter of the Wain family, born in Marylebone, Middlesex. In the [1881 census](https://www.familysearch.org/ark:/61903/1:1:Q273-CBBH?lang=en), she is recorded as Marie L. Wain, aged fourteen, with the same place of birth. In both cases, her occupation is given as *Scholar*.
 
@@ -881,7 +881,7 @@ Unfortunately, despite fairly extensive searches of the General Register Office 
 
 My searches of the Roman Catholic baptismal registers available online were equally unsuccessful. However, many parish registers have yet to be digitised, so the question of Marie's exact date of birth remains open.
 
-#### Marie's death registration
+### Marie's death registration
 
 I was, however, able to locate and purchase a digital image of Marie's original death registration through the [General Register Office](https://www.gro.gov.uk/gro/content/certificates/). The document provides the following information:
 

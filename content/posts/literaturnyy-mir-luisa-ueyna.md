@@ -55,13 +55,24 @@ tags:
 
 В конце концов Билла спасает проплывающий мимо лайнер, и он успевает предупредить команду о вулкане, который он видел под водой. Таким образом, судну удаётся покинуть опасную область, а наш храбрый и несгибаемый герой наконец-то получает возможность как следует отдохнуть.
 
-Wain doesn't seem content with simply telling us that Bill survived. He wants to explain how. Rather than simply having Bill survive through some supernatural intervention, he brings water pressure, thermal expansion, and volcanic activity into the picture. Whether the physics actually works is another matter, but given Wain's fascination with science and engineering, I find this a rather charming detail.
-The story also reminded me somewhat of Jules Verne's adventures and Edgar Allan Poe's A Descent into the Maelström. I'm not suggesting that either author necessarily inspired Wain, but there is a similar fascination with the destructive power of nature and the extraordinary things a human being might encounter at sea.
-Another thing worth noting is how Wain describes his surroundings. The ocean is almost a character in its own right: waves bully people, the dying wind seems to express emotions, and even dawn is given the rather grim task of counting the cost of the storm. Wain's prose can be a little awkward at times, but some of these expressions are genuinely memorable. You can almost see the picture he was trying to paint with words.
-And here's a little discovery for the Wain researchers among you. The passage about the green wave and the grinning teeth was quoted in the biographical article published in Time & Tide on 18 December 1925. However, the author attributed it to another of Wain's stories, The Devil's Dip. Having now read both works, I can confirm that the passage actually belongs here.
-Speaking of The Devil's Dip, if you thought Bill's underwater adventure was a little strange, wait until you see what Wain did with the Atlantic Ocean five years later.
-The Devil's Dip (1912)
-Five years later, Wain returned to the Atlantic Ocean with another tale of maritime horror. This time, however, an underwater volcano apparently wasn't enough for him. Ladies and gentlemen, brace yourselves: we're going cosmic!
+Стоит заметить: Уэйну недостаточно просто рассказать, что Билл выживает. Ему необходимо объяснить как именно. И дело тут вовсе не в каком-то сверхестественно вмешательстве: нет, в дело вступает давление воды, расширение из-за повышения температуры и вулканическая активность. Работает ли физика так на самом деле — вопрос другой. Важно то, что мы вновь замечаем, насколько Луис был заинтересован наукой.
+
+При этом любопытно, как художник описывает природу. Океан предстаёт в роли практически живого существа, умирающий ветер тоскливо шелестит, а рассвет сообщает "какую страшную цену пришлось заплатить за эту бурную ночь". Скажу честно: проза Уэйна в целом довольно странна, но периодически в ней встречаются чрезвычайно запоминающиеся обороты. Временами ты буквально видишь ту картину, которую он рисует, используя причудливые выражения. 
+
+Кстати, отмечу ещё одну вещь. В статье журнала Time & Tide от 18 декабря 1925 года цитируется фрагмент этого рассказа:
+
+> За ней надвигалась другая – зелёная стена, увенчанная пеной, – и в тени под её гребнем показались два пронзительных глаза и целый ряд отвратительно оскаленных зубов.
+
+Однако журналист ошибся и атрибутировал цитату рассказу "The Devil's Dip". Теперь мы может с уверенностью сказать, что этот фрагмент взят именно из "Where Mystery Reigns Supreme".
+
+Что ж, пора двигаться дальше. Если приключения рулевого Билла показались вам странными, то готовьтесь к следующему рассказу, выпущенному спустя пять лет. В нём, как ни странно, тоже описывается Атлантика.
+
+## Дьявольская бездна (1912)
+
+Итак, спустя пять лет Луис решил вернуться в Антлантический океан и предложить нам очередной морской хоррор. Однако в этот раз всё будет куда монументальнее, чем подземный вулкан. Дамы и господа, пристегните ремни, ибо дело принимает космический оборот!
+
+
+
 The story, which you can read in the 1912 annual here on Catland, is told from the perspective of a man aboard a yacht. One night, he witnesses something rather alarming: two stars are visible in the sky, but the larger one suddenly breaks away from its companion and begins heading towards Earth.
 A thing of awful grandeur seemed to happen to the big star. Thousands of immense fiery red fireflies sparkled and sputtered around it, and it shot out great tongues of lightning which lit up the firmament.
 The star plunges into the ocean, creating an enormous rotating mass of water, half a mile high and thirty miles in circumference. Sea creatures are hurled into the air, steam rises from the ocean, and the yacht is drawn towards the gigantic whirlpool. Clearly, this is not the best night to go sailing.
@@ -81,7 +92,9 @@ This reminded me of Stanisław Lem's Eden (1959), in which the members of a spac
 My impression is that Wain writes very much like someone who has spent his life drawing pictures. He seems to have an incredibly vivid image in his head and wants to communicate every little detail of it, sometimes struggling to find the right words. Colour, light, movement, and scale matter far more to him than dialogue or character development.
 Reading The Devil's Dip feels almost like watching Wain attempt to paint an enormous animated picture using nothing but words. The result is occasionally confusing, frequently bizarre, but certainly not boring.
 And, in case you were wondering, there isn't a single cat in the entire story.
-The Phantom Ship (1914)
+
+## Корабль-призрак (1914)
+
 Apparently, Wain wasn't quite finished with the ocean. Two years after The Devil's Dip, he published another nautical tale, The Phantom Ship. This time, however, we're moving away from anything resembling conventional adventure fiction and heading straight into the realm of philosophical allegory.
 If you found the lack of character development in The Devil's Dip unusual, you'll be pleased to know that Wain takes this approach even further here.
 The story opens with a beautiful and rather surreal scene: a mysterious city appears in the mist above the ocean, accompanied by a golden ship with fairy-like sails. Its captain commands the winds, its crew consists of shadows, and aboard the vessel are strange beings who seem to produce their own light and colour.
@@ -110,7 +123,9 @@ The self-made wrecks of human disaster.
 The whole thing reminded me somewhat of Samuel Taylor Coleridge's The Rime of the Ancient Mariner, another tale in which supernatural events at sea are closely connected with human morality and spiritual redemption. There is also, of course, the old legend of the Flying Dutchman, which inspired Frederick Marryat's 1839 novel, also entitled The Phantom Ship. Whether Wain was familiar with these particular works, I don't know.
 What's especially interesting when comparing Wain's three maritime stories is how differently he uses much the same imagery. In Where Mystery Reigns Supreme, the ocean provides the setting for an extraordinary adventure. In The Devil's Dip, it becomes the battleground of cosmic forces. And in The Phantom Ship, it serves as the backdrop for an individual's moral and spiritual struggle.
 By this point, I think it's fairly safe to say that Wain had quite a fascination with the ocean. Fortunately for those of you who came here expecting something about cats, our next story takes place on considerably drier ground.
-The Cat's Rubaiyat (1915)
+
+## Кошачий рубайят (1915)
+
 And so finally, a story about a cat! It took us three nautical adventures, several supernatural encounters, and an impressive number of maritime disasters to get here, but we made it.
 Published in the 1915 annual, The Cat's Rubaiyat is quite different from the stories we've looked at so far. There are no giant whirlpools, falling stars, or ghost ships this time, but don't expect a particularly light-hearted tale either. Wain uses a cat's everyday experiences to discuss consciousness, instinct, morality, grief, and the mysteries of existence.
 Not bad for a little furry creature.
@@ -183,46 +198,89 @@ Yet there are also some genuinely beautiful passages, clever metaphors, and surp
 Would I put Wain alongside Poe, Verne, or other great writers of fantastic fiction? Probably not. But I certainly wouldn't dismiss his literary work as an insignificant curiosity in the biography of a famous illustrator. His stories are imaginative, ambitious, occasionally bewildering, and remarkably individual. More importantly, they give us another way of getting to know the man behind all those cats.
 And before we wrap things up, there's one more story I'd like to share with you. As it turns out, Louis wasn't the only member of the Wain family who enjoyed writing about mysterious phenomena, supernatural beings, and rather unfortunate encounters with the ocean.
 Enter Caroline Wain.
-The Sixth Sense (1912) by Caroline Wain
-As a little bonus, let's take a look at a story written by Louis's sister Caroline. The Sixth Sense, published in the same 1912 annual as The Devil's Dip, caught my attention for several reasons.
-For one thing, it appears that an interest in supernatural phenomena, unusual states of consciousness, and mysterious forces of nature ran in the family. And if you thought we were finally done with maritime disasters, I'm afraid Caroline has other plans for us.
-The protagonist is an aviator who claims to possess two distinct personalities, one physical and the other psychic:
-My hand was sure and without tremor, for my brain was skilled in the work of the physical personality; but the other, the psychic—for I have two personalities—was a thousand times more sensitive and impressionable.
-When his psychic personality detaches itself from the physical plane, he becomes capable of seeing mysterious shadowy beings and hearing sounds that are normally imperceptible to human beings. By concentrating his attention on these figures, he can gradually make them take shape. Interestingly, some of them appear to find the prospect of materialising distinctly unpleasant.
-It was actually his old friend Ryder who first took him up in an aeroplane and got him hooked on flying. The trouble was that our hero soon started winning competitions at Ryder's expense. He had plenty of money and didn't care much about the prize, but Ryder needed the money. Eventually, Ryder stopped speaking to him. The narrator feels guilty about the whole thing and hopes to make it up to his friend one day.
-During a night flight, one of these beings manages to communicate with him:
-Save my little girl, save my little girl, and I will save you.
-When the aviator asks for an explanation, the apparition adds:
-Ryder will do her harm. Look for my eyes.
-Unfortunately, concentrating on the spiritual world while operating an early twentieth-century flying machine may not be the best idea. Our aviator suddenly finds himself falling into the sea.
-With some supernatural assistance, he manages to reach a piece of wreckage and is eventually rescued by a passing ship. To his astonishment, he discovers Ryder aboard the vessel, accompanied by a young woman whose eyes he recognises from his supernatural encounter.
-When our aviator asks Ryder about his intentions towards the girl, he is initially told to mind his own business. However, after hearing the whole story, Ryder makes him an offer:
-Well, I will marry her on one condition—that you give up your flying.
-Our hero is understandably horrified at the prospect. But then he encounters the girl on his way to the deck, notices the tears in her eyes, and remembers the words of the mysterious apparition: “Save her, and I will save you.” Well, he has been saved. Now it's his turn.
-The wedding takes place at the very next port, the girl appears delighted, and the two old friends are reconciled. Ryder even explains how the arrangement will benefit his career:
-With you out of the field I have some chance of gaining a coveted position in the aviating world.
-And that's… the end of the story. Huh?
-I must admit that I found this ending rather odd. For one thing, we never learn what exactly Ryder intended to do to the poor girl. Perhaps the implication is that he was planning to seduce her and then abandon her, with all the consequences that might have had for her reputation at the time.
-Still, if a supernatural being appeared to me in the middle of the night and warned me that a certain gentleman was going to harm her daughter, I'm not sure that arranging for the daughter to marry that very gentleman would be my first idea of how to save her. Couldn't we at least have a word with the girl herself?
-Ryder, meanwhile, seems to have done remarkably well out of the whole affair. He gets married, regains an old friend, and conveniently eliminates his chief rival. He's also quite happy to point out that last advantage at his own wedding.
-As for the girl, she doesn't utter a single word throughout the story. We are told that her eyes are full of gratitude and happiness, so presumably she is pleased with the outcome. But we never hear what she actually wants, what she thinks of Ryder, or whether she knows anything about the bargain that made her marriage possible. There is a rather uncomfortable impression that everyone has decided her future for her.
-Of course, we should bear in mind that Caroline was writing in 1912, in a society with very different attitudes towards marriage, courtship, and a woman's reputation. What seems like a rather questionable solution to a modern reader may have appeared perfectly reasonable to many of her contemporaries.
-I suspect Caroline intended this to be a touching story of gratitude, friendship, and personal sacrifice. I'm just not entirely convinced that Ryder deserved quite such a happy ending.
-Apparently, it runs in the family
-What struck me about Caroline's story was the way she brought aviation and spiritualism together. In 1912, people were still getting used to the very idea of powered flight, and here was Caroline wondering what might happen if a pilot could see ghosts up there.
-It reminded me of something Louis wrote in his 1899 autobiography. As a boy, he was so fascinated by engineering that he “worried myself into fevers over perpetual motion and flying machines”.
-Then there's the way Caroline's aviator can make the shadows around him take shape simply by looking at them. In the same autobiography, Louis drew a curious parallel between making something with your hands and what a medium does at a séance. In his view, “all human handicraft is just as much a ghostly manifestation and materialisation as is the spirit medium's attempt to materialise without the aid of material substances.”
-Even the way the aviator remembers his childhood sounds a little like Louis's account of his own early years.
 
-My youth I do not like to think of; a lonely child, I struggled through it as best I could, shutting myself away from all companionship until I met Ryder.
+## Шестое чувство (1912), Кэролайн Уэйн
 
-Did Caroline have her brother in mind when she created this character? I wouldn't go that far. Still, between the lonely childhood, the strange visions, the idea of making spirits take shape and the fascination with flying machines, I kept thinking of Louis as I read.
-And remember The Devil's Dip? In both stories, the narrator tells us how he came close to losing his life at sea and how a mysterious supernatural presence stepped in to help. I rather like the fact that the two stories appeared in the very same annual.
-One thing I missed in Louis's sea stories was the chance to get to know his characters a little better. By the time Caroline's aviator falls into the sea, we know how he came to love flying, who got him started and how the two friends fell out. So when Ryder names his price, we know exactly what he's asking his old friend to give up.
-I also found Caroline's writing much easier to follow than her brother's. She has a few curious turns of phrase of her own, but the story moves along nicely, and we get to hear the characters talk to each other.
-Of course, I've only read one story by Caroline, so there's only so much I can say about her writing. I also wonder how often she and Louis talked about their stories and whether they ever borrowed ideas from each other.
-The Wains certainly had quite an imagination between them. I'd love to know what they talked about over dinner.
-A few final words
-Reading these stories hasn't fundamentally changed the way I look at Louis Wain's artwork, but it has certainly broadened my understanding of his interests and imagination. Behind those wonderfully absurd cats was a man who thought about the nature of consciousness, the mysteries of the universe, the relationship between science and spirituality, and the emotional lives of both humans and animals.
-I also suspect that there is more of Wain's literary work waiting to be rediscovered. The 1925 Time & Tide article mentions unpublished manuscripts, and I would love to know what became of them.
-In the meantime, if you've never ventured beyond Wain's illustrations, I hope this article has given you a reason to explore his writing. Start with The Cat's Rubaiyat if you like cats and philosophy, or The Devil's Dip if you fancy a particularly disastrous evening at sea.
+В качестве бонуса давайте рассмотрим короткую историю, написанную Кэролайн — старшей из сестёр Луиса. Рассказ «Шестое чувство» был опубликован в том же ежегоднике за 1912 год, что и «Дьявольская бездна». Он представляет определённый интерес, так как Кэролайн тоже описывает сверхъестественные явления, странные психические состояния и таинственные силы природы — похоже, это семейное. Да, и если вы думали, что с морскими трагедиями мы закончили... о, вовсе нет.
+
+Главным героем "Шестого чувства" выступает лётчик, которому посчастливилось иметь аж две личности: физическую и психическую.
+
+> Рука моя была тверда и верна, ибо мозг искусно управлял моей физической личностью. Другая же, психическая (ибо у меня две личности), была в тысячу раз чувствительнее и восприимчевее. И когда она словно отделялась от физического плана бытия, я начинал видеть и посредством присущего ей чувства – шестого чувства.
+
+Собственно, в момент "отделения" герой способен видеть таинственные фигуры, похожие на призраков, и слышать то, что ухо обычного человека услышать не в состоянии. Больше того, концентрируясь на этих тенях, он может постепенно заставить их проявиться.
+
+Далее в рассказе появляется персонаж по имени Райдер — тоже пилот, который и привил герою страсть к полётам. Проблема в том, что Райдер на свою голову воспитал конкурента, который начал побеждать его на авиационных состязаниях. В общем, ученик превзошёл учителя, и учитель затаил обиду.
+
+> Мне жаль, но я не мог состязаться вполсилы и потому вскоре превзошёл его [Райдера]. Деньги мне были ни к чему – я и так жил безбедно. А вот он в них нуждался. Вот и вся история. Когда-нибудь, говорил я себе, я найду способ заставить его принять эти деньги. Если не при жизни, то уж после смерти я заглажу свою вину.
+
+Затем во время ночного полёта безымянный герой концентрируется на одном из призраков и понимает, что это женщина. Он слышит голос:
+
+> Спаси мою девочку, спаси мою девочку, и я спасу тебя.
+
+Когда он пытается выяснить подробности, то получает довольно расплывчатый ответ:
+
+> Райдер причинит ей зло. Ищи мои глаза.
+
+К сожалению, попытка сосредоточиться на общении с миром духов во время пилотирования аэроплана начала XX века — не самая удачная затея. Герой возвращается на физический план бытия и осознаёт, что стремительно падает в море.
+
+Однако благодаря вмешательству некой сверхъестественной силы ему удаётся удержаться на плаву, а затем его спасает проходящий мимо корабль. К своему удивлению, наш герой обнаруживает на борту Райдера в компании некой девушки, в глазах которой он узнаёт глаза своей недавней потусторонней собеседницы.
+
+Когда пилот уточняет у Райдера, каковы его намерения относительно девушки, тот сначала посылает его ко всем чертям, но, услышав рассказ о чудесном спасении и просьбе призрака, выдвигает неожиданное требование:
+
+> Что ж, я женюсь на ней, но лишь при одном условии – ты бросишь летать.
+
+Разумеется, герой приходит от подобного заявления в ужас. Он уходит на палубу, встречает по дороге ту самую девушку и видит, что в глазах её слёзы. Он вспоминает слова призрака и понимает, что раз его жизнь действительно спасли, то настал его черёд — нужно отдать долг.
+
+В результате в ближайшем порту играют свадьбу, девушка выглядит счастливой, а давние друзья наконец мирятся. В финале Райдер замечает:
+
+> Ты богат, старина, а теперь и я богат – своей невестой. Раз уж ты сошёл с дистанции, и у меня появилась надежда занять заветное место в мире авиации.
+
+И на этом история... завершается. Хм?
+
+Сказать по правде, концовка показалась мне чрезвычайно странной. Во-первых, мы так никогда и не узнаём, какое <del>плохое</del> зло Райдер намеревался причинить своей спутнице. Подозреваю, Кэролайн намекает, что он собирался охмурить юную красавицу, обесчестить и бросить — подобное действительно могло бы очень плохо сказаться на репутации леди. Впрочем, это лишь моё предположение. Никаких прямых объяснений Кэролайн не даёт.
+
+Во-вторых, если бы ко мне явился призрак женщины и попросил спасти её дочь от некоего мужчины, я не уверен, что мне пришло бы в голову организовать их свадьбу. Во всяком случае, это не совсем то, что я понимаю под словом "спасти". И почему нельзя было по крайней мере побеседовать с будущей невестой обо всём этом?
+
+В-третьих, именно Райдер устроился лучше всех. Он женился, вернул старого друга и при этом устранил чрезвычайно неудобного соперника. Обо всём этом он с явной гордостью и сообщает герою на свадьбе.
+
+В-четвёртых, сама девушка не произносит в рассказе ни единого слова. Да, в тексте упоминается, что её глаза полны благодарности и она выглядит счастливой. Но мы не имеем никакого понятия, чего она хочет сама, что думает о Райдере и знает ли о сделке с призраком. По большому счёту, её судьбу решили другие люди, не полюбопытствовав даже, а хочет ли она выходить замуж.
+
+Разумеется, не стоит забывать, что рассказ увидел свет в 1912 году. Представления о романтических отношениях, браке и женской репутации с тех пор существенно изменились, так что решение, которое сегодня кажется мне весьма сомнительным, современникам Кэролайн вполне могло представляться естественным.
+
+Любопытно, что, отказавшись от полётов, герой одним махом расплачивается сразу по двум долгам. Он исполняет обещание, данное призраку, и одновременно находит способ загладить свою вину перед Райдером, о чём мечтал ещё в начале рассказа. Правда, я по-прежнему не вполне понимаю, в чём именно заключалась его вина. В том, что он лучше летал?
+
+Думаю, задумывалась эта история как повествование о благодарности, дружбе и самопожертвовании. Я лишь не уверен, что Райдер заслуживал такого счастливого конца.
+
+### Видимо, это семейное
+
+В рассказе Кэролайн интересно то, как она умудрилась совместить авиацию и спиритизм. На дворе 1912 год, люди ещё только привыкают к самой мысли о том, что можно летать на аппаратах, снабжённых двигателями, а Кэролайн уже размышляет о том, что будет, если лётчик начнёт видеть призраков.
+
+И тут мне вспомнился один пассаж из автобиографии Луиса, опубликованной в 1899 году. В детстве он настолько увлекался инженерным делом, что, по его собственному признанию, «доводил себя до горячки размышлениями о вечном двигателе и летательных аппаратах».
+
+Помните также, что герой Кэролайн способен заставить окружающие его тени обрести зримые очертания, просто сосредоточив на них свой взгляд? Так вот, в той же автобиографии Луис проводит весьма любопытную параллель между ручным трудом и тем, чем занимается медиум во время спиритического сеанса:
+
+> Всякое творение человеческих рук есть в той же мере проявление и материализация духа, что и попытка медиума осуществить материализацию без помощи материальных субстанций.
+
+Даже воспоминания лётчика о собственном детстве несколько напоминают то, что Луис писал о своих ранних годах:
+
+> О своей юности я вспоминать не люблю. Я был одиноким ребёнком и кое-как пережил те годы, сторонясь всякого общества, пока не встретил Райдера.
+
+Думала ли Кэролайн о собственном брате, когда создавала этого персонажа? Пожалуй, столь далеко в своих предположениях я бы заходить не стал. И всё же одинокое детство, странные видения, идея материализации духов, увлечение летательными аппаратами — признаюсь, во время чтения я то и дело вспоминал Луиса.
+
+А помните «Дьявольскую бездну»? В обоих рассказах повествователь делится с нами историей о том, как он едва не погиб в море и как ему на выручку пришла некая сверхъестественная сила.
+
+Чего мне несколько недоставало в морских историях Луиса, так это возможности поближе познакомиться с их героями. К тому моменту, когда лётчик Кэролайн плюхается в море, мы уже знаем, откуда у него взялась страсть к полётам, кто привил ему эту страсть и отчего некогда добрые друзья рассорились. (Хотя имени героя нам так и не сообщают.) Поэтому, когда Райдер называет свою цену, мы прекрасно понимаем, от чего именно он требует отказаться.
+
+Кроме того, читать Кэролайн мне было куда легче, чем её брата. У неё, конечно, тоже встречаются весьма занятные речевые обороты, однако повествование развивается довольно живо, да и персонажи имеют обыкновение разговаривать друг с другом.
+
+Разумеется, пока что я прочёл лишь один рассказ Кэролайн, так что судить о её литературных дарованиях довольно сложно. Интересно, часто ли они с Луисом обсуждали свои произведения и случалось ли им заимствовать друг у друга идеи.
+
+Во всяком случае, с фантазией у семейства Уэйнов явно всё было в порядке. Вот бы послушать, о чём они беседовали за обеденным столом.
+
+## Несколько слов напоследок
+
+Не сказать, что знакомство с литературным творчеством Луиса Уэйна в корне изменило моё отношение к его картинам, однако теперь я куда лучше представляю себе круг его интересов и что занимало его воображение. За всеми этими восхитительно нелепыми котами скрывался человек, размышлявший о природе сознания, тайнах мироздания, взаимосвязи науки и духовности, а также о чувствах и переживаниях как людей, так и животных.
+
+Подозреваю также, что нам ещё предстоит открыть для себя немало литературных произведений Уэйна. В уже упоминавшейся статье из Time & Tide за 1925 год говорится о неопубликованных рукописях Луиса, и мне бы очень хотелось знать, какая судьба их постигла.
+
+А пока, если до сих пор ваше знакомство с творчеством Уэйна ограничивалось иллюстрациями, надеюсь, мне удалось пробудить в вас интерес к его литературным опытам. Если любите котов и философию, начните с «Кошачьего рубайята». Ну а если вам хочется провести на редкость скверный вечер в море, к вашим услугам «Дьявольская бездна».
