@@ -1,215 +1,331 @@
 ---
 title: "За пределами кошачьего мира: литературный мир Луиса Уэйна"
-draft: true
+draft: false
 meta_desc: "Луис Уэйн известен всему миру как художник, рисовавший кошек. Но мало кто знает, что он писал рассказы, в которых морские приключения соседствуют с мистикой, фантастикой и философскими размышлениями."
-date: 2026-12-21T01:00:00
+date: 2026-12-24T01:00:00
 tags:
 - personal
 - Louis Wain
 ---
+ 
+Английский художник Луис Уэйн снискал мировую славу благодаря изображениям кошек, но нерды, посвятившие себя изучению его биографии, знают, что наш герой занимался далеко не только рисованием. Его увлекали наука, инженерное дело, эксперименты с мультипликацией, керамика, паранормальные явления. Он даже сочинил целую оперу! Однако есть и ещё одна сторона его творчества, на которую редко обращают внимание: Уэйн-писатель.
 
-Английский художник Луис Уэйн получил мировую славу благодаря изображениям кошек, но нерды, посвятившие себя изучению его биографии, знают, что наш герой занимался далеко не только рисованием. Его увлекала наука, инженерное дело, эксперименты с мультипликацией, керамика, паранормальные явления. Он даже сочинил целую оперу! Однако есть у него и ещё одна сторона, на которую редко обращают внимание: Уэйн-писатель.
+Изучая биографию этого необычного человека, я наткнулся на несколько его рассказов, и содержание некоторых оказалось довольно неожиданным. Думаете, там повествуется о няшных котиках, которые мило безобразничают, кушают и спят? Куда там! Нам с вами предстоит погрузиться в бездны Атлантического океана, встретиться с ужасными морскими гадами, подняться на борт корабля-призрака, подумать над загадками жизни и смерти и даже всего мироздания. Скажем прямо: это не те темы, которые ожидаешь отыскать в рассказах человека, рисующего, как котики идут играть в гольф.
 
-Изучая биографию этого необычного человека, я наткнулся на несколько его рассказов, и содержание некоторых оказалось довольно необычным. Думаете, там повествуется о няшных котиках, которые мило безобразничают, кушают и спят? Куда там! Нам с вами предстоит погрузиться в бездны Атлантического океана, встретиться с ужасными морскими гадами, подняться на борт корабля-призрака, подумать над загадками жизни и смерти и даже всего мироздания. Скажем прямо: это не те темы, которые ожидаешь отыскать в рассказах человека, рисующего, как котики идут играть в гольф.
+В рамках этой статьи мы поговорим о некоторых рассказах Уэйна, рассмотрим самые сочные цитаты и попытаемся разобраться, что же творилось в его весьма незаурядном воображении.
 
-В рамках этой статьи мы поговорим о некоторых рассказах Уэйна, рассмотрим самые сочные цитаты и попытаемся разобраться, что же происходило в его весьма необычном воображении.
-
-## Пару о слов о ежегодниках Уэйна
+## Пара слов о ежегодниках Уэйна
 
 Прежде чем обсуждать сами истории, следует пояснить, где именно они изначально печатались — как мне кажется, это будет нелишним.
 
-Так вот, в Англии на протяжении довольно длительного времени выпускались иллюстрированные книги такой серии как "Louis Wain's Annual" (Ежегодник Луиса Уэйна): в частности, новый том публиковался каждый год с 1901 по 1915, а последний выпуск увидел свет в 1921. Иными словами, это антологии с иллюстрациями и юмористическими набросками Уэйна, а также с короткими рассказами, написанными разными писателями — некоторые из них известны и в наше время. В каждом томе могло быть до сотни страниц.
+Так вот, с 1901 по 1915 год в Англии выходила серия иллюстрированных сборников под названием *Louis Wain's Annual* («Ежегодник Луиса Уэйна»). После довольно продолжительного перерыва, в 1921 году, свет увидел ещё один, последний выпуск.
 
-Собственно, именно в этих ежегодниках и можно встретить несколько рассказов Луиса. Мы, в частности, поговорим о следующих:
+По сути, это были антологии объёмом около сотни страниц, в которых наряду с иллюстрациями и юмористическими зарисовками Уэйна публиковались небольшие истории самых разных писателей, некоторые из которых известны и по сей день.
 
-- [Where Mystery Reigns Supreme (Там, где безраздельно царит тайна, 1907)](https://catandmouseteam.xyz/translations/louis-wain-where-mystery-reigns-supreme/)
-- [The Devil's Dip (Дьявольская бездна, 1912)](https://catandmouseteam.xyz/translations/louis-wain-devils-dip/)
-- [The Phantom Ship (Корабль-призрак, 1914)](https://catandmouseteam.xyz/translations/louis-wain-phantom-ship/)
-- [The Cat's Rubaiyat (Кошачий рубайят, 1915)](https://catandmouseteam.xyz/translations/louis-wain-cats-rubaiyat/)
+Так, например, в ежегоднике за 1912 год можно встретить рассказ Фреда Меррика Уайта, одного из пионеров литературы катастроф, а в выпуске за 1915 год — произведение Фергюса Хьюма, автора знаменитого детективного романа «Тайна чёрного кэба» (1886), разошедшегося за первые три года, по некоторым оценкам, тиражом более полумиллиона экземпляров.
 
-Все эти рассказы наша команда перевела на русский язык и вы можете прочитать их по ссылкам выше.
+Собственно, именно в этих ежегодниках можно встретить и рассказы самого Луиса. Мы с вами поговорим о четырёх из них:
 
-Отдельную благодарность я хотел бы выразить Киган с сайта Catland: именно она оцифрована и опубликовала некоторые рассказы художника, а также отдельно отправила мне сканы с дополнительными историями. Без её помощи этой статьи бы не появилось!
+- [Where Mystery Reigns Supreme («Там, где безраздельно царит тайна», 1907)](https://catandmouseteam.xyz/translations/louis-wain-where-mystery-reigns-supreme/)
+- [The Devil's Dip («Дьявольская бездна», 1912)](https://catandmouseteam.xyz/translations/louis-wain-devils-dip/)
+- [The Phantom Ship («Корабль-призрак», 1914)](https://catandmouseteam.xyz/translations/louis-wain-phantom-ship/)
+- [The Cat's Rubaiyat («Кошачий рубайят», 1915)](https://catandmouseteam.xyz/translations/louis-wain-cats-rubaiyat/)
 
-В качестве бонуса, мы также рассмотрим рассказ Кэролайн, сестры Луиса, которая опубликовала свою историю [The Sixth Sense (Шестое чувство)](https://catandmouseteam.xyz/translations/caroline-wain-sixth-sense/) в ежегоднике 1912 года. Это тоже довольно необычный рассказ и, что любопытно, в нём также появляются темы, которые исследовал её брат. Судя по всему, Луис был не единственным представителем семейства, которого интересовали паранормальные явления.
+Все эти рассказы наша команда перевела на русский язык, и вы можете прочитать их по ссылкам выше.
+
+Отдельную благодарность я хотел бы выразить Киган с сайта [Catland](https://catland.distin.org/). Именно она оцифровала и опубликовала часть рассказов художника, а сканы ещё нескольких любезно прислала мне лично. Без её помощи эта статья попросту не появилась бы!
+
+В качестве бонуса мы также рассмотрим рассказ [The Sixth Sense («Шестое чувство»)](https://catandmouseteam.xyz/translations/caroline-wain-sixth-sense/), который Кэролайн, младшая сестра Луиса, опубликовала в ежегоднике за 1912 год. Это довольно необычное произведение, в котором, что любопытно, затрагиваются некоторые из тех же тем, что и в рассказах её брата. Судя по всему, Луис был далеко не единственным представителем семейства Уэйнов, которого интересовали паранормальные явления.
 
 Что ж, теперь, когда все необходимые прелюдии завершены, давайте перенесёмся в Атлантику и познакомимся с одним рулевым, попавшим в чрезвычайно неприятное положение.
 
 ## Там, где безраздельно царит тайна (1907)
 
-Итак, мы начнём, пожалуй, с самого "обычного" приключенческого рассказа из сегодняшней подборки. Впрочем, назвать его "обычным" можно лишь с натяжкой, ио нас ждут акулы, подводные вулканы и довольно сомнительные толкования законов физики.
+Итак, начнём мы, пожалуй, с самого «обычного» приключенческого рассказа из сегодняшней подборки. Впрочем, назвать его «обычным» можно лишь с большой натяжкой, ибо нас ждут акулы, подводные вулканы и довольно своеобразное толкование законов физики.
 
-Рассказ "Там, где безраздельно царит тайна" (Where Mystery Reigns Supreme) был опубликован в ежегоднике 1907 года и повествует о судьбе рулевого Билла, чей корабль попал в ночной страшный шторм где-то в Антлантическом океане. На рассвете судно превращается развалину и дрейфует, повинуясь воле волн. Уэйн пишет о трагедии мрачно:
+Рассказ «Там, где безраздельно царит тайна» (*Where Mystery Reigns Supreme*) был опубликован в ежегоднике за 1907 год и повествует о злоключениях рулевого Билла, чей корабль однажды ночью попадает в страшный шторм где-то посреди Атлантического океана. К утру судно превращается в развалину, дрейфующую по воле волн. Уэйн довольно мрачно описывает последствия катастрофы:
 
 > Рассвет явил, какую страшную цену пришлось заплатить за эту бурную ночь.
 
-Билл же оказывается единственным выжившим, причём кто-то привязал к штурвалу: почти как Одиссея, только вот компанию ему составляют вовсе не русалки. Его мытарства продолжаются, ведь к судну приближается огромная волна, несущая с собой нечто весьма неприятное:
+Билл оказывается единственным выжившим, причём намертво привязанным к штурвалу. Почти как Одиссей, только вот компанию ему составляют вовсе не сирены. Мытарства нашего героя продолжаются, ведь к судну приближается огромная волна, несущая с собой нечто весьма неприятное:
 
 > Но тут на судно с яростью обрушилась чудовищная волна, оставив рулевого без движения, совершенно беспомощным. За ней надвигалась другая – зелёная стена, увенчанная пеной, – и в тени под её гребнем показались два пронзительных глаза и целый ряд отвратительно оскаленных зубов.
 
-Акула обхватывает штурвал зубами и утаскивает привязанного мужчину в пучину. Если вы думаете, что на этом рассказ заканчивается — ничего подобного. Луис сообщает нам, что неудачилвый герой попадает в гигантские водяной пузырь, который каким-то образом оказался на дне океана:
+Акула вцепляется зубами в штурвал и утаскивает его вместе с привязанным к нему рулевым в морскую пучину. Если вы думаете, что на этом рассказ заканчивается, то ничего подобного! Луис сообщает нам, что незадачливый герой попадает в гигантский воздушный пузырь, каким-то образом оказавшийся на дне океана:
 
 > Огромный пузырь – пузырь воздуха на морском дне, которому тяжесть и давление окружающих вод не давали всплыть. Такая картина смутно вырисовывалась в помрачённом сознании рулевого.
 
-Обратите внимание: это то, что кажется Биллу, так что интерпретировать происходящее можно, вероятно, по-разному. Затем же следует довольно необычное морское путешествие, странные морские создания, сильные течения и даже извержение вулкана, причём жар заставляет пузырь поднятся на поверхность, а Билл таким образом спасается. Больше того, в какой-то момент акула исполняет роль чего-то вроде правила, что, скажем прямо, тоже доволньо забавно.
+Обратите внимание, что именно так происходящее представляется самому Биллу, так что простор для интерпретаций здесь, пожалуй, остаётся.
 
-В конце концов Билла спасает проплывающий мимо лайнер, и он успевает предупредить команду о вулкане, который он видел под водой. Таким образом, судну удаётся покинуть опасную область, а наш храбрый и несгибаемый герой наконец-то получает возможность как следует отдохнуть.
+Далее следует довольно необычное подводное путешествие со странными морскими обитателями, стремительными течениями и даже извержением вулкана. Благодаря исходящему от него жару пузырь устремляется к поверхности океана. Более того, в какой-то момент выясняется, что роль своеобразного руля у этого весьма экзотического средства передвижения исполняет всё та же акула.
 
-Стоит заметить: Уэйну недостаточно просто рассказать, что Билл выживает. Ему необходимо объяснить как именно. И дело тут вовсе не в каком-то сверхестественно вмешательстве: нет, в дело вступает давление воды, расширение из-за повышения температуры и вулканическая активность. Работает ли физика так на самом деле — вопрос другой. Важно то, что мы вновь замечаем, насколько Луис был заинтересован наукой.
+В конце концов Билла подбирают моряки с проходящего мимо трансатлантического лайнера. Рулевой успевает предупредить команду об извержении подводного вулкана, благодаря чему судно благополучно покидает опасную область, а наш храбрый и несгибаемый герой наконец-то получает возможность как следует отдохнуть.
 
-При этом любопытно, как художник описывает природу. Океан предстаёт в роли практически живого существа, умирающий ветер тоскливо шелестит, а рассвет сообщает "какую страшную цену пришлось заплатить за эту бурную ночь". Скажу честно: проза Уэйна в целом довольно странна, но периодически в ней встречаются чрезвычайно запоминающиеся обороты. Временами ты буквально видишь ту картину, которую он рисует, используя причудливые выражения. 
+Любопытно, что Уэйну недостаточно просто рассказать нам о чудесном спасении Билла. Ему необходимо объяснить, *как именно* оно стало возможным. И обходится он без какого-либо сверхъестественного вмешательства: в ход идут давление воды, расширение воздуха при нагревании и вулканическая активность. Работают ли законы физики так, как их себе представляет Уэйн, — вопрос другой. Куда интереснее то, что и здесь мы вновь сталкиваемся с увлечением Луиса наукой.
 
-Кстати, отмечу ещё одну вещь. В статье журнала Time & Tide от 18 декабря 1925 года цитируется фрагмент этого рассказа:
+Обратите внимание и на то, как художник описывает природу. Океан предстаёт перед нами едва ли не живым существом, умирающий ветер тоскливо шелестит, а рассвет открывает нам, «какую страшную цену пришлось заплатить за эту бурную ночь». Скажу честно, проза Уэйна в целом довольно странна, но временами в ней встречаются чрезвычайно запоминающиеся обороты. Читая некоторые пассажи, буквально видишь перед собой картину, которую Луис на сей раз рисует словами.
+
+Кстати, отмечу ещё одну любопытную деталь. В статье, опубликованной в журнале *Time & Tide* 18 декабря 1925 года, приводится уже знакомый нам фрагмент:
 
 > За ней надвигалась другая – зелёная стена, увенчанная пеной, – и в тени под её гребнем показались два пронзительных глаза и целый ряд отвратительно оскаленных зубов.
 
-Однако журналист ошибся и атрибутировал цитату рассказу "The Devil's Dip". Теперь мы может с уверенностью сказать, что этот фрагмент взят именно из "Where Mystery Reigns Supreme".
+Однако автор статьи допустил ошибку, указав, что цитата взята из рассказа «Дьявольская бездна» (*The Devil's Dip*). Теперь мы можем с уверенностью сказать, что этот фрагмент принадлежит именно рассказу «Там, где безраздельно царит тайна».
 
-Что ж, пора двигаться дальше. Если приключения рулевого Билла показались вам странными, то готовьтесь к следующему рассказу, выпущенному спустя пять лет. В нём, как ни странно, тоже описывается Атлантика.
+Что ж, пора двигаться дальше. Если приключения рулевого Билла показались вам странными, то приготовьтесь к знакомству со следующим рассказом, увидевшим свет пятью годами позже. Действие его, как ни странно, тоже разворачивается в Атлантике.
 
 ## Дьявольская бездна (1912)
 
-Итак, спустя пять лет Луис решил вернуться в Антлантический океан и предложить нам очередной морской хоррор. Однако в этот раз всё будет куда монументальнее, чем подземный вулкан. Дамы и господа, пристегните ремни, ибо дело принимает космический оборот!
+Итак, спустя пять лет Луис решил вернуться в Атлантический океан и предложить нам очередной морской хоррор. Однако на сей раз нас ждёт нечто куда более монументальное, чем подводный вулкан. Дамы и господа, пристегните ремни, ибо дело принимает космический оборот!
 
+В рассказе "Дьявольская бездна" (*The Devil's Dip*), опубликованном в ежегоднике за 1912 год, повествование ведётся от лица некоего джентльмена, находящегося на борту яхты. Однажды ночью он становится свидетелем довольно тревожного явления. На небосводе виднеются две звезды, но внезапно бо́льшая из них отрывается от своей спутницы и устремляется прямиком к Земле:
 
+> Казалось, с большой звездой произошло нечто, исполненное ужасного великолепия. Вокруг неё засверкали и затрещали тысячи гигантских огненно-красных светлячков, а сама она испустила огромные языки молний, озарившие весь небосвод.
 
-The story, which you can read in the 1912 annual here on Catland, is told from the perspective of a man aboard a yacht. One night, he witnesses something rather alarming: two stars are visible in the sky, but the larger one suddenly breaks away from its companion and begins heading towards Earth.
-A thing of awful grandeur seemed to happen to the big star. Thousands of immense fiery red fireflies sparkled and sputtered around it, and it shot out great tongues of lightning which lit up the firmament.
-The star plunges into the ocean, creating an enormous rotating mass of water, half a mile high and thirty miles in circumference. Sea creatures are hurled into the air, steam rises from the ocean, and the yacht is drawn towards the gigantic whirlpool. Clearly, this is not the best night to go sailing.
-Once again, Wain pays considerable attention to the mechanics of the whole thing. He describes the rotation of the star, the movement of the water, the attraction between the celestial bodies, and the behaviour of the yacht and its sails.
-This brought to mind something Wain mentioned in his 1899 autobiography: as a young man, he had tried to work out a balance between the forces of attraction and repulsion that would allow the poles of globes to reverse automatically. I couldn't help wondering whether some of his old scientific interests had found their way into his fiction. 
-But just when you think you're reading a piece of early science fiction, Wain takes the story in an entirely different direction. The helmsman reveals that the celestial visitor is actually the Star of Bethlehem, which has descended into the ocean to prevent the Devil from escaping Hell and wreaking havoc upon humanity.
-The helmsman himself appears to be guided by some mysterious higher intelligence, adding yet another supernatural element to an already extraordinary adventure. So much for a quiet evening aboard a yacht!
-When an artist picks up a pen
-I should probably mention at this point that I'm neither a literary scholar nor a native English speaker. Nevertheless, I found Wain's writing style quite fascinating, if occasionally difficult to follow. Some sentences took me two or three attempts to decipher.
-Here's how he describes the yacht struggling against the elements:
-Light as a paper boat she played jokes with the angry waters, and toyed with the churlish puffs of wind.
-And here's a little sample of his storm imagery:
-Thousands of wandering waterspouts, tangled in a network of lightning, were shaken and shivered by the detonation of awful thunder peals.
-Everything seems to have a personality of its own. The water gets angry, the wind is grumpy, and the yacht plays jokes on both. Wain also appears to have a particular fondness for words like awful, immense, terrific, tremendous, and horrible. Sometimes there is so much happening in a single sentence that you barely have time to picture one extraordinary thing before another comes flying at you.
-Oddly enough, the actual people in the story are much less interesting to Wain than the things happening around them. Nobody has a name, and we learn practically nothing about the narrator himself. Even the deaths of several crew members are mentioned almost in passing before Wain gets back to describing the spectacular events unfolding around the yacht.
-This reminded me of Stanisław Lem's Eden (1959), in which the members of a spaceship crew are largely identified by their professional roles rather than their names. I was also reminded of the Russian writer Dmitry Merezhkovsky, whose characters often embody particular philosophical or religious ideas. These are simply my own literary associations, but I find this approach to storytelling rather interesting.
-My impression is that Wain writes very much like someone who has spent his life drawing pictures. He seems to have an incredibly vivid image in his head and wants to communicate every little detail of it, sometimes struggling to find the right words. Colour, light, movement, and scale matter far more to him than dialogue or character development.
-Reading The Devil's Dip feels almost like watching Wain attempt to paint an enormous animated picture using nothing but words. The result is occasionally confusing, frequently bizarre, but certainly not boring.
-And, in case you were wondering, there isn't a single cat in the entire story.
+Звезда обрушивается в океан, вздымая исполинскую вращающуюся гору воды высотой аж в полмили и тридцати миль в окружности у вершины. Морских обитателей подбрасывает высоко в воздух, над океаном поднимаются клубы пара, а яхту затягивает в чудовищный водоворот. Согласитесь, не самая удачная ночь для морской прогулки.
+
+И вновь Уэйн уделяет немало внимания механике происходящего. Он подробно (местами чрезмерно) описывает вращение звезды, движение водных масс, взаимное притяжение небесных тел, поведение яхты и её парусов.
+
+Тут мне вспомнился один любопытный эпизод из автобиографии Луиса, опубликованной в 1899 году. В молодости наш герой пытался найти такое соотношение сил притяжения и отталкивания, при котором полюса шаров автоматически менялись бы местами. И я невольно задался вопросом, не нашли ли некоторые из давних научных увлечений художника отражение в его литературном творчестве.
+
+Однако едва вы успеваете порадоваться тому, что перед вами образчик ранней научной фантастики, как Уэйн вдруг уводит повествование в совершенно иную сторону. Из уст рулевого мы узнаём, что наша небесная гостья — не что иное, как Вифлеемская звезда, спустившаяся в океан, дабы помешать дьяволу вырваться из преисподней и обрушить свой гнев на человечество.
+
+Самим рулевым, судя по всему, руководит некий таинственный высший разум, что добавляет ещё толику сверхъестественного в это и без того весьма необычное приключение.
+
+Вот вам и тихий вечерок на борту яхты!
+
+### Когда художник берётся за перо
+
+Тут мне, пожалуй, следует оговориться, что я не литературовед, да и английский язык для меня не родной. Тем не менее манера письма Уэйна показалась мне чрезвычайно необычный, хотя временами понять, что именно хотел сказать автор, было довольно затруднительно. Иные предложения приходилось перечитывать по два-три раза, прежде чем удавалось расшифровать их смысл.
+
+Вот, например, как Луис описывает борьбу яхты со стихией:
+
+> Лёгкая, словно бумажная, яхта теперь дразнила разъярённые воды и играла с норовистыми порывами ветра, пока наконец не добралась до вершины хребта.
+
+А вот описание бури:
+
+> Ужас происходящего усилился, когда разразился неистовый ливень, а тысячи блуждающих водяных смерчей, опутанных сетью разрядов, содрогались и трепетали от оглушительных раскатов грома.
+
+И вновь здесь буквально у всего есть свой характер! Вода приходит в ярость, ветер проявляет норов, а яхта подшучивает над обоими. Кроме того, Уэйн, судя по всему, питает особую слабость к таким словам, как *awful*, *immense*, *terrific*, *tremendous* и *horrible*. Порой в одном-единственном предложении умещается столько событий, что вы едва успеваете представить себе одно очередное чудо, как на вас уже несётся следующее.
+
+Что любопытно, люди интересуют Уэйна куда меньше, чем происходящие вокруг них события. Ни у одного из действующих лиц нет имени, а о самом рассказчике мы практически ничего не узнаём. Даже о гибели почти всей корабельной команды Луис упоминает едва ли не мимоходом, после чего вновь принимается живописать грандиозное зрелище, разворачивающееся вокруг.
+
+В связи с этим мне вспомнился роман «Эдем» (1959) Станислава Лема, где членов экипажа космического корабля мы знаем преимущественно по их профессиям. Вспомнился и Дмитрий Мережковский, у которого персонажи зачастую служат воплощением тех или иных философских или религиозных идей.
+
+Вообще, у меня сложилось впечатление, что Уэйн пишет именно так, как мог бы писать человек, всю жизнь рисовавший картины. В его воображении, по всей видимости, возникает невероятно яркий образ, и ему хочется передать его во всех мельчайших подробностях, хотя подобрать подходящие слова порой оказывается непросто. Цвет, свет, движение, масштаб происходящего занимают его куда больше, чем диалоги или раскрытие характеров персонажей.
+
+И тут самое время вспомнить, что Уэйн в своё время экспериментировал с мультипликацией. Читая «Дьявольскую бездну», словно наблюдаешь за тем, как Луис пытается нарисовать гигантскую движущуюся картину, имея в своём распоряжении одни лишь слова. Местами получается сумбурно, зачастую весьма причудливо, но уж точно не скучно.
+
+И да, за весь рассказ мы так и не встречаем ни единого кота.
 
 ## Корабль-призрак (1914)
 
-Apparently, Wain wasn't quite finished with the ocean. Two years after The Devil's Dip, he published another nautical tale, The Phantom Ship. This time, however, we're moving away from anything resembling conventional adventure fiction and heading straight into the realm of philosophical allegory.
-If you found the lack of character development in The Devil's Dip unusual, you'll be pleased to know that Wain takes this approach even further here.
-The story opens with a beautiful and rather surreal scene: a mysterious city appears in the mist above the ocean, accompanied by a golden ship with fairy-like sails. Its captain commands the winds, its crew consists of shadows, and aboard the vessel are strange beings who seem to produce their own light and colour.
-Wain describes them in particularly interesting terms:
-Strange indefinable colours belonging to another world, which had music and movement as an essential part of them.
-I find this passage fascinating. Wain doesn't simply describe unusual colours: he imagines colours of which sound and movement are an integral part. This immediately made me think of synaesthesia, a phenomenon in which stimulation of one sense can trigger experiences associated with another, such as perceiving sounds as colours.
-Whether Wain actually experienced synaesthesia himself is another question, and a passage in a fictional story is hardly enough to establish that. Nevertheless, given his lifelong interest in music and the remarkably vivid mental imagery he described in his autobiography, I find this combination of colour, sound, and movement particularly intriguing. At the very least, it's a lovely example of literary synaesthesia.
-But despite its beautiful appearance, the phantom ship is not a particularly friendly place. Its inhabitants are associated with destruction and disaster at sea, and all of them bow before a mysterious master.
-Well, all except one.
-An unusually stubborn ghost
-Among the inhabitants of the ship is a being who has retained something of his human nature:
-For he had never quite rounded the void into vapidness. He was of the earth, earthly still.
-Unlike his companions, he attempts to protect human beings. He warns sailors of approaching danger, calms the winds, and even cuts passages through the ice to allow ships to escape.
-Unfortunately, his supernatural colleagues don't appreciate his efforts. They attempt to imprison him in a web made up of millions of strands, but his stronger spiritual essence manages to escape, leaving behind a lesser version of himself.
-If you're beginning to wonder what exactly is going on here, believe me, I was wondering the same thing.
-The central idea, however, becomes considerably clearer towards the end of the story. Our rebellious spirit possesses extraordinary powers, but there is one thing preventing him from overcoming the destructive forces of nature entirely:
-There was but one key which could conquer all nature and its powers—Love; and love never lives and thrives with obstinacy.
-It turns out that during his earthly life, the protagonist had driven away the woman he loved through his own stubbornness and resentment. Her spirit is now aboard the phantom ship, bound to its sinister master. To rescue her and achieve his own freedom, he must first overcome his obstinacy.
-In other words, the greatest obstacle facing a supernatural being capable of controlling tornadoes and breaking through ice is his own stubbornness. 
-Love, ghosts, and the end of the world
-What I particularly like about this story is the scale on which Wain presents a relatively simple moral idea. The protagonist's personal struggle is connected to the fate of an entire supernatural world.
-Wain imagines that once the protagonist overcomes his obstinacy and rediscovers love, the ghostly city will be swallowed up in a cataclysm, the phantom ship will be caught in a tremendous storm, and its evil inhabitants will be imprisoned forever. A dark star will pass across the sun, and the ship will disappear beneath the waves.
-Wain doesn't actually show us this happening. The destruction of the ship is presented as something that will occur once the protagonist achieves his spiritual transformation.
-The story ends with a rather striking description of its unfortunate inhabitants:
-The self-made wrecks of human disaster.
-The whole thing reminded me somewhat of Samuel Taylor Coleridge's The Rime of the Ancient Mariner, another tale in which supernatural events at sea are closely connected with human morality and spiritual redemption. There is also, of course, the old legend of the Flying Dutchman, which inspired Frederick Marryat's 1839 novel, also entitled The Phantom Ship. Whether Wain was familiar with these particular works, I don't know.
-What's especially interesting when comparing Wain's three maritime stories is how differently he uses much the same imagery. In Where Mystery Reigns Supreme, the ocean provides the setting for an extraordinary adventure. In The Devil's Dip, it becomes the battleground of cosmic forces. And in The Phantom Ship, it serves as the backdrop for an individual's moral and spiritual struggle.
-By this point, I think it's fairly safe to say that Wain had quite a fascination with the ocean. Fortunately for those of you who came here expecting something about cats, our next story takes place on considerably drier ground.
+Судя по всему, с океаном Луис ещё не закончил, ибо спустя два года после выхода «Дьявольской бездны» он публикует очередной морской рассказ под названием «Корабль-призрак» (*The Phantom Ship*). На сей раз, однако, мы окончательно расстаёмся со всем, что хотя бы отдалённо напоминает традиционную приключенческую литературу, и отправляемся прямиком в царство философской аллегории.
+
+Если вас несколько озадачило отсутствие проработки персонажей в «Дьявольской бездне», то спешу вас обрадовать: в этом отношении художник пошёл ещё дальше.
+
+Открывается рассказ живописной и несколько сюрреалистичной сценой. В тумане над океаном возникает таинственный город, а вместе с ним и золотой корабль с волшебными парусами. Его капитан повелевает ветрами, команда состоит из теней, а на борту обитают диковинные существа, которые, судя по всему, сами излучают особый свет.
+
+Уэйн описывает свечение этих существ так:
+
+> Странные, невыразимые оттенки иного мира, в самой природе которых заключены музыка и движение.
+
+Вдумайтесь, Луис описывает не просто какие-то необычные цвета. Нет, их неотъемлемой частью являются звук и движение! Существует такое явление, как синестезия, при котором раздражение одного из органов чувств может вызывать ощущения, свойственные другому. К примеру, человек может воспринимать звуки как цвета.
+
+Обладал ли сам Уэйн синестезией — вопрос отдельный, и одного фрагмента художественного произведения явно недостаточно, чтобы делать подобные выводы. Тем не менее, учитывая увлечение Луиса музыкой, которое он пронёс через всю жизнь, а также поразительную яркость мысленных образов, о которых он рассказывал в своей автобиографии, такое сочетание цвета, звука и движения представляется примечательным.
+
+Однако, несмотря на всю свою красоту, корабль-призрак оказывается местечком далеко не самым дружелюбным. Его обитатели сеют смерть и разрушение на морских просторах, и все они преклоняются перед неким таинственным господином.
+
+Ну, почти все.
+
+### На редкость упрямый призрак
+
+Среди обитателей корабля есть одно существо, сохранившее в себе остатки человеческой природы:
+
+> Ибо он так и не переступил до конца ту грань, за которой начинается бесцветное небытие. Он рождён землёй и доселе земной.
+
+В отличие от своих собратьев, наш герой всячески старается оберегать людей. Он предупреждает моряков о надвигающейся опасности, усмиряет ветры и даже пробивает проходы во льдах, позволяя судам выбраться из западни.
+
+К сожалению, потусторонние коллеги нашего героя совершенно не ценят его стараний. Они пытаются заточить его в темницу, оплетя паутиной из миллионов тончайших нитей, однако более могущественной части его духовной сущности удаётся вырваться на свободу, оставив в плену своё низшее, более грубое воплощение.
+
+Если вы уже начали задаваться вопросом, что, собственно, здесь вообще происходит, то, поверьте, я тоже им задавался.
+
+Впрочем, ближе к концу рассказа основная мысль автора становится яснее. Наш непокорный дух наделён поистине удивительными способностями, однако кое-что мешает ему окончательно восторжествовать над разрушительными силами природы:
+
+> Он не мог всецело подчинить её своей воле, ибо существовал лишь один ключ к покорению природы и всех её сил – Любовь. А любовь не может жить и процветать там, где царит упрямство.
+
+Оказывается, ещё при земной жизни наш герой из-за собственного упрямства и накопившихся обид оттолкнул от себя любимую женщину. Теперь её дух пребывает на борту корабля-призрака во власти того самого зловещего господина. Чтобы вызволить возлюбленную из плена и самому обрести свободу, нашему герою предстоит прежде всего побороть собственное упрямство.
+
+Причём именно упрямство позволяет этому бунтарю противостоять власти господина корабля, переносить издевательства своих собратьев и упорно срывать их злодейские замыслы. И именно от этого качества ему необходимо избавиться, дабы обрести свободу. Выходит, главная сила одновременно оказывается его главной слабостью.
+
+### Любовь, призраки и конец света
+
+Что мне особенно нравится в этом рассказе, так это масштаб, с которым Уэйн подходит к изложению довольно простой нравственной идеи. От исхода внутренней борьбы одного-единственного существа зависит судьба целого потустороннего мира.
+
+По замыслу Луиса, стоит нашему герою преодолеть своё упрямство и вновь обрести способность любить, как чудовищный катаклизм поглотит призрачный город, корабль-призрак окажется во власти небывалого шторма, а его злобные обитатели навеки останутся в ледяном плену. Тёмная звезда заслонит собой солнце, и корабль навсегда скроется в морской пучине. Гибель корабля описывается как нечто, чему ещё только предстоит свершиться, когда наш герой претерпит духовное преображение.
+
+Завершается же рассказ весьма примечательной характеристикой злополучных обитателей корабля:
+
+> Жалкие обломки людей, самих себя обрёкших на гибель.
+
+Всё это несколько напомнило мне «Сказание о старом мореходе» Сэмюэла Тейлора Кольриджа, где сверхъестественные события, происходящие в море, также тесно переплетаются с вопросами человеческой нравственности и искупления. Нельзя, конечно, не вспомнить и старинную легенду о Летучем голландце, вдохновившую Фредерика Марриета на создание романа, опубликованного в 1839 году и озаглавленного, кстати говоря, точно так же — *The Phantom Ship*. Был ли Луис знаком с этими произведениями, мне неизвестно.
+
+Сравнивая три морских рассказа Уэйна, интересно понаблюдать за тем, насколько по-разному он распоряжается, в сущности, одними и теми же образами. В рассказе «Там, где безраздельно царит тайна» океан служит местом действия необычайного приключения. В «Дьявольской бездне» он превращается в арену противоборства космических сил. Наконец, в «Корабле-призраке» на его просторах разворачивается драма нравственной и духовной борьбы отдельной личности.
+
+Думаю, мы можем с достаточной уверенностью утверждать, что океан занимал воображение Луиса Уэйна. К счастью для тех из вас, кто заглянул сюда в надежде почитать что-нибудь о котиках, действие следующего рассказа происходит в куда более сухом месте.
 
 ## Кошачий рубайят (1915)
 
-And so finally, a story about a cat! It took us three nautical adventures, several supernatural encounters, and an impressive number of maritime disasters to get here, but we made it.
-Published in the 1915 annual, The Cat's Rubaiyat is quite different from the stories we've looked at so far. There are no giant whirlpools, falling stars, or ghost ships this time, but don't expect a particularly light-hearted tale either. Wain uses a cat's everyday experiences to discuss consciousness, instinct, morality, grief, and the mysteries of existence.
-Not bad for a little furry creature.
-What does "rubaiyat" mean, anyway?
-The title itself deserves a little explanation. A rubai is a traditional Persian poem consisting of four lines, and rubaiyat is the plural form of the word. The best-known collection of such verses is, of course, the Rubáiyát of Omar Khayyám, attributed to the Persian poet, mathematician, and astronomer Omar Khayyam. 
-Edward FitzGerald's English rendering of these verses, first published in 1859, became immensely popular. Its central themes include mortality, fate, the passage of time, and the limitations of human knowledge.
-If the title rings a bell even though you've never read any Persian poetry, perhaps you're a true crime enthusiast. Remember the mysterious Somerton Man, whose body was discovered on an Australian beach in 1948? A tiny scrap of paper bearing the words Tamám Shud was later discovered in a concealed pocket of his trousers. It had been torn from the final page of a copy of FitzGerald's Rubáiyát.
-The Persian phrase means "it is finished" or "it has ended". Incidentally, the case is often referred to as the Taman Shud case, with an "n" instead of an "m", although Tamam Shud is the correct transliteration of the phrase.
-But enough true crime for today. Back to our philosophical cat!
-Wain's story is actually written in prose and consists of six episodes narrated by a cat. However, the connection with Khayyam goes well beyond the title. In the fourth episode, Wain directly quotes FitzGerald:
-There was a door to which I found no key; there was a veil past which I could not see.
-And a little further on:
-Then to the rolling Heaven itself I cried, asking ‘What lamp had Destiny to guide her little children, stumbling in the dark?’ And—‘a blind understanding!’ Heaven replied.
-These passages come from quatrains XXXII and XXXIII of the first edition of FitzGerald's Rubáiyát, with some minor alterations.
-This probably also explains why our feline narrator occasionally sounds like an ancient philosopher. Wain makes liberal use of words such as lo, whence, athwart, methought, and ere. If you find the language a little challenging, you're not alone.
-A cat in search of the great beyond
-Throughout the story, the cat keeps referring to something called the great beyond. At first, this appears to be a mysterious realm accessible through dreams. Our little philosopher spends its nights encountering supernatural beings, playing with gnomes, and discussing some surprisingly profound subjects, including:
-how suffering chastens the mind to conceive the grander sentiments
-Once again, I found myself thinking of Dmitry Merezhkovsky, whose early poetry explored the idea that suffering could lead to a deeper understanding of life and elevate the human spirit. This theme was, of course, also prominent in the works of Dostoevsky and had deep roots in Christian thought.
-Apparently, cats have a much more productive nightlife than I had previously imagined. My own cat, on the other hand, preferred to sleep at night, while the mice made such a racket that I could hear them from another room.  
-The meaning of the great beyond gradually changes. The cat lives in comfortable surroundings but knows surprisingly little about the world outside its room. Where does its food come from? Where do humans go when they leave? Why do they behave in such peculiar ways?
-As the story progresses, the cat encounters increasingly complicated things that it struggles to understand. The great beyond seems to represent everything that lies outside the boundaries of its current knowledge, rather than simply some supernatural realm.
-I rather like this idea. After all, how much of our own world would appear utterly mysterious to a creature whose entire universe consists of a few rooms and the people living in them? And how different are we, really, when faced with things beyond our own understanding?
-Allow me a brief personal digression here (feel free to skip it). Rather amusingly, I found myself pondering much the same question this very summer while writing a chapter of my parody novel, The Witcher: Return to Elysium, a crossover between The Witcher and Disco Elysium.
-In one of the dialogues, the protagonist and the alchemist Kalkstein discuss whether we can ever fully comprehend the universe as a whole. To see an entire building, we can simply step outside it. But where would we have to stand to observe the universe from the outside? If the universe encompasses everything that exists, then there is, by definition, nowhere else to go.
-Kalkstein illustrates this problem with an ant living deep inside an anthill, unable to leave its tunnels. To that ant, the anthill is not merely a part of the world — it is the world. Wain's cat finds herself in a remarkably similar predicament: she knows the rooms she inhabits, yet she cannot venture beyond them to discover what lies outside, how far it extends, or where it ends.
-I had not yet read The Cat's Rubaiyat when I wrote that chapter, so discovering a similar line of thought in a story written more than a century earlier was a particularly pleasant surprise. If you're curious, you can read the entire conversation in Chapter 16: In Which Everything Is Relative Except the Capacity of a Wine Bottle.
-A surprisingly touching episode
-In the second episode, a baby is brought into the room. The cat observes the newcomer with curiosity and gradually grows attached to her. She even wonders whether the baby might tell her something about that mysterious world beyond the room, since the child seems to speak a language understood by the adults. However, all her enquiries are met with gentle stroking and an innocent “Ba! Ba-a!”
-Then the third episode opens with a rather devastating sentence:
-Baby has gone. Gone for ever.
-Although Wain never explicitly says that the child has died, the mother's black clothing and the grief of those around her make the situation fairly clear.
-The cat tries to comfort the woman:
-Her hot tears fall upon my coat, and she calls me. Poor deary! I am so sorry for her. I love her.
-And then:
-I purr and tell her so, and she picks me up and presses me close to her soft, warm cheek, and kisses me, and I stroke her with my cheek, and put my arm round her soft neck, and she sighs, and stops crying.
-This is probably one of my favourite passages in Wain's literary work. Suddenly, all those elaborate descriptions and philosophical abstractions disappear. Wain has something very simple to say, and he says it beautifully.
-Anyone familiar with the story of Louis, Emily, and Peter will probably notice the resemblance. During Emily's illness, Peter provided her with warmth, companionship, and comfort. Wain himself wrote about this in his 1899 autobiography.
-Whether he consciously drew upon those memories when writing this episode is impossible to say, but I found the parallel quite moving.
-Can a cat have a conscience?
-Things get a little more philosophical again when our protagonist finds itself tempted to kill the household's canary.
-Wain describes the conflict between conscience and instinct in one particularly memorable sentence:
-Conscience slept, and the savage came to life.
-Fortunately for the canary, the cat discovers some cold plovers intended for its owners' luncheon and decides that stealing one of those would be a more acceptable course of action.
-I was forgiven my choice of evils.
-As any cat owner will appreciate, this is a perfectly reasonable example of feline moral philosophy. The bird survives, the cat gets its lunch, and the humans are left to deal with the consequences.
-Behind the amusing situation, however, lies a serious question that clearly interested Wain: to what extent can an animal recognise and overcome its own instincts?
-Shadows and distorted thoughts
-The final episode contains what I consider one of Wain's most interesting philosophical observations.
-The cat notices that its shadow changes shape throughout the day. Depending on the position of the sun, it becomes longer, shorter, or distorted, even though the cat itself remains exactly the same. Wain applies this simple observation to the nature of human thought. Our perception of something can become increasingly distorted without the thing itself having changed at all.
-He illustrates this through the jealousy of the cat's mistress, who becomes concerned about her husband's attention to a female guest:
-She suffered untold contortions of thought, like unto the shadows on the ground. She built her own elongated fears…
-I like this metaphor because it is such a visual way of explaining an abstract psychological phenomenon. Once again, Wain the artist comes to the assistance of Wain the writer.
-The resolution is somewhat more puzzling. The cat attacks an artificial bird decorating the guest's hat, and this incident somehow leads to the restoration of domestic harmony. Wain doesn't explain exactly how, simply telling us that the rest happened in the great beyond.
-Our feline philosopher concludes:
-The great Beyond has opened my eyes.
-Quite unexpectedly, The Cat's Rubaiyat turned out to be something of a revelation for me. There is something strangely profound about this little story, and some of its passages resonated with me on a deeply personal level. I find it difficult to explain exactly why, but in some ways it reminded me of Gabriel García Márquez's writing: that peculiar feeling when something seemingly simple, almost mundane, suddenly touches upon something much greater. You don't necessarily understand it intellectually, but you feel it somewhere deep within yourself. 
-And perhaps more importantly, it gives us an opportunity to see how Wain imagined the inner life of the animals he loved so much. His cat is not merely a human being with whiskers: it is a curious creature trying to make sense of a world much larger and more complicated than itself.
-You can read the complete story in the 1915 annual here on Catland.
-So, what kind of writer was Louis Wain?
-Having read these four stories, I think it's fair to say that Wain's literary imagination was every bit as unusual as his artistic one. What surprised me most, however, was how many recurring ideas I encountered across these seemingly very different works.
-For a start, Wain clearly enjoyed putting scientific and supernatural ideas together. He could spend an entire paragraph explaining the physical properties of some extraordinary phenomenon, only to reveal a little later that God, the Devil, or some mysterious spiritual entity was involved. Science and mysticism seem to coexist quite comfortably in his fictional world. Of course, Wain was hardly alone in this respect. The late nineteenth and early twentieth centuries were a fascinating period when rapid scientific and technological progress, particularly in the field of electricity, went hand in hand with a widespread fascination with spiritualism, séances, and the occult.
-In Britain, Arthur Conan Doyle became an enthusiastic advocate of spiritualism, while in Imperial Russia, even the royal court took an interest in mystics and spiritual healers, with Rasputin being the most famous example. Many writers, artists, and intellectuals of the period were drawn to similar ideas.
-Perhaps this combination of science and mysticism wasn't quite as contradictory to Wain and his contemporaries as it might seem to us today. After all, science was revealing previously invisible forces capable of producing seemingly miraculous effects. Who was to say what other forces might still be waiting to be discovered?
-Another recurring theme is the idea that there is much more to reality than we are capable of perceiving. Bill discovers an extraordinary world beneath the ocean, the narrator of The Devil's Dip witnesses a cosmic struggle, the protagonist of The Phantom Ship exists somewhere between the physical and spiritual worlds, and the cat spends much of its time trying to understand the great beyond. In one way or another, all four stories deal with the limitations of our understanding of the world.
-Wain also seems considerably more interested in ideas than in character development. We rarely learn much about his protagonists' backgrounds or everyday lives, and some of them don't even have names. Even Bill, who has the privilege of actually having a name, is primarily there to experience the adventure. The rebellious spirit in The Phantom Ship has a more personal struggle, but even he is largely defined by the philosophical idea he embodies. The cat in The Cat's Rubaiyat, whose name we learn is Kitty, feels, perhaps unsurprisingly, like the most fully realised character of the bunch. She has her own desires, fears, attachments, moral dilemmas, and a distinct personality that develops throughout the story.
-And then there's Wain's rather peculiar writing style. His sentences can be cumbersome, his descriptions occasionally overwhelming, and some of his philosophical passages left me scratching my head. Sometimes I felt that Wain knew exactly what he wanted me to see but wasn't entirely sure how to get that picture out of his head and onto the page.
-I suppose that's one of the difficulties of being a visual artist armed with a pen rather than a paintbrush.
-Yet there are also some genuinely beautiful passages, clever metaphors, and surprisingly touching moments. The grieving mother in The Cat's Rubaiyat, the colours containing music and movement in The Phantom Ship, and the personification of the ocean in his maritime stories are all examples of things that stayed with me long after reading them.
-Would I put Wain alongside Poe, Verne, or other great writers of fantastic fiction? Probably not. But I certainly wouldn't dismiss his literary work as an insignificant curiosity in the biography of a famous illustrator. His stories are imaginative, ambitious, occasionally bewildering, and remarkably individual. More importantly, they give us another way of getting to know the man behind all those cats.
-And before we wrap things up, there's one more story I'd like to share with you. As it turns out, Louis wasn't the only member of the Wain family who enjoyed writing about mysterious phenomena, supernatural beings, and rather unfortunate encounters with the ocean.
-Enter Caroline Wain.
+Итак, перед нами наконец-то рассказ о кошке! Чтобы до него добраться, пришлось пережить три морских приключения, несколько встреч со сверхъестественным и пару кораблекрушений, но мы справились.
+
+Опубликованный в ежегоднике за 1915 год «Кошачий рубайят» (*The Cat's Rubaiyat*) разительно отличается от произведений, с которыми мы успели познакомиться. На сей раз обойдёмся без гигантских водоворотов, падающих звёзд и кораблей-призраков, однако на особо беззаботное чтиво я бы тоже не рассчитывал. На примере самых обыденных событий из жизни домашней кошки Уэйн рассуждает о природе сознания, инстинктах, нравственности, горе утраты и тайнах бытия.
+
+### А что вообще такое рубайят?
+
+Само название рассказа заслуживает небольшого пояснения. Рубаи — это традиционное для персидской поэзии четверостишие, а рубайят — форма множественного числа этого слова. Самым известным сборником подобных четверостиший является, разумеется, «Рубайят Омара Хайяма», авторство которых приписывается персидскому поэту, математику и астроному Омару Хайяму.
+
+Большую популярность приобрело вольное переложение этих стихотворений на английский язык, выполненное Эдвардом Фицджеральдом и впервые опубликованное в 1859 году. Среди основных тем сборника — бренность человеческого существования, судьба, быстротечность времени и ограниченность человеческого познания.
+
+Если вы никогда в жизни не читали персидской поэзии, но название сборника кажется смутно знакомым, то, возможно, вы увлекаетесь тру-краймом. Помните загадочного Сомертонского человека, тело которого обнаружили в 1948 году на одном из австралийских пляжей? Так вот, впоследствии в потайном кармашке его брюк нашли крошечный клочок бумаги со словами *Tamám Shud*. Оказалось, он был вырван из последней страницы одного из экземпляров «Рубайята» в переводе Фицджеральда.
+
+В переводе с персидского эта фраза означает «окончено» или «завершено». Кстати, само дело зачастую фигурирует под названием «Таман Шуд» (*Taman Shud*), хотя правильнее было бы «Тамам Шуд» (*Tamam Shud*).
+
+Впрочем, довольно криминальных загадок. Вернёмся к нашей философствующей кошке!
+
+Сам рассказ написан прозой и состоит из шести эпизодов, однако одним лишь названием связь с творчеством Хайяма далеко не исчерпывается. В четвёртом эпизоде Луис прямо цитирует Фицджеральда:
+
+> Ах, дверь была закрыта на замок, и сквозь завесу видеть я не мог. И я с тоской воззвал: „Где факел тот, при свете коего Судьба ведёт своих детей, блуждающих во тьме?“ „Чутьё слепое“, — молвил неба свод.
+
+Перед нами фрагменты XXXII и XXXIII четверостиший из первого издания «Рубайята» Фицджеральда, приведённые Уэйном с небольшими изменениями.
+
+Вероятно, этим же объясняется и то обстоятельство, что наша рассказчица временами изъясняется на манер какого-нибудь древнего философа. Луис щедро сдабривает повествование такими словечками, как *lo*, *whence*, *athwart*, *methought* и *ere*. Так что если при чтении оригинала у вас возникнут некоторые затруднения, знайте, что вы не одиноки.
+
+### В поисках великого неведомого мира
+
+На протяжении всего рассказа кошка то и дело упоминает некий «великий неведомый мир» (*the great beyond*). Поначалу складывается впечатление, что речь идёт о загадочном царстве, попасть в которое можно во сне. Ночи наша маленькая любительница философии проводит в обществе всевозможных сверхъестественных существ, играет с гномами и ведёт беседы на удивительно глубокие темы:
+
+> как страдания очищают разум, дабы он мог постигать более возвышенные чувства.
+
+Тут мне вновь вспомнился Дмитрий Мережковский, в ранней поэзии которого встречается мысль о том, что страдание способно возвысить человеческий дух и привести человека к более глубокому пониманию жизни. Разумеется, эта тема занимала видное место и в творчестве Достоевского, да и вообще имеет глубокие корни в христианской мысли.
+
+Судя по всему, кошки проводят ночи с куда большей пользой, чем я до сих пор предполагал. Вот моя собственная кошка, к примеру, по ночам предпочитала спать, в то время как мыши устраивали такой грохот, что я слышал их из соседней комнаты.
+
+Однако постепенно понятие «великого неведомого мира» приобретает несколько иной смысл. Наша героиня пребывает в комфорте, но при этом на удивление мало знает о том, что происходит за пределами её жилища. Откуда берётся еда, которую ей приносят? Куда уходят люди, покидая комнату? И почему они порой ведут себя столь странным образом?
+
+По мере развития сюжета кошка сталкивается со всё более сложными явлениями, осмыслить которые ей оказывается не так-то просто. И постепенно начинаешь подозревать, что под великим неведомым миром подразумевается вообще всё, что в данный момент находится за пределами её познаний, включая и самые обыденные для нас вещи.
+
+Мне, признаться, очень нравится эта мысль. В самом деле, сколько совершенно непостижимых загадок таит в себе наш с вами мир для существа, вся Вселенная которого ограничивается несколькими комнатами и населяющими их людьми? Да и так ли уж сильно мы сами отличаемся от этого существа, когда сталкиваемся с чем-то, выходящим за пределы нашего понимания?
+
+Позволю себе небольшое лирическое отступление, которое вы при желании можете пропустить. Практически над тем же самым вопросом я размышлял минувшим летом, когда писал одну из глав своего пародийного романа «Ведьмак: Возвращение в Элизиум» — кроссовера по мотивам *The Witcher* и *Disco Elysium*.
+
+В одном из диалогов главный герой и алхимик Калькштейн рассуждают о том, способны ли мы в принципе постичь Вселенную во всей её полноте. Чтобы окинуть взглядом здание целиком, нам достаточно выйти на улицу. Но куда, скажите на милость, нужно выйти, чтобы взглянуть со стороны на Вселенную? Если Вселенная объемлет собой всё сущее, то выходить нам, по определению, некуда.
+
+В качестве иллюстрации Калькштейн приводит пример муравья, живущего в недрах муравейника и лишённого возможности выбраться за пределы его ходов. Для него муравейник и есть весь мир. В схожем положении оказывается и кошка Уэйна. Она прекрасно знакома с комнатами, в которых обитает, но не может выйти за их пределы и выяснить, что же там находится, как далеко всё это простирается и где заканчивается.
+
+Я ещё не был знаком с «Кошачьим рубайятом», когда я писал эту главу, так что обнаружить столь близкие мне рассуждения в рассказе, появившемся более ста лет назад, было особенно приятно. Если вам любопытно, то прочитать диалог целиком можно в [главе 16 «В которой относительно всё, кроме вместимости бутылки вина»](https://bodrovis.tech/posts/glava-16-v-kotoroy-otnosilelno-vse-krome-vmestitelnosti-butylki-vina/).
+
+### Неожиданно трогательный эпизод
+
+Во втором эпизоде рассказа в комнату приносят маленькую девочку. Кошка с любопытством наблюдает за новой обитательницей комнаты и постепенно к ней привязывается. У неё даже возникает надежда, что малышка сможет поведать ей что-нибудь о том самом загадочном мире за пределами комнаты, ведь девочка, судя по всему, говорит на каком-то особом языке, понятном взрослым. Однако в ответ на все свои расспросы кошка удостаивается лишь ласковых поглаживаний и простодушного «Ба!» и «Ба-а!».
+
+А третий эпизод начинается со слов, от которых, признаться, у меня защемило сердце:
+
+> Малышки больше нет. Она ушла навсегда.
+
+Хотя Луис нигде прямо не говорит о смерти ребёнка, чёрные одежды матери и горе окружающих практически не оставляют сомнений в том, что произошло.
+
+Кошка пытается утешить женщину:
+
+> Её горячие слёзы падают на мою шёрстку, и она зовёт меня. Бедняжка! Мне так жаль её. Я люблю её.
+
+И далее:
+
+> Я мурлыкаю и говорю ей об этом. Она поднимает меня и прижимает к своей мягкой, тёплой щеке, и целует меня. Я трусь о неё щекой, обнимаю лапкой её нежную шею, и она вздыхает и перестаёт плакать.
+
+Пожалуй, это один из моих любимых фрагментов во всём литературном творчестве Уэйна. Куда-то разом исчезают все эти замысловатые описания и отвлечённые философские рассуждения. Луису хочется сказать нам очень простую вещь, и как же замечательно он это делает.
+
+Те из вас, кто знаком с историей Луиса, Эмили и Питера, наверняка уже заметили сходство. Во время болезни Эмили кот Питер скрашивал её одиночество, дарил ей своё тепло и утешал её. Об этом сам Уэйн писал в автобиографии 1899 года.
+
+Сознательно ли Луис обращался к этим воспоминаниям, работая над рассказом, мы, конечно, уже не узнаем. Но лично меня эта параллель очень тронула.
+
+### Есть ли у кошки совесть?
+
+К философским вопросам мы возвращаемся, когда у нашей героини возникает непреодолимое, на первый взгляд, желание прикончить хозяйскую канарейку.
+
+Конфликт между совестью и инстинктом Уэйн описывает запоминающейся фразой:
+
+> Совесть уснула, дикарка пробудилась, а канарейка, испуганная шумом, беспомощно металась по клетке.
+
+К счастью для птицы, кошка обнаруживает на столе блюдо с холодными ржанками на гренках, приготовленными к обеду для её хозяев, и в конце концов приходит к выводу, что стащить одну из них будет куда более приемлемым поступком.
+
+> Меня простили, ибо из двух зол я выбрала меньшее.
+
+Как подтвердит любой кошатник, перед нами образчик вполне здравой кошачьей моральной философии. Канарейка жива, кошка сыта, а уж с остальным пусть разбираются люди.
+
+За всей комичностью ситуации, однако, скрывается довольно серьёзный вопрос, явно занимавший Луиса. В какой мере животное способно осознавать собственные инстинкты и брать над ними верх?
+
+### Тени и искажения мысли
+
+В заключительном эпизоде рассказа мы встречаем одно из самых интересных, на мой взгляд, философских наблюдений Уэйна.
+
+Кошка замечает, что на протяжении дня её тень меняет свои очертания. В зависимости от положения солнца она то удлиняется, то укорачивается, то принимает причудливые формы, хотя с самой кошкой ровным счётом ничего не происходит. Это нехитрое наблюдение Луис переносит на человеческое мышление. Наше представление о каком-либо предмете может искажаться всё сильнее и сильнее, хотя сам предмет при этом остаётся прежним.
+
+В качестве примера Уэйн приводит ревность хозяйки нашей кошки, обеспокоенной тем вниманием, которое её супруг оказывает приехавшей погостить подруге:
+
+> Её мучили причудливые искажения мысли, подобные извивам теней на земле. Она сама взращивала свои страхи, удлиняя их, словно тени…
+
+Мне очень нравится эта метафора, позволяющая столь наглядно объяснить психологическое явление. И вновь Уэйн-художник приходит на помощь Уэйну-писателю.
+
+Развязка этой истории, правда, вызывает некоторое недоумение. Кошка, поддавшись охотничьему инстинкту, нападает на искусственную птичку, украшающую шляпку гостьи, и это происшествие каким-то образом способствует восстановлению семейной гармонии. Как именно — Луис нам не объясняет, ограничиваясь замечанием, что всё остальное произошло в великом неведомом мире.
+
+Сама же героиня подводит итог:
+
+> Великий неведомый мир открыл мне глаза.
+
+«Кошачий рубайят» совершенно неожиданно стал для меня своего рода откровением. Есть в этом небольшом рассказе удивительная глубина, а отдельные его фрагменты затронули во мне что-то очень личное. Сложно объяснить почему, но местами он напомнил мне прозу Габриэля Гарсиа Маркеса. Знаете, бывает такое странное ощущение, когда речь вроде бы идёт о чём-то совершенно простом, даже обыденном, и вдруг понимаешь, что прикоснулся к чему-то несоизмеримо большему. Умом ты этого, может, и не постигаешь, но чувствуешь где-то глубоко внутри.
+
+И, пожалуй, ещё важнее то, что благодаря этому рассказу мы можем хотя бы отчасти понять, как Луис представлял себе внутренний мир столь любимых им животных.
+
+## Так каким же писателем был Луис Уэйн?
+
+Думаю, познакомившись с этими четырьмя рассказами, мы можем с уверенностью сказать, что литературная фантазия Луиса была ничуть не менее причудливой, чем художественная. Однако больше всего меня удивило, как много общих идей обнаружилось в этих, казалось бы, столь разных произведениях.
+
+Для начала Уэйну явно доставляло удовольствие сочетать научные представления со сверхъестественными. Он вполне мог посвятить целый абзац объяснению физических свойств какого-нибудь диковинного явления, чтобы чуть позже поставить нас в известность о том, что ко всему этому приложил руку Господь Бог, дьявол или какая-нибудь таинственная бестелесная сущность. Наука и мистика в литературном мире Луиса прекрасно уживаются друг с другом.
+
+Впрочем, в этом отношении Уэйн был далеко не одинок. Конец XIX — начало XX века вообще были на редкость необычным временем, когда стремительный научно-технический прогресс, в особенности в области электричества, шёл рука об руку с повальным увлечением спиритизмом, призывом духов и оккультизмом.
+
+В Великобритании горячим поборником спиритизма стал Артур Конан Дойл, а в Российской империи мистиками и всевозможными целителями интересовались даже при императорском дворе. Самым известным примером тому служит, разумеется, Григорий Распутин. Подобными идеями увлекались многие писатели, художники и представители интеллигенции того времени.
+
+Возможно, самому Луису и его современникам такое сочетание науки и мистики вовсе не казалось столь противоречивым, каким оно может показаться нам сегодня. В конце концов, учёные обнаруживали доселе невидимые силы, способные творить на первый взгляд настоящие чудеса. И кто мог с уверенностью сказать, какие ещё открытия только предстоит сделать?
+
+Другая мысль, к которой Уэйн возвращается с завидным постоянством, заключается в том, что окружающая нас действительность куда богаче той её части, которую мы способны воспринять. Билл обнаруживает удивительный мир на дне океана, рассказчик из «Дьявольской бездны» становится свидетелем противоборства космических сил, герой «Корабля-призрака» существует где-то на границе материального и духовного миров, а кошка проводит немалую часть своего времени в попытках постичь великий неведомый мир. Так или иначе, во всех четырёх рассказах затрагивается вопрос о пределах человеческого (да и кошачьего) познания.
+
+Кроме того, идеи, судя по всему, занимают Уэйна куда больше, чем характеры персонажей. Мы редко узнаём что-либо о прошлом его героев или об их повседневной жизни, а некоторые из них даже не удостоились имён. Впрочем, и Билл, которому выпала редкая привилегия иметь собственное имя, нужен автору главным образом для того, чтобы с ним приключилось всё то, о чём автору хочется нам рассказать. У мятежного духа из «Корабля-призрака» есть своя личная драма, но и его характер во многом определяется той философской идеей, которую он воплощает.
+
+Пожалуй, самым проработанным персонажем из всей этой компании оказывается (кто бы мог подумать!) кошка из «Кошачьего рубайята», которую, как мы узнаём по ходу повествования, зовут Китти. У неё есть свои желания, страхи, привязанности, нравственные дилеммы и вполне определённый характер, который к тому же меняется на протяжении рассказа.
+
+Ну и, конечно, нельзя обойти вниманием своеобразную манеру письма Луиса. Предложения у него порой громоздки, обилие подробностей в описаниях ошеломляет, а над некоторыми философскими пассажами пришлось изрядно поломать голову. Иногда у меня складывалось впечатление, что Уэйн совершенно точно знает, какую картину я должен увидеть, но не вполне представляет себе, как перенести её из собственной головы на бумагу.
+
+Полагаю, это одна из трудностей, с которыми сталкивается художник, вооружившийся пером вместо кисти.
+
+Впрочем, встречаются у Луиса и по-настоящему красивые описания, и остроумные метафоры, и удивительно трогательные сцены. Скорбящая мать в «Кошачьем рубайяте», цвета, в самой природе которых заключены музыка и движение, в «Корабле-призраке», оживающий на страницах морских рассказов океан — всё это ещё долго не выходило у меня из головы после прочтения.
+
+Поставил бы я Уэйна в один ряд с Эдгаром По, Жюлем Верном и прочими корифеями фантастической литературы? Пожалуй, нет. Однако и отмахиваться от его литературного творчества как от малозначительного курьёза в биографии знаменитого иллюстратора я бы тоже не стал. Рассказы полны богатой фантазии и размахом авторского замысла, временами ставят в тупик и при всём при этом самобытны. А главное, они дают нам ещё одну возможность поближе познакомиться с человеком, который радовал мир своими картинами.
+
+Но, как выяснилось, Луис был вовсе не единственным представителем семейства Уэйнов, которому нравилось писать о загадочных явлениях, сверхъестественных существах и неудачных встречах с океаном.
+
+Прошу любить и жаловать — Кэролайн Уэйн!
 
 ## Шестое чувство (1912), Кэролайн Уэйн
 
-В качестве бонуса давайте рассмотрим короткую историю, написанную Кэролайн — старшей из сестёр Луиса. Рассказ «Шестое чувство» был опубликован в том же ежегоднике за 1912 год, что и «Дьявольская бездна». Он представляет определённый интерес, так как Кэролайн тоже описывает сверхъестественные явления, странные психические состояния и таинственные силы природы — похоже, это семейное. Да, и если вы думали, что с морскими трагедиями мы закончили... о, вовсе нет.
+В качестве бонуса давайте рассмотрим короткую историю, написанную Кэролайн — старшей из сестёр Луиса. Рассказ «Шестое чувство» (*The Sixth Sense*) был опубликован в том же ежегоднике за 1912 год, что и «Дьявольская бездна». Он представляет определённый интерес, так как Кэролайн тоже описывает сверхъестественные явления, странные психические состояния и таинственные силы природы — похоже, это семейное. Да и если вы думали, что с морскими катастрофами мы закончили... О, как же вы ошибались!
 
-Главным героем "Шестого чувства" выступает лётчик, которому посчастливилось иметь аж две личности: физическую и психическую.
+Главный герой «Шестого чувства» — лётчик, которому посчастливилось обзавестись аж двумя личностями — физической и психической.
 
-> Рука моя была тверда и верна, ибо мозг искусно управлял моей физической личностью. Другая же, психическая (ибо у меня две личности), была в тысячу раз чувствительнее и восприимчевее. И когда она словно отделялась от физического плана бытия, я начинал видеть и посредством присущего ей чувства – шестого чувства.
+> Рука моя была тверда и верна, ибо мозг искусно управлял моей физической личностью. Другая же, психическая (ибо у меня две личности), была в тысячу раз чувствительнее и восприимчивее. И когда она словно отделялась от физического плана бытия, я начинал видеть и посредством присущего ей чувства – шестого чувства.
 
-Собственно, в момент "отделения" герой способен видеть таинственные фигуры, похожие на призраков, и слышать то, что ухо обычного человека услышать не в состоянии. Больше того, концентрируясь на этих тенях, он может постепенно заставить их проявиться.
+В моменты такого «отделения» герой способен видеть таинственные фигуры, напоминающие призраков, и различать звуки, недоступные человеческому слуху. Больше того, концентрируясь на этих тенях, он может постепенно заставить их проявиться.
 
-Далее в рассказе появляется персонаж по имени Райдер — тоже пилот, который и привил герою страсть к полётам. Проблема в том, что Райдер на свою голову воспитал конкурента, который начал побеждать его на авиационных состязаниях. В общем, ученик превзошёл учителя, и учитель затаил обиду.
+Далее мы узнаём о существовании некоего Райдера — тоже лётчика, который, собственно, и привил нашему герою страсть к полётам. Беда в том, что Райдер, сам того не желая, вырастил себе весьма серьёзного конкурента, который начал побеждать его на авиационных состязаниях. В общем, ученик превзошёл учителя, и учитель затаил обиду.
 
 > Мне жаль, но я не мог состязаться вполсилы и потому вскоре превзошёл его [Райдера]. Деньги мне были ни к чему – я и так жил безбедно. А вот он в них нуждался. Вот и вся история. Когда-нибудь, говорил я себе, я найду способ заставить его принять эти деньги. Если не при жизни, то уж после смерти я заглажу свою вину.
 
@@ -221,43 +337,43 @@ Enter Caroline Wain.
 
 > Райдер причинит ей зло. Ищи мои глаза.
 
-К сожалению, попытка сосредоточиться на общении с миром духов во время пилотирования аэроплана начала XX века — не самая удачная затея. Герой возвращается на физический план бытия и осознаёт, что стремительно падает в море.
+Как выясняется, проводить спиритический сеанс за штурвалом аэроплана образца начала XX века — не самая удачная затея. Герой возвращается на физический план бытия и осознаёт, что стремительно падает в море.
 
-Однако благодаря вмешательству некой сверхъестественной силы ему удаётся удержаться на плаву, а затем его спасает проходящий мимо корабль. К своему удивлению, наш герой обнаруживает на борту Райдера в компании некой девушки, в глазах которой он узнаёт глаза своей недавней потусторонней собеседницы.
+Силы уже начинают покидать пилота, он уходит под воду, но вдруг раздаётся голос: «Я помогу». Руки лётчика наталкиваются на какой-то обломок, благодаря которому ему удаётся продержаться на плаву до появления пассажирского корабля. К своему удивлению, наш герой обнаруживает на борту Райдера в компании некой девушки, в глазах которой он узнаёт глаза своей недавней потусторонней собеседницы.
 
 Когда пилот уточняет у Райдера, каковы его намерения относительно девушки, тот сначала посылает его ко всем чертям, но, услышав рассказ о чудесном спасении и просьбе призрака, выдвигает неожиданное требование:
 
 > Что ж, я женюсь на ней, но лишь при одном условии – ты бросишь летать.
 
-Разумеется, герой приходит от подобного заявления в ужас. Он уходит на палубу, встречает по дороге ту самую девушку и видит, что в глазах её слёзы. Он вспоминает слова призрака и понимает, что раз его жизнь действительно спасли, то настал его черёд — нужно отдать долг.
+Разумеется, герой приходит от подобного заявления в ужас. Он уходит на палубу, встречает по дороге ту самую девушку и замечает, что её глаза полны слёз. Он вспоминает слова призрака и понимает, что раз его жизнь действительно спасли, то настал его черёд — нужно отдать долг.
 
 В результате в ближайшем порту играют свадьбу, девушка выглядит счастливой, а давние друзья наконец мирятся. В финале Райдер замечает:
 
 > Ты богат, старина, а теперь и я богат – своей невестой. Раз уж ты сошёл с дистанции, и у меня появилась надежда занять заветное место в мире авиации.
 
-И на этом история... завершается. Хм?
+И на этом история... заканчивается. Хм?
 
-Сказать по правде, концовка показалась мне чрезвычайно странной. Во-первых, мы так никогда и не узнаём, какое <del>плохое</del> зло Райдер намеревался причинить своей спутнице. Подозреваю, Кэролайн намекает, что он собирался охмурить юную красавицу, обесчестить и бросить — подобное действительно могло бы очень плохо сказаться на репутации леди. Впрочем, это лишь моё предположение. Никаких прямых объяснений Кэролайн не даёт.
+Сказать по правде, концовка показалась мне чрезвычайно странной. Во-первых, мы так никогда и не узнаём, какое <del>плохое</del> зло Райдер намеревался причинить своей спутнице. Подозреваю, Кэролайн намекает на то, что Райдер собирался охмурить юную красавицу, обесчестить и бросить, что могло иметь весьма печальные последствия для её дальнейшей судьбы. Возможно, неспроста автор отдельно упоминает, что они вместе поднялись на борт корабля в Дувре (незамужняя юная леди, путешествующая с джентльменом — это подозрительно!). Впрочем, это лишь мои предположения; никаких прямых объяснений Кэролайн не даёт.
 
-Во-вторых, если бы ко мне явился призрак женщины и попросил спасти её дочь от некоего мужчины, я не уверен, что мне пришло бы в голову организовать их свадьбу. Во всяком случае, это не совсем то, что я понимаю под словом "спасти". И почему нельзя было по крайней мере побеседовать с будущей невестой обо всём этом?
+Во-вторых, если бы ко мне явился призрак женщины и попросил спасти её дочь от некоего мужчины, я не уверен, что мне пришло бы в голову организовать их свадьбу. Во всяком случае, это не совсем то, что я понимаю под словом "спасти". И почему нельзя было по крайней мере побеседовать обо всём этом с будущей невестой?
 
-В-третьих, именно Райдер устроился лучше всех. Он женился, вернул старого друга и при этом устранил чрезвычайно неудобного соперника. Обо всём этом он с явной гордостью и сообщает герою на свадьбе.
+В-третьих, именно Райдер, персонаж не особенно положительный, устроился лучше всех. Он женился, вернул старого друга и при этом устранил чрезвычайно неудобного соперника. О последнем обстоятельстве он сам и сообщает нашему герою на собственной свадьбе.
 
-В-четвёртых, сама девушка не произносит в рассказе ни единого слова. Да, в тексте упоминается, что её глаза полны благодарности и она выглядит счастливой. Но мы не имеем никакого понятия, чего она хочет сама, что думает о Райдере и знает ли о сделке с призраком. По большому счёту, её судьбу решили другие люди, не полюбопытствовав даже, а хочет ли она выходить замуж.
+В-четвёртых, сама невеста не произносит в рассказе ни единого слова. Да, в тексте упоминается, что её глаза полны благодарности и она выглядит счастливой. Но мы не имеем никакого понятия, чего она хочет сама, что думает о Райдере и знает ли о сделке с призраком. По большому счёту, мы становимся свидетелями того, как двое мужчин и один призрак решают судьбу девушки, причём её мнение автор почему-то предпочитает оставить за кадром.
 
-Разумеется, не стоит забывать, что рассказ увидел свет в 1912 году. Представления о романтических отношениях, браке и женской репутации с тех пор существенно изменились, так что решение, которое сегодня кажется мне весьма сомнительным, современникам Кэролайн вполне могло представляться естественным.
+Разумеется, не стоит забывать, что рассказ увидел свет в 1912 году. Представления о романтических отношениях, браке и женской репутации с тех пор существенно изменились, так что решение, которое сегодня кажется мне сомнительным, современникам Кэролайн вполне могло представляться естественным.
 
-Любопытно, что, отказавшись от полётов, герой одним махом расплачивается сразу по двум долгам. Он исполняет обещание, данное призраку, и одновременно находит способ загладить свою вину перед Райдером, о чём мечтал ещё в начале рассказа. Правда, я по-прежнему не вполне понимаю, в чём именно заключалась его вина. В том, что он лучше летал?
+Любопытно, что, отказавшись от полётов, герой одним махом расплачивается сразу по двум долгам. Он исполняет просьбу призрака, и одновременно находит способ загладить свою вину перед Райдером, о чём мечтал ещё в начале рассказа. Правда, я по-прежнему не вполне понимаю, в чём именно заключалась его вина. В том, что он лучше летал?
 
-Думаю, задумывалась эта история как повествование о благодарности, дружбе и самопожертвовании. Я лишь не уверен, что Райдер заслуживал такого счастливого конца.
+Полагаю, задумывалась эта история как повествование о благодарности, дружбе и самопожертвовании. Я лишь не уверен, что Райдер заслуживал такого счастливого конца.
 
 ### Видимо, это семейное
 
-В рассказе Кэролайн интересно то, как она умудрилась совместить авиацию и спиритизм. На дворе 1912 год, люди ещё только привыкают к самой мысли о том, что можно летать на аппаратах, снабжённых двигателями, а Кэролайн уже размышляет о том, что будет, если лётчик начнёт видеть призраков.
+Особенно меня порадовало то, как Кэролайн умудрилась совместить авиацию со спиритизмом. На дворе 1912 год, люди ещё только привыкают к самой мысли о том, что можно летать на аппаратах, снабжённых двигателями, а писательница уже размышляет о том, что будет, если лётчик начнёт видеть призраков.
 
 И тут мне вспомнился один пассаж из автобиографии Луиса, опубликованной в 1899 году. В детстве он настолько увлекался инженерным делом, что, по его собственному признанию, «доводил себя до горячки размышлениями о вечном двигателе и летательных аппаратах».
 
-Помните также, что герой Кэролайн способен заставить окружающие его тени обрести зримые очертания, просто сосредоточив на них свой взгляд? Так вот, в той же автобиографии Луис проводит весьма любопытную параллель между ручным трудом и тем, чем занимается медиум во время спиритического сеанса:
+Помните также, что герой Кэролайн способен заставить окружающие его тени обрести зримые очертания, просто сосредоточив на них свой взгляд? Так вот, в той же автобиографии Луис проводит любопытную параллель между созданием чего-либо своими руками и деятельностью медиума во время спиритического сеанса:
 
 > Всякое творение человеческих рук есть в той же мере проявление и материализация духа, что и попытка медиума осуществить материализацию без помощи материальных субстанций.
 
@@ -269,18 +385,16 @@ Enter Caroline Wain.
 
 А помните «Дьявольскую бездну»? В обоих рассказах повествователь делится с нами историей о том, как он едва не погиб в море и как ему на выручку пришла некая сверхъестественная сила.
 
-Чего мне несколько недоставало в морских историях Луиса, так это возможности поближе познакомиться с их героями. К тому моменту, когда лётчик Кэролайн плюхается в море, мы уже знаем, откуда у него взялась страсть к полётам, кто привил ему эту страсть и отчего некогда добрые друзья рассорились. (Хотя имени героя нам так и не сообщают.) Поэтому, когда Райдер называет свою цену, мы прекрасно понимаем, от чего именно он требует отказаться.
+Чего мне несколько недоставало в морских историях Луиса, так это возможности поближе познакомиться с их героями. К тому моменту, когда лётчик Кэролайн плюхается в море, мы уже знаем кое-что о его детстве, о том, как он увлёкся авиацией, почему рассорился с лучшим другом и отчего чувствует себя перед ним виноватым. (Хотя имени героя нам так и не сообщают.) Поэтому, когда Райдер называет свою цену, мы прекрасно понимаем, от чего именно он требует отказаться.
 
 Кроме того, читать Кэролайн мне было куда легче, чем её брата. У неё, конечно, тоже встречаются весьма занятные речевые обороты, однако повествование развивается довольно живо, да и персонажи имеют обыкновение разговаривать друг с другом.
 
-Разумеется, пока что я прочёл лишь один рассказ Кэролайн, так что судить о её литературных дарованиях довольно сложно. Интересно, часто ли они с Луисом обсуждали свои произведения и случалось ли им заимствовать друг у друга идеи.
-
-Во всяком случае, с фантазией у семейства Уэйнов явно всё было в порядке. Вот бы послушать, о чём они беседовали за обеденным столом.
+Разумеется, пока что я прочёл лишь один рассказ Кэролайн, так что судить о её литературных дарованиях довольно сложно. Интересно, часто ли они с Луисом обсуждали свои произведения и случалось ли им заимствовать друг у друга идеи. Во всяком случае, с фантазией у семейства Уэйнов явно всё было в порядке. Вот бы послушать, о чём они беседовали за обеденным столом.
 
 ## Несколько слов напоследок
 
-Не сказать, что знакомство с литературным творчеством Луиса Уэйна в корне изменило моё отношение к его картинам, однако теперь я куда лучше представляю себе круг его интересов и что занимало его воображение. За всеми этими восхитительно нелепыми котами скрывался человек, размышлявший о природе сознания, тайнах мироздания, взаимосвязи науки и духовности, а также о чувствах и переживаниях как людей, так и животных.
+Не скажу, что знакомство с литературным творчеством Луиса Уэйна в корне изменило моё отношение к его картинам, однако теперь я куда лучше представляю себе, чем он интересовался и что занимало его воображение. За всеми этими восхитительно нелепыми котами скрывался человек, размышлявший о природе сознания, тайнах мироздания, взаимосвязи науки и духовности, а также о чувствах и переживаниях как людей, так и животных.
 
-Подозреваю также, что нам ещё предстоит открыть для себя немало литературных произведений Уэйна. В уже упоминавшейся статье из Time & Tide за 1925 год говорится о неопубликованных рукописях Луиса, и мне бы очень хотелось знать, какая судьба их постигла.
+Подозреваю, что нам ещё предстоит открыть для себя немало литературных произведений Уэйна. В уже упоминавшейся статье из журнала *Time & Tide* за 1925 год говорится о неопубликованных рукописях Луиса, и мне бы очень хотелось знать, какая судьба их постигла.
 
-А пока, если до сих пор ваше знакомство с творчеством Уэйна ограничивалось иллюстрациями, надеюсь, мне удалось пробудить в вас интерес к его литературным опытам. Если любите котов и философию, начните с «Кошачьего рубайята». Ну а если вам хочется провести на редкость скверный вечер в море, к вашим услугам «Дьявольская бездна».
+А пока, если до сих пор ваше знакомство с творчеством Уэйна ограничивалось его иллюстрациями, надеюсь, мне удалось пробудить в вас интерес и к его литературным опытам. Если любите котов и философию, начните с «Кошачьего рубайята». Ну а если вам хочется провести на редкость скверный вечер в море, к вашим услугам «Дьявольская бездна».
