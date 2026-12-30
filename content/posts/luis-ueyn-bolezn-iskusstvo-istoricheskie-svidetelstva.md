@@ -13,8 +13,8 @@ tags:
 Если вы взглянете на первую картину в этой статье, то, даже не зная имени художника, возможно, заметите весьма специфический стиль и скажете: «А, да ведь это тот самый дядька, который рисовал котов, а потом сошёл с ума!» Или даже вспомните расхожую историю о том, что по мере прогрессирования болезни он якобы изображал всё более странных животных, пока те наконец не начали превращаться в совсем уж невообразимые формации. А кто-то, возможно, добавит: «Человек спокойно рисовал себе котиков, а злые сёстры сдали его в психбольницу».
 
 {{< gallery
-src="https://catland.distin.org/_images/576b8926ab9bae425f8cbe34716882b6/9162%20-%201904%202subjects%20book%20book%3Apriscilla_purr%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%20clothes%3Ahat%20color%3Abrown%20forest%20frightened%20humanised%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20profile%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/576b8926ab9bae425f8cbe34716882b6/thumb.jpg"
+src="https://louiswain.org/_images/576b8926ab9bae425f8cbe34716882b6/9162%20-%201904%202subjects%20book%20book%3Apriscilla_purr%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%20clothes%3Ahat%20color%3Abrown%20forest%20frightened%20humanised%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/576b8926ab9bae425f8cbe34716882b6/thumb.jpg"
 alt="Whatever is the Matter, Priscilla, my Love?"
 caption="Whatever is the Matter, Priscilla, my Love?"
 >}}
@@ -52,8 +52,8 @@ This blog post <a href="/posts/louis-wain-illness-art-historical-evidence/">is a
 Во-первых, это **Rodney Dale, *Louis Wain: The Man Who Drew Cats*, revised edition, 1991** — пожалуй, главный биографический источник, на который так или иначе опирается большинство авторов, пишущих об Уэйне. Дейл стал его первым полноценным биографом: первое издание книги вышло ещё в 1968 году. Интересно, что раздел о болезни художника тогда написал психиатр Дэвид Л. Дэвиес, однако для переработанного издания 1991 года эти главы были существенно изменены, а ответственность за окончательный текст Дейл уже взял на себя.
 
 {{< gallery
-src="https://catland.distin.org/_images/3f085e84a723bf93f94b30e71251c922/3141%20-%201subject%20caption%20cat%20clothes%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20humanised%20meta%3Aneedsyear%20portrait%20postcard%20signature%20smiling%20smoking.png"
-preview="https://catland.distin.org/_thumbs/3f085e84a723bf93f94b30e71251c922/thumb.jpg"
+src="https://louiswain.org/_images/3f085e84a723bf93f94b30e71251c922/3141%20-%201subject%20caption%20cat%20clothes%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20humanised%20meta%3Aneedsyear%20portrait%20postcard%20signature%20smiling%20smoking.png"
+preview="https://louiswain.org/_thumbs/3f085e84a723bf93f94b30e71251c922/thumb.jpg"
 alt="Real Festive! Eh?"
 caption="Real Festive! Eh?"
 align="left"
@@ -73,7 +73,7 @@ align="left"
 
 Пробел пока остаётся в последнем периоде жизни Уэйна. В 1930 году его перевели из Бетлема в психиатрическую больницу Нэпсбери, где он прожил до своей смерти в 1939 году. Архив больницы сохранился лишь частично и оказался распределён между несколькими хранилищами. Я уже обращался в Wellcome Collection, где находится небольшая коллекция документов Нэпсбери за 1927–1956 годы (`GC/135`), однако сотрудники подтвердили, что индивидуальных историй пациентов в ней нет. Основной фонд Нэпсбери (`H50`) находится в The London Archives; там сохранились некоторые регистрационные записи об Уэйне, однако медицинскую карту этого периода мне пока обнаружить не удалось.
 
-Большая часть представленных в статье работ Луиса Уэйна взята с сайта [Catland](https://catland.distin.org/). Особую благодарность хочу выразить Киган, с которой мы ведём совместное историческое расследование, разыскивая забытые публикации, изучая архивные документы и проверяя достоверность устоявшихся представлений о жизни и творчестве Уэйна.
+Большая часть представленных в статье работ Луиса Уэйна взята с сайта [Catland](https://louiswain.org/). Особую благодарность хочу выразить Киган, с которой мы ведём совместное историческое расследование, разыскивая забытые публикации, изучая архивные документы и проверяя достоверность устоявшихся представлений о жизни и творчестве Уэйна.
 
 Завершив все необходимые прелюдии, давайте теперь перейдём к основной части статьи.
 
@@ -82,8 +82,8 @@ align="left"
 ### Семья и ранние годы
 
 {{< gallery
-src="https://catland.distin.org/_images/841da9679eb4e5f2f0dddd27f0ea6ba8/8821%20-%206subjects%20cat%20color%3Ablue%20color%3Abrown%20color%3Aorange%20drinking%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedsyear%20napsbury%20postcard%20profile%20signature%20smiling%20sports%20sports%3Abilliards%20tea.png"
-preview="https://catland.distin.org/_thumbs/841da9679eb4e5f2f0dddd27f0ea6ba8/thumb.jpg"
+src="https://louiswain.org/_images/841da9679eb4e5f2f0dddd27f0ea6ba8/8821%20-%206subjects%20cat%20color%3Ablue%20color%3Abrown%20color%3Aorange%20drinking%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedsyear%20napsbury%20postcard%20profile%20signature%20smiling%20sports%20sports%3Abilliards%20tea.png"
+preview="https://louiswain.org/_thumbs/841da9679eb4e5f2f0dddd27f0ea6ba8/thumb.jpg"
 alt="Billiards"
 caption="Billiards"
 >}}
@@ -96,7 +96,7 @@ caption="Billiards"
 
 Как мы увидим далее, некоторые из воспоминаний Уэйна трудно проверить, а другие содержат вполне конкретные неточности. Тем не менее его автобиография особенно ценна тем, что позволяет ознакомиться с рассказом самого художника о своих переживаниях ещё до того, как они стали предметом позднейших биографических и психиатрических интерпретаций. Здесь и далее цитаты из этой публикации приводятся в моём переводе.
 
-Другой источник, к которому мы ещё неоднократно будем обращаться, — биографический очерк [«Personalities and Power: Louis Wain»](https://beta.distin.org/article/view/112), опубликованный в журнале Time & Tide 18 декабря 1925 года. Он содержит немало интересных подробностей об образовании Уэйна, его характере, художественном и литературном творчестве и финансовых трудностях.
+Другой источник, к которому мы ещё неоднократно будем обращаться, — биографический очерк [«Personalities and Power: Louis Wain»](https://louiswain.org/article/view/112), опубликованный в журнале Time & Tide 18 декабря 1925 года. Он содержит немало интересных подробностей об образовании Уэйна, его характере, художественном и литературном творчестве и финансовых трудностях.
 
 Хотя очерк был опубликован ещё при жизни художника, в нём также имеются неточности. Так, автор ошибочно датирует госпитализацию Уэйна 1923 годом вместо 1924-го, а публикацию его знаменитой рождественской иллюстрации с кошками — 1883 годом вместо 1886-го. Есть в тексте и ошибки, касающиеся семьи и брака художника. Поэтому к другим сведениям из этого источника следует относиться с некоторой осторожностью, особенно при отсутствии независимых подтверждений.
 
@@ -111,8 +111,8 @@ caption="Billiards"
 > Но прежде всего на протяжении многих лет меня преследовал — на улице и дома, днём и ночью — огромный шар, поверхность которого казалась бесконечной. Мне чудилось, что я снова и снова взбираюсь по нему, пока от одного лишь ужаса не приходил в себя и видение не исчезало.
 
 {{< gallery
-src="https://catland.distin.org/_images/b3ab9b143ab26b4e533482507972eba2/4329%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20humanised%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20signature%20smiling%20subject%3Atheatre%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/b3ab9b143ab26b4e533482507972eba2/thumb.jpg"
+src="https://louiswain.org/_images/b3ab9b143ab26b4e533482507972eba2/4329%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20humanised%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20signature%20smiling%20subject%3Atheatre%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/b3ab9b143ab26b4e533482507972eba2/thumb.jpg"
 alt="A Mixed Reaction"
 caption="A Mixed Reaction"
 >}}
@@ -142,8 +142,8 @@ caption="A Mixed Reaction"
 ### Образование, музыка и научные интересы
 
 {{< gallery
-src="https://catland.distin.org/_images/e9680e1014276aad3891e8b95b8f7820/86%20-%207subjects%20cat%20cat%3Atuxedo%20color%3Ablack%20humanised%20kitten%20meta%3Aneedsyear%20mouse%20outdoors%20profile%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/e9680e1014276aad3891e8b95b8f7820/thumb.jpg"
+src="https://louiswain.org/_images/e9680e1014276aad3891e8b95b8f7820/86%20-%207subjects%20cat%20cat%3Atuxedo%20color%3Ablack%20humanised%20kitten%20meta%3Aneedsyear%20mouse%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/e9680e1014276aad3891e8b95b8f7820/thumb.jpg"
 alt="Kitten and Mice's Playtime"
 caption="Kitten and Mice's Playtime"
 >}}
@@ -162,15 +162,15 @@ caption="Kitten and Mice's Playtime"
 
 Какое-то время Уэйн всерьёз думал о музыкальной карьере, учился играть на скрипке и даже написал оперу, судьба рукописи которой остаётся неизвестной. В автобиографии он уточняет, что опера состояла исключительно из хоров, квартетов и дуэтов. Дейл замечает, что судить о её качестве трудно, поскольку поставить её никто так и не согласился.
 
-Любопытная дополнительная подробность обнаруживается в некрологе Уэйна, опубликованном в газете [Yorkshire Evening Post 6 июля 1939 года](https://beta.distin.org/article/view/386). Ссылаясь на интервью его сестры Клэр, опубликованное в Daily Telegraph, газета сообщает, что опера Уэйна заинтересовала сэра Генри Вуда — знаменитого британского дирижёра, чьё имя неразрывно связано с историей Променадных концертов (The Proms). Клэр уточнила, что произошло это ещё до Первой мировой войны, однако опера так и не была поставлена. К сожалению, в заметке не приводится ни название оперы, ни какие-либо подробности общения Уэйна с Вудом.
+Любопытная дополнительная подробность обнаруживается в некрологе Уэйна, опубликованном в газете [Yorkshire Evening Post 6 июля 1939 года](https://louiswain.org/article/view/386). Ссылаясь на интервью его сестры Клэр, опубликованное в Daily Telegraph, газета сообщает, что опера Уэйна заинтересовала сэра Генри Вуда — знаменитого британского дирижёра, чьё имя неразрывно связано с историей Променадных концертов (The Proms). Клэр уточнила, что произошло это ещё до Первой мировой войны, однако опера так и не была поставлена. К сожалению, в заметке не приводится ни название оперы, ни какие-либо подробности общения Уэйна с Вудом.
 
 Даже после того, как Уэйн решил посвятить себя искусству, он продолжал заниматься музыкой, химией, медициной и физическими науками. Судя по его автобиографии, эти занятия были для него не столько отвлечением от искусства, сколько различными способами познания окружающего мира.
 
 ### Выбор художественной карьеры
 
 {{< gallery
-src="https://catland.distin.org/_images/3bfea87ae4828af316714ba765728009/661%20-%201935%203subjects%20cat%20cat%3Atabby%20christmas%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20flower%20humanised%20kitten%20meta%3Ahas_source%20meta%3Ascan_artifact%20meta%3Awallpaper%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
-preview="https://catland.distin.org/_thumbs/3bfea87ae4828af316714ba765728009/thumb.jpg"
+src="https://louiswain.org/_images/3bfea87ae4828af316714ba765728009/661%20-%201935%203subjects%20cat%20cat%3Atabby%20christmas%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20flower%20humanised%20kitten%20meta%3Ahas_source%20meta%3Ascan_artifact%20meta%3Awallpaper%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
+preview="https://louiswain.org/_thumbs/3bfea87ae4828af316714ba765728009/thumb.jpg"
 alt="Three Cats and a Plum Pudding"
 caption="Three Cats and a Plum Pudding"
 >}}
@@ -196,8 +196,8 @@ caption="Three Cats and a Plum Pudding"
 Позднее художник утверждал, что примерно с двадцатилетнего возраста выполнял заказы для небольших изданий и занимался работами для цветной печати, иногда используя разные имена.
 
 {{< gallery
-src="https://catland.distin.org/_images/14d0e20af709bf294f0b5db55be115cd/9117%20-%206subjects%20bike%20bird%20bird%3Aduck%20black_and_white%20book%20cat%20clothes%20clothes%3Ahat%20color%3Ablack%20color%3Awhite%20frightened%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20police%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/14d0e20af709bf294f0b5db55be115cd/thumb.jpg"
+src="https://louiswain.org/_images/14d0e20af709bf294f0b5db55be115cd/9117%20-%206subjects%20bike%20bird%20bird%3Aduck%20black_and_white%20book%20cat%20clothes%20clothes%3Ahat%20color%3Ablack%20color%3Awhite%20frightened%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20police%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/14d0e20af709bf294f0b5db55be115cd/thumb.jpg"
 alt="Название неизвестно"
 caption="Название неизвестно"
 >}}
@@ -231,8 +231,8 @@ caption="Название неизвестно"
 Однако затем обнаружился другой официальный документ. В индексе рождений GRO имеется запись об Эмили Ричардсон, зарегистрированной во втором квартале 1843 года в округе Сент-Джордж-Хановер-сквер; девичья фамилия матери указана как Andrews (Эндрюс).
 
 {{< gallery
-  src="https://catland.distin.org/_images/6159456f8d5478e351c85cfe1b4bf81a/4076%20-%209subjects%20boat%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Apointed_hat%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20knife%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20ocean%20outdoors%20signature%20smiling.jpg"
-  preview="https://catland.distin.org/_thumbs/6159456f8d5478e351c85cfe1b4bf81a/thumb.jpg"
+  src="https://louiswain.org/_images/6159456f8d5478e351c85cfe1b4bf81a/4076%20-%209subjects%20boat%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Apointed_hat%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20knife%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20ocean%20outdoors%20signature%20smiling.jpg"
+  preview="https://louiswain.org/_thumbs/6159456f8d5478e351c85cfe1b4bf81a/thumb.jpg"
   alt="All At Sea"
   caption="All At Sea"
 >}}
@@ -270,8 +270,8 @@ caption="Название неизвестно"
 Таким образом, ранние документы последовательно указывают на 1843 год, причём две разные записи называют одну и ту же точную дату — 6 июня 1843 года. Поздние документы, напротив, уменьшают возраст Эмили на шесть-семь лет.
 
 {{< gallery
-src="https://catland.distin.org/_images/b391eaa6f4c6f6a7033805ac6405545a/1148%20-%201932%201933%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20grooming%20humanised%20indoors%20napsbury%20signature%20smiling.png"
-preview="https://catland.distin.org/_thumbs/b391eaa6f4c6f6a7033805ac6405545a/thumb.jpg"
+src="https://louiswain.org/_images/b391eaa6f4c6f6a7033805ac6405545a/1148%20-%201932%201933%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20grooming%20humanised%20indoors%20napsbury%20signature%20smiling.png"
+preview="https://louiswain.org/_thumbs/b391eaa6f4c6f6a7033805ac6405545a/thumb.jpg"
 alt="A Shadow Draped for Worldly Life - Sprucing Up"
 caption="A Shadow Draped for Worldly Life - Sprucing Up"
 align="left"
@@ -333,8 +333,8 @@ align="left"
 Чтобы развлечь Эмили, Уэйн начал учить кота трюкам, а также изображал его во всевозможных ситуациях. Луис часто рисовал, сидя возле кровати больной жены, а кот оказался прекрасной «моделью». Эмили советовала мужу показать эти наброски издателям, но тот считал, что ими никто не заинтересуется.
 
 {{< gallery
-src="https://catland.distin.org/_images/04a28f2f869e1a5b9f811cbae17da542/2401%20-%20black_and_white%20caption%20crab%20fish%20lobster%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20octopus%20profile%20realistic%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/04a28f2f869e1a5b9f811cbae17da542/thumb.jpg"
+src="https://louiswain.org/_images/04a28f2f869e1a5b9f811cbae17da542/2401%20-%20black_and_white%20caption%20crab%20fish%20lobster%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20octopus%20profile%20realistic%20signature.jpg"
+preview="https://louiswain.org/_thumbs/04a28f2f869e1a5b9f811cbae17da542/thumb.jpg"
 alt="Odd Fish at the International Fisheries Exhibition"
 caption="Odd Fish at the International Fisheries Exhibition"
 >}}
@@ -346,8 +346,8 @@ caption="Odd Fish at the International Fisheries Exhibition"
 Очень похоже, что чёрно-белый кот действительно изменил направление карьеры Уэйна. Впоследствии наш герой рассказывал, что «старый добрый Питер» был чрезвычайно умным: выполнял команды, мог сидеть с очками на носу, держать в лапах открытки и ждал возвращения хозяина возле двери. Вообще, Луис считал, что интеллект кошек сильно недооценивают. В качестве примера он приводил забавный случай. По ночам в доме слышались загадочные звуки, которые гости принимали едва ли не за шаги привидения. Виновником оказался Питер: он поднимал край дверного коврика и ронял его обратно, повторяя это через равные промежутки времени, пока кто-нибудь не открывал ему дверь.
 
 {{< gallery
-src="https://catland.distin.org/_images/f0a4de9ee733af7a19a6f1f09202652a/8579%20-%208subjects%20black_and_white%20book_item%20cane%20carrying%20cat%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Awhite%20dog%20frightened%20indoors%20ink%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20profile%20realistic%20unhappy.png"
-preview="https://catland.distin.org/_thumbs/f0a4de9ee733af7a19a6f1f09202652a/thumb.jpg"
+src="https://louiswain.org/_images/f0a4de9ee733af7a19a6f1f09202652a/8579%20-%208subjects%20black_and_white%20book_item%20cane%20carrying%20cat%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Awhite%20dog%20frightened%20indoors%20ink%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20profile%20realistic%20unhappy.png"
+preview="https://louiswain.org/_thumbs/f0a4de9ee733af7a19a6f1f09202652a/thumb.jpg"
 alt="The New Dog Fancy - Bassett Hounds"
 caption="The New Dog Fancy - Bassett Hounds"
 >}}
@@ -363,8 +363,8 @@ caption="The New Dog Fancy - Bassett Hounds"
 Примерно в это же время Уэйн начал постепенно входить в круг лондонских художников и журналистов. В 1925 году Альфред Прага вспоминал, что часто встречал Луиса в мастерской известного художника Фила Мэя. Уэйн бывал и на музыкальных вечерах самого Праги, где импровизировал на пианино и удивлял окружающих необычными гармониями. Любовь к музыке, судя по всему, никуда не исчезла: Прага также помнил рассказы Уэйна о нескольких написанных им операх, которые тот всё ещё надеялся когда-нибудь увидеть на сцене.
 
 {{< gallery
-src="https://catland.distin.org/_images/5012efb56e0b46622fd1ee705299f9ac/2263%20-%201884%20bird%20biting%20black_and_white%20cage%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Awhite%20drinking%20grooming%20knife%20manysubjects%20meta%3Ahas_source%20meta%3Aneedstranscribing%20mouse%20profile%20realistic%20sign%20signature%20sleeping%20tongue_out%20toy.jpg"
-preview="https://catland.distin.org/_thumbs/5012efb56e0b46622fd1ee705299f9ac/thumb.jpg"
+src="https://louiswain.org/_images/5012efb56e0b46622fd1ee705299f9ac/2263%20-%201884%20bird%20biting%20black_and_white%20cage%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Awhite%20drinking%20grooming%20knife%20manysubjects%20meta%3Ahas_source%20meta%3Aneedstranscribing%20mouse%20profile%20realistic%20sign%20signature%20sleeping%20tongue_out%20toy.jpg"
+preview="https://louiswain.org/_thumbs/5012efb56e0b46622fd1ee705299f9ac/thumb.jpg"
 alt="Our Cats, a Domestic History"
 caption="Our Cats, a Domestic History"
 >}}
@@ -402,8 +402,8 @@ caption="Our Cats, a Domestic History"
 ## «Кошковедение»
 
 {{< gallery
-src="https://catland.distin.org/_images/b756e6f6ca3e4ad9eb6ff5f8086d7f27/8913%20-%201912%203subjects%20book%20book%3Aannual1912%20cat%20cat%3Atabby%20color%3Abrown%20color%3Agrey%20color%3Aorange%20humanised%20indoors%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aourscan%20profile%20signature%20smiling%20wet%20wink.jpg"
-preview="https://catland.distin.org/_thumbs/b756e6f6ca3e4ad9eb6ff5f8086d7f27/thumb.jpg"
+src="https://louiswain.org/_images/b756e6f6ca3e4ad9eb6ff5f8086d7f27/8913%20-%201912%203subjects%20book%20book%3Aannual1912%20cat%20cat%3Atabby%20color%3Abrown%20color%3Agrey%20color%3Aorange%20humanised%20indoors%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aourscan%20profile%20signature%20smiling%20wet%20wink.jpg"
+preview="https://louiswain.org/_thumbs/b756e6f6ca3e4ad9eb6ff5f8086d7f27/thumb.jpg"
 alt="Название неизвестно"
 caption="Название неизвестно"
 >}}
@@ -415,8 +415,8 @@ caption="Название неизвестно"
 Некоторые советы Уэйна и сегодня звучат вполне разумно. Он категорически выступал против физических наказаний: кошку, по его мнению, нельзя бить, поскольку одного строгого голоса обычно достаточно, чтобы она поняла недовольство хозяина. Современные специалисты, впрочем, идут ещё дальше и советуют вообще делать ставку на положительное подкрепление, а не наказание. Уэйн также рекомендовал обеспечить животному собственное место для сна, держать для него свежую траву и пользоваться апельсиновой кожурой, если кошку нужно отвадить от определённого места. В последнем совете тоже есть некоторый резон: многим кошкам запах цитрусовых действительно неприятен, хотя превращать это в универсальную рекомендацию всё же не стоит.
 
 {{< gallery
-src="https://catland.distin.org/_images/6e4045b2d8cafd3a1dfa7901ced4fe08/8922%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20music%3Awind%20profile%20shadow%20sign%20subject%3Amusic.jpg"
-preview="https://catland.distin.org/_thumbs/6e4045b2d8cafd3a1dfa7901ced4fe08/thumb.jpg"
+src="https://louiswain.org/_images/6e4045b2d8cafd3a1dfa7901ced4fe08/8922%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20music%3Awind%20profile%20shadow%20sign%20subject%3Amusic.jpg"
+preview="https://louiswain.org/_thumbs/6e4045b2d8cafd3a1dfa7901ced4fe08/thumb.jpg"
 alt="Название неизвестно"
 caption="Название неизвестно"
 align="left"
@@ -441,8 +441,8 @@ align="left"
 Около 1894 года Уэйн восстановил отношения с семьёй, после чего Луис, его мать и сёстры переехали в Уэстгейт-он-Си, приморский городок в графстве Кент. В это время художник много занимался спортом, в том числе боксом и фехтованием. Похоже, это были одни из самых счастливых и спокойных лет в его жизни. В интервью 1895 года, которое приводит Дейл, Уэйн рассказывает, что работает по двенадцать, а то и по четырнадцать часов в день, причём далеко не только над картинами: пишет юмористическую историю, занимается химией, а также разрабатывает изобретения, которые надеется запатентовать.
 
 {{< gallery
-src="https://catland.distin.org/_images/d3c27cdd33a7d9e09aefe6a028e87b4b/4749%20-%201subject%20book_item%20cat%20cat%3Atabby%20clothes%3Aglasses%20color%3Aorange%20double_signature%20humanised%20indoors%20ink%20meta%3Aneedsyear%20napsbury%20portrait%20signature%20smiling.png"
-preview="https://catland.distin.org/_thumbs/d3c27cdd33a7d9e09aefe6a028e87b4b/thumb.jpg"
+src="https://louiswain.org/_images/d3c27cdd33a7d9e09aefe6a028e87b4b/4749%20-%201subject%20book_item%20cat%20cat%3Atabby%20clothes%3Aglasses%20color%3Aorange%20double_signature%20humanised%20indoors%20ink%20meta%3Aneedsyear%20napsbury%20portrait%20signature%20smiling.png"
+preview="https://louiswain.org/_thumbs/d3c27cdd33a7d9e09aefe6a028e87b4b/thumb.jpg"
 alt="Scholar At Work"
 caption="Scholar At Work"
 >}}
@@ -460,8 +460,8 @@ caption="Scholar At Work"
 В какой-то момент фантазия художника вышла уже далеко за пределы кошачьей физиологии. Уэйн рассуждал о существовании некоего «принципа жизни», который можно было бы сохранить в покоящемся состоянии, электрическим способом отправить сквозь пространство и таким образом засеять жизнью Марс или другие планеты. Попав в новую среду, крошечная клетка могла пробудиться и развиться совершенно иначе — например, превратиться в громадное существо под действием непривычных условий.
 
 {{< gallery
-src="https://catland.distin.org/_images/1c94d96d604a0b0509f0945b183418bc/5107%20-%201899%20black_and_white%20book%20book%3Apussies_and_puppies%20caption%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Agrey%20frightened%20humanised%20knife%20manysubjects%20meta%3Ahas_source%20mouse%20music%3Adancing%20outdoors%20picnic%20profile%20ring_around%20signature%20smiling%20spillage%20sports%3Acricket%20subject%3Amusic%20swing%20unhappy.png"
-preview="https://catland.distin.org/_thumbs/1c94d96d604a0b0509f0945b183418bc/thumb.jpg"
+src="https://louiswain.org/_images/1c94d96d604a0b0509f0945b183418bc/5107%20-%201899%20black_and_white%20book%20book%3Apussies_and_puppies%20caption%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Agrey%20frightened%20humanised%20knife%20manysubjects%20meta%3Ahas_source%20mouse%20music%3Adancing%20outdoors%20picnic%20profile%20ring_around%20signature%20smiling%20spillage%20sports%3Acricket%20subject%3Amusic%20swing%20unhappy.png"
+preview="https://louiswain.org/_thumbs/1c94d96d604a0b0509f0945b183418bc/thumb.jpg"
 alt="The Pussies' Picnic"
 caption="The Pussies' Picnic"
 >}}
@@ -493,8 +493,8 @@ caption="The Pussies' Picnic"
 ### Уэйн как писатель
 
 {{< gallery
-src="https://catland.distin.org/_images/0ad02cea0087314397f1affddaf14413/8793%20-%203subjects%20book%20book%3Asomebodys_pussies%20cat%20cat%3Atabby%20color%3Agrey%20color%3Aorange%20meta%3Afeatured%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20outdoors%20sign%20signature%20smiling%20surreal%20tongue_out.jpg"
-preview="https://catland.distin.org/_thumbs/0ad02cea0087314397f1affddaf14413/thumb.jpg"
+src="https://louiswain.org/_images/0ad02cea0087314397f1affddaf14413/8793%20-%203subjects%20book%20book%3Asomebodys_pussies%20cat%20cat%3Atabby%20color%3Agrey%20color%3Aorange%20meta%3Afeatured%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20outdoors%20sign%20signature%20smiling%20surreal%20tongue_out.jpg"
+preview="https://louiswain.org/_thumbs/0ad02cea0087314397f1affddaf14413/thumb.jpg"
 alt="Milk and Saucer Land"
 caption="Milk and Saucer Land"
 align="left"
@@ -523,8 +523,8 @@ align="left"
 #### Литературная сторона Louis Wain's Annual
 
 {{< gallery
-src="https://catland.distin.org/_images/83ab1589327088d1975308ced5be1e8a/1616%20-%201subject%20caption%20cat%20cat%3Atabby%20color%3Abrown%20meta%3Aneedsyear%20meta%3Awallpaper%20orb%20portrait%20realistic%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/83ab1589327088d1975308ced5be1e8a/thumb.jpg"
+src="https://louiswain.org/_images/83ab1589327088d1975308ced5be1e8a/1616%20-%201subject%20caption%20cat%20cat%3Atabby%20color%3Abrown%20meta%3Aneedsyear%20meta%3Awallpaper%20orb%20portrait%20realistic%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/83ab1589327088d1975308ced5be1e8a/thumb.jpg"
 alt="Who's There?"
 caption="Who's There?"
 >}}
@@ -533,8 +533,8 @@ caption="Who's There?"
 
 Сам Уэйн также время от времени публиковал в них свои произведения, причём некоторые из них, судя по содержанию, были рассчитаны на куда более зрелую аудиторию. В частности, мне хотелось бы обратить внимание на два рассказа:
 
-- [The Devil's Dip, опубликованный в ежегоднике за 1912 год](https://beta.distin.org/book/read/19).
-- [The Cat's Rubaiyat, опубликованный в ежегоднике за 1915 год](https://beta.distin.org/book/view/21).
+- [The Devil's Dip, опубликованный в ежегоднике за 1912 год](https://louiswain.org/book/read/19).
+- [The Cat's Rubaiyat, опубликованный в ежегоднике за 1915 год](https://louiswain.org/book/view/21).
 
 Любопытно, что Луис был не единственным представителем семьи Уэйнов, публиковавшим свои литературные произведения в этих сборниках. Знакомясь с ежегодником за 1912 год, я обнаружил в нём рассказ под названием The Sixth Sense («Шестое чувство»), автором которого прямо указана мисс Кэролайн Уэйн, старшая из пяти сестёр Луиса.
 
@@ -595,8 +595,8 @@ caption="Who's There?"
 ##### Весьма необычная литературная манера
 
 {{< gallery
-src="https://catland.distin.org/_images/6e7c034cd354d0641770dfcc18c2b66a/4863%20-%20bird%20bird%3Achicken%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Ablack%20color%3Abrown%20color%3Awhite%20farm%20humanised%20manysubjects%20meta%3Aneedsyear%20moon%20night%20outdoors%20profile%20signature%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/6e7c034cd354d0641770dfcc18c2b66a/thumb.jpg"
+src="https://louiswain.org/_images/6e7c034cd354d0641770dfcc18c2b66a/4863%20-%20bird%20bird%3Achicken%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Ablack%20color%3Abrown%20color%3Awhite%20farm%20humanised%20manysubjects%20meta%3Aneedsyear%20moon%20night%20outdoors%20profile%20signature%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/6e7c034cd354d0641770dfcc18c2b66a/thumb.jpg"
 alt="There's Many A Slip Twixt Cup & Lip"
 caption="There's Many A Slip Twixt Cup & Lip"
 >}}
@@ -636,8 +636,8 @@ caption="There's Many A Slip Twixt Cup & Lip"
 #### The Cat's Rubaiyat (1915)
 
 {{< gallery
-src="https://catland.distin.org/_images/39800bc7fa5e0a6356f6dcb80bc8a74b/1617%20-%201subject%20cat%20cat%3Atabby%20color%3Aorange%20meta%3Aneedsyear%20portrait%20profile%20realistic%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/39800bc7fa5e0a6356f6dcb80bc8a74b/thumb.jpg"
+src="https://louiswain.org/_images/39800bc7fa5e0a6356f6dcb80bc8a74b/1617%20-%201subject%20cat%20cat%3Atabby%20color%3Aorange%20meta%3Aneedsyear%20portrait%20profile%20realistic%20signature.jpg"
+preview="https://louiswain.org/_thumbs/39800bc7fa5e0a6356f6dcb80bc8a74b/thumb.jpg"
 alt="The Ginger Tom"
 caption="The Ginger Tom"
 >}}
@@ -669,8 +669,8 @@ caption="The Ginger Tom"
 ##### Великий неведомый мир
 
 {{< gallery
-src="https://catland.distin.org/_images/1019fe6dc03299d839c215aa45a63f4a/3262%20-%208subjects%20book%3Aking_of_the_cat_artists%20cane%20caption%20cat%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20color%3Awhite%20house%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20moon%20music%3Adancing%20night%20outdoors%20profile%20smiling%20snow%20subject%3Amusic%20tongue_out%20waving%20wink%20winter.jpg"
-preview="https://catland.distin.org/_thumbs/1019fe6dc03299d839c215aa45a63f4a/thumb.jpg"
+src="https://louiswain.org/_images/1019fe6dc03299d839c215aa45a63f4a/3262%20-%208subjects%20book%3Aking_of_the_cat_artists%20cane%20caption%20cat%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20color%3Awhite%20house%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20moon%20music%3Adancing%20night%20outdoors%20profile%20smiling%20snow%20subject%3Amusic%20tongue_out%20waving%20wink%20winter.jpg"
+preview="https://louiswain.org/_thumbs/1019fe6dc03299d839c215aa45a63f4a/thumb.jpg"
 alt="We Won't Go Home Till Morning!"
 caption="We Won't Go Home Till Morning!"
 >}}
@@ -794,8 +794,8 @@ caption="We Won't Go Home Till Morning!"
 #### Некоторые замечания о литературном творчестве Уэйна
 
 {{< gallery
-src="https://catland.distin.org/_images/c639759725e72bc83f684ed20bd26c06/298%20-%207subjects%20bicycle%20clothes%3Abowtie%20color%3Abrown%20color%3Agrey%20color%3Awhite%20dog%20house%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20profile%20riding%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/c639759725e72bc83f684ed20bd26c06/thumb.jpg"
+src="https://louiswain.org/_images/c639759725e72bc83f684ed20bd26c06/298%20-%207subjects%20bicycle%20clothes%3Abowtie%20color%3Abrown%20color%3Agrey%20color%3Awhite%20dog%20house%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20profile%20riding%20signature.jpg"
+preview="https://louiswain.org/_thumbs/c639759725e72bc83f684ed20bd26c06/thumb.jpg"
 alt="And We're Off to See the Pictures"
 caption="And We're Off to See the Pictures"
 >}}
@@ -829,8 +829,8 @@ caption="And We're Off to See the Pictures"
 ### Эксцентричность Уэйна и свидетельства современников
 
 {{< gallery
-src="https://catland.distin.org/_images/0a8b8c0f70f937680bf0b109a75df8c9/74%20-%202subjects%20cat%20cat%3Atabby%20clothes%20clothes%3Ahat%20color%3Abrown%20humanised%20kitten%20meta%3Aneedsyear%20meta%3Awallpaper%20muff%20outdoors%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/0a8b8c0f70f937680bf0b109a75df8c9/thumb.jpg"
+src="https://louiswain.org/_images/0a8b8c0f70f937680bf0b109a75df8c9/74%20-%202subjects%20cat%20cat%3Atabby%20clothes%20clothes%3Ahat%20color%3Abrown%20humanised%20kitten%20meta%3Aneedsyear%20meta%3Awallpaper%20muff%20outdoors%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/0a8b8c0f70f937680bf0b109a75df8c9/thumb.jpg"
 alt="Out with Auntie"
 caption="Out with Auntie"
 >}}
@@ -844,8 +844,8 @@ caption="Out with Auntie"
 ## Психическое заболевание в семье Уэйнов
 
 {{< gallery
-src="https://catland.distin.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
-preview="https://catland.distin.org/_thumbs/9d982d691f88383eec00ac1e97542643/thumb.jpg"
+src="https://louiswain.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
+preview="https://louiswain.org/_thumbs/9d982d691f88383eec00ac1e97542643/thumb.jpg"
 alt="But, Oh! 'Twas Newly Painted"
 caption="But, Oh! 'Twas Newly Painted"
 >}}
@@ -881,8 +881,8 @@ caption="But, Oh! 'Twas Newly Painted"
 Архивная ссылка: General Register Office, Bridge registration district, March quarter 1913, vol. 2a, p. 1242, entry no. 398.
 
 {{< gallery
-src="https://catland.distin.org/_images/7987ba909059da8c9811a02738aee2cf/9010%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20portrait%20profile%20realistic%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/7987ba909059da8c9811a02738aee2cf/thumb.jpg"
+src="https://louiswain.org/_images/7987ba909059da8c9811a02738aee2cf/9010%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20portrait%20profile%20realistic%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/7987ba909059da8c9811a02738aee2cf/thumb.jpg"
 alt="Название неизвестно"
 caption="Название неизвестно"
 >}}
@@ -915,8 +915,8 @@ caption="Название неизвестно"
 ### Дело из больницы Кента
 
 {{< gallery
-src="https://catland.distin.org/_images/4f8ad61f04d6a341fc0a4ec2a5047655/8974%20-%201912%202subjects%20black_and_white%20book%20book%3Aannual1912%20cat%20clothes%20color%3Awhite%20humanised%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/4f8ad61f04d6a341fc0a4ec2a5047655/thumb.jpg"
+src="https://louiswain.org/_images/4f8ad61f04d6a341fc0a4ec2a5047655/8974%20-%201912%202subjects%20black_and_white%20book%20book%3Aannual1912%20cat%20clothes%20color%3Awhite%20humanised%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/4f8ad61f04d6a341fc0a4ec2a5047655/thumb.jpg"
 alt="Название неизвестно"
 caption="Название неизвестно"
 >}}
@@ -964,8 +964,8 @@ caption="Название неизвестно"
 #### История болезни
 
 {{< gallery
-src="https://catland.distin.org/_images/bee00574c37dcf62673b52c9d759410a/1394%20-%205subjects%20cards%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Ablue%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20meta%3Awallpaper%20signature%20smiling%20smoking%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/bee00574c37dcf62673b52c9d759410a/thumb.jpg"
+src="https://louiswain.org/_images/bee00574c37dcf62673b52c9d759410a/1394%20-%205subjects%20cards%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Ablue%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20meta%3Awallpaper%20signature%20smiling%20smoking%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/bee00574c37dcf62673b52c9d759410a/thumb.jpg"
 alt="The Card Game"
 caption="The Card Game"
 >}}
@@ -1019,8 +1019,8 @@ caption="The Card Game"
 Примерно в это же время в документе заметно меняется почерк, по всей видимости, в связи со сменой наблюдавшего Мари врача. В записи от 30 октября 1905 года отмечается, что пациентка ничем не интересуется и целыми днями сидит во дворе лечебницы.
 
 {{< gallery
-src="https://catland.distin.org/_images/54e0d3ee6bb95f64357bce324e30fdea/1386%20-%204subjects%20bird%20bird%3Agoose%20bird%3Aowl%20book%20book%3Asomebodys_pussies%20cane%20cat%20cat%3Atabby%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Abrown%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20pointing%20profile%20signature%20smiling%20subject%3Afairy_tales.jpg"
-preview="https://catland.distin.org/_thumbs/54e0d3ee6bb95f64357bce324e30fdea/thumb.jpg"
+src="https://louiswain.org/_images/54e0d3ee6bb95f64357bce324e30fdea/1386%20-%204subjects%20bird%20bird%3Agoose%20bird%3Aowl%20book%20book%3Asomebodys_pussies%20cane%20cat%20cat%3Atabby%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Abrown%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20pointing%20profile%20signature%20smiling%20subject%3Afairy_tales.jpg"
+preview="https://louiswain.org/_thumbs/54e0d3ee6bb95f64357bce324e30fdea/thumb.jpg"
 alt="Mother Goose at Home"
 caption="Mother Goose at Home"
 >}}
@@ -1064,8 +1064,8 @@ caption="Mother Goose at Home"
 #### Вторая часть истории болезни
 
 {{< gallery
-src="https://catland.distin.org/_images/eca7bf7f338e22716507ad3ac058a233/1371%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Awhite%20flower%20fruit%20garden%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20profile%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/eca7bf7f338e22716507ad3ac058a233/thumb.jpg"
+src="https://louiswain.org/_images/eca7bf7f338e22716507ad3ac058a233/1371%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Awhite%20flower%20fruit%20garden%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/eca7bf7f338e22716507ad3ac058a233/thumb.jpg"
 alt="Berry Picking"
 caption="Berry Picking"
 >}}
@@ -1111,8 +1111,8 @@ caption="Berry Picking"
 #### Уведомление о смерти
 
 {{< gallery
-src="https://catland.distin.org/_images/02f464a4dac2908761cae872fb3deeb4/1381%20-%202subjects%20black_and_white%20candle%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20prehensile_tail%20signature%20smiling%20subject%3Alove%20tongue_out%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/02f464a4dac2908761cae872fb3deeb4/thumb.jpg"
+src="https://louiswain.org/_images/02f464a4dac2908761cae872fb3deeb4/1381%20-%202subjects%20black_and_white%20candle%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20prehensile_tail%20signature%20smiling%20subject%3Alove%20tongue_out%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/02f464a4dac2908761cae872fb3deeb4/thumb.jpg"
 alt="The Advance"
 caption="The Advance"
 >}}
@@ -1132,8 +1132,8 @@ caption="The Advance"
 #### Что означал диагноз Мари?
 
 {{< gallery
-src="https://catland.distin.org/_images/8a1e40680ef483fb5d1056fc9662bdd0/1370%20-%201subject%20black_and_white%20cat%20color%3Awhite%20humanised%20meta%3Aneedsyear%20signature%20unhappy%20wet.jpg"
-preview="https://catland.distin.org/_thumbs/8a1e40680ef483fb5d1056fc9662bdd0/thumb.jpg"
+src="https://louiswain.org/_images/8a1e40680ef483fb5d1056fc9662bdd0/1370%20-%201subject%20black_and_white%20cat%20color%3Awhite%20humanised%20meta%3Aneedsyear%20signature%20unhappy%20wet.jpg"
+preview="https://louiswain.org/_thumbs/8a1e40680ef483fb5d1056fc9662bdd0/thumb.jpg"
 alt="An Unhappy Bath"
 caption="An Unhappy Bath"
 >}}
@@ -1169,8 +1169,8 @@ caption="An Unhappy Bath"
 Отдельно мне хотелось бы обратить внимание на некоторые особенности двигательного поведения Мари. В январе 1909 года врач отмечает, что она постоянно сидит в одной и той же позе (*Sits in same position continually*). В апреле того же года она почти целыми днями лежит на скамье, а в июле 1912 года — проводит весь день сидя, съёжившись (*She sits huddled up all day*).
 
 {{< gallery
-src="https://catland.distin.org/_images/8de0cc2546d1eef8a94e5737ff21f4c7/1378%20-%203subjects%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Aneedsyear%20mushroom%20night%20profile%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/8de0cc2546d1eef8a94e5737ff21f4c7/thumb.jpg"
+src="https://louiswain.org/_images/8de0cc2546d1eef8a94e5737ff21f4c7/1378%20-%203subjects%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Aneedsyear%20mushroom%20night%20profile%20signature.jpg"
+preview="https://louiswain.org/_thumbs/8de0cc2546d1eef8a94e5737ff21f4c7/thumb.jpg"
 alt="Meeting by Moonlight"
 caption="Meeting by Moonlight"
 >}}
@@ -1190,8 +1190,8 @@ caption="Meeting by Moonlight"
 ## Манера рисования и художественная репутация
 
 {{< gallery
-  src="https://catland.distin.org/_images/9137cc70187da67c77fe402ee6bbebf9/8257%20-%201subject%20black_and_white%20boat%20book%20book%3Acat_tales%20caption%20cat%20cat%3Atabby%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20tongue_out.jpg"
-  preview="https://catland.distin.org/_thumbs/9137cc70187da67c77fe402ee6bbebf9/thumb.jpg"
+  src="https://louiswain.org/_images/9137cc70187da67c77fe402ee6bbebf9/8257%20-%201subject%20black_and_white%20boat%20book%20book%3Acat_tales%20caption%20cat%20cat%3Atabby%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20tongue_out.jpg"
+  preview="https://louiswain.org/_thumbs/9137cc70187da67c77fe402ee6bbebf9/thumb.jpg"
   alt="Cat Tales"
   caption="Cat Tales"
   align="left"
@@ -1218,8 +1218,8 @@ caption="Meeting by Moonlight"
 ### Американское приключение
 
 {{< gallery
-src="https://catland.distin.org/_images/1463ba6eadd34f8922db63d628b2bd9e/2906%20-%201915%201subject%20book%3Aannual1915%20cat%20cat%3Atabby%20color%3Agrey%20court%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aourscan%20portrait%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/1463ba6eadd34f8922db63d628b2bd9e/thumb.jpg"
+src="https://louiswain.org/_images/1463ba6eadd34f8922db63d628b2bd9e/2906%20-%201915%201subject%20book%3Aannual1915%20cat%20cat%3Atabby%20color%3Agrey%20court%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aourscan%20portrait%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/1463ba6eadd34f8922db63d628b2bd9e/thumb.jpg"
 alt="The judge always has his own way"
 caption="The judge always has his own way"
 >}}
@@ -1289,7 +1289,7 @@ align="left"
 
 Любопытно, что путаница возникла ещё при жизни самого художника. В более ранних биографических справках Уэйна, публиковавшихся в справочнике Who's Who, упоминаются девятнадцать дизайнов. Однако в выпуске за 1923 год это число по неизвестной причине сократилось до девяти и в таком виде перекочевало в последующие издания. Как книга Дейла, так и поздние выпуски справочника могли способствовать распространению представления о том, что серия состояла всего из девяти дизайнов.
 
-Однако следует различать количество зарегистрированных дизайнов и количество фактически выпущенных керамических моделей. Один из зарегистрированных дизайнов был использован для изготовления двух существенно различающихся фигурок: [большой](https://beta.distin.org/ceramics/view/8) и [маленькой](https://beta.distin.org/ceramics/view/9).
+Однако следует различать количество зарегистрированных дизайнов и количество фактически выпущенных керамических моделей. Один из зарегистрированных дизайнов был использован для изготовления двух существенно различающихся фигурок: [большой](https://louiswain.org/ceramics/view/8) и [маленькой](https://louiswain.org/ceramics/view/9).
 
 Маленькая фигурка соответствует остальным моделям своей группы по месту производства, упрощённой детализации и более ограниченной цветовой гамме, тогда как большая обладает характерными особенностями крупных фигурок. Поэтому вполне разумно рассматривать их как две самостоятельные модели, несмотря на то что в основе обеих лежал один зарегистрированный дизайн.
 
@@ -1312,7 +1312,7 @@ align="left"
 
 Любопытно, что некоторые фигурки послевоенной серии, по всей видимости, продавались уже под именем «Феликс» — предположительно, в попытке воспользоваться растущей популярностью мультипликационного кота Феликса. Получал ли сам Уэйн какой-либо доход от этого послевоенного производства, неизвестно.
 
-Оригинальные фигурки иногда украшались бумажными наклейками в форме подков, на которых были указаны индивидуальные названия моделей и забавные девизы. Кроме того, [рекламное объявление универмага John Walsh за 1914 год](https://beta.distin.org/article/view/113) свидетельствует о том, что большие модели предлагались в шести различных цветовых вариантах. Иными словами, перед нами был довольно продуманный коммерческий проект: несколько производителей, различные размеры и варианты расцветки, собственная символика и рекламные мероприятия, в которых принимал участие сам художник.
+Оригинальные фигурки иногда украшались бумажными наклейками в форме подков, на которых были указаны индивидуальные названия моделей и забавные девизы. Кроме того, [рекламное объявление универмага John Walsh за 1914 год](https://louiswain.org/article/view/113) свидетельствует о том, что большие модели предлагались в шести различных цветовых вариантах. Иными словами, перед нами был довольно продуманный коммерческий проект: несколько производителей, различные размеры и варианты расцветки, собственная символика и рекламные мероприятия, в которых принимал участие сам художник.
 
 Дейл описывает фигурки без особого восторга и подозревает, что Уэйн сознательно сделал их максимально вызывающими и нелепыми, чтобы привлечь внимание. Зато для нашего исследования они интересны по другой причине: ещё до начала Первой мировой войны художник совершенно намеренно экспериментировал с необычными, искажёнными и «футуристическими» образами кошек. Поэтому сама по себе странность его поздних работ не может служить надёжным показателем психического состояния художника.
 
@@ -1328,7 +1328,7 @@ align="left"
 
 Хотя начало Первой мировой войны нередко описывается как событие, фактически положившее конец керамическому проекту Уэйна, рекламные объявления того времени рисуют несколько более сложную картину.
 
-Так, в американской газете [Cleveland Leader от 6 июня 1915 года](https://beta.distin.org/article/view/180) появилось рекламное объявление под заголовком «Цветочные вазы, приносящие удачу»:
+Так, в американской газете [Cleveland Leader от 6 июня 1915 года](https://louiswain.org/article/view/180) появилось рекламное объявление под заголовком «Цветочные вазы, приносящие удачу»:
 
 > Причудливые изделия в футуристическом стиле, разработанные Луисом Уэйном. Их очарование во многом заключается в необычности и яркости расцветки.
 >
@@ -1336,7 +1336,7 @@ align="left"
 
 Фигурки предлагала компания Jones Russell из Кливленда, штат Огайо, по цене одного доллара за штуку. При этом рекламодатель представлял их не столько как произведения искусства или предметы коллекционирования, сколько как вполне практичные декоративные вазы для цветов.
 
-Ещё более любопытное объявление появилось в новозеландской газете [Wellington Dominion от 31 октября 1916 года](https://beta.distin.org/article/view/179), то есть спустя более двух лет после начала войны. Веллингтонский универмаг Kirkcaldie & Stains сообщал об организации специальной выставки изделий Уэйна в своём отделе фарфора:
+Ещё более любопытное объявление появилось в новозеландской газете [Wellington Dominion от 31 октября 1916 года](https://louiswain.org/article/view/179), то есть спустя более двух лет после начала войны. Веллингтонский универмаг Kirkcaldie & Stains сообщал об организации специальной выставки изделий Уэйна в своём отделе фарфора:
 
 > В нашем отделе фарфора мы представляем уникальную выставку популярных котов, приносящих удачу, — каждый из них подписан известным художником-керамистом Луисом Уэйном. Эти домашние талисманы представлены в огромном разнообразии: мистические коты, коты-хозяева, мальтийские коты, футуристические коты, коты на удачу, коты-талисманы, персидские коты и коты-сфинксы.
 
@@ -1364,7 +1364,7 @@ align="left"
 
 В 1914 году на Уэйна обрушилось сразу несколько неприятностей. Согласно позднее распространившейся истории, крупная партия его «футуристических котов», отправленная в Америку, погибла вместе с кораблём, торпедированным немецкой подлодкой. Однако, как мы увидим далее, ранние источники излагают эту историю несколько иначе, а американское направление груза фигурирует у Дейла лишь в качестве предположения.
 
-Мне удалось обнаружить одно из ранних упоминаний этого предполагаемого происшествия в уже знакомом нам биографическом очерке [«Personalities and Power: Louis Wain»](https://beta.distin.org/article/view/112), опубликованном в журнале **Time & Tide** 18 декабря 1925 года. Соответствующий отрывок гласит:
+Мне удалось обнаружить одно из ранних упоминаний этого предполагаемого происшествия в уже знакомом нам биографическом очерке [«Personalities and Power: Louis Wain»](https://louiswain.org/article/view/112), опубликованном в журнале **Time & Tide** 18 декабря 1925 года. Соответствующий отрывок гласит:
 
 > Груз футуристических фарфоровых котов, разработанных художником для различных фирм и изготовленных за границей, был торпедирован.
 
@@ -1374,7 +1374,7 @@ align="left"
 
 Как мы уже отмечали в разделе о детстве и юности Уэйна, очерк в Time & Tide содержит ряд вполне конкретных биографических неточностей, поэтому и к изложенной в нём истории этого происшествия следует относиться с некоторой осторожностью.
 
-Впоследствии благодаря исследователям Catland мне удалось ознакомиться с ещё одним, куда более любопытным изложением этой истории. Оно содержится в статье [«Sisters' Fight to Save Famous Artist's Home»](https://beta.distin.org/article/view/173), опубликованной в газете **Daily Express** 18 мая 1931 года.
+Впоследствии благодаря исследователям Catland мне удалось ознакомиться с ещё одним, куда более любопытным изложением этой истории. Оно содержится в статье [«Sisters' Fight to Save Famous Artist's Home»](https://louiswain.org/article/view/173), опубликованной в газете **Daily Express** 18 мая 1931 года.
 
 Журналист лично посетил семейный дом Уэйнов в Брондсбери и побеседовал с Клэр Уэйн о карьере, болезни и финансовых трудностях её брата. Описывая хранившуюся в доме коллекцию из примерно трёхсот кошачьих фигурок, автор заметки пишет:
 
@@ -1442,8 +1442,8 @@ align="left"
 Гораздо лучше документирован другой эпизод: 7 октября 1914 года Луис Уэйн при посадке в омнибус упал на дорогу, ударился головой и потерял сознание. О происшествии сообщала *The Times*: художник оказался в больнице св. Варфоломея с сотрясением мозга.
 
 {{< gallery
-src="https://catland.distin.org/_images/0b4ae63fe78e971a3dc6efbea1c82e88/4127%20-%202subjects%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20color%3Abrown%20fishing%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20outdoors%20signature%20smiling%20smoking.jpg"
-preview="https://catland.distin.org/_thumbs/0b4ae63fe78e971a3dc6efbea1c82e88/thumb.jpg"
+src="https://louiswain.org/_images/0b4ae63fe78e971a3dc6efbea1c82e88/4127%20-%202subjects%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20color%3Abrown%20fishing%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20outdoors%20signature%20smiling%20smoking.jpg"
+preview="https://louiswain.org/_thumbs/0b4ae63fe78e971a3dc6efbea1c82e88/thumb.jpg"
 alt="Fishing"
 caption="Fishing"
 align="left"
@@ -1466,8 +1466,8 @@ align="left"
 Возможную связь этой компании со швейцарским патентом Уэйна на горелку для жидкого топлива мы уже рассматривали выше. Что же касается контракта с кинематографистами, то эта подробность особенно интересна в свете последующих опытов художника в области мультипликации. Если верить автору очерка, возможность поработать в кинематографе представилась Уэйну ещё в 1914 году. К сожалению, журналист не называет участников этого проекта.
 
 {{< gallery
-src="https://catland.distin.org/_images/19d5bc7b52085b9f6ee22590ca26c2e4/4122%20-%201subject%20cat%20cat%3Atabby%20color%3Agrey%20flower%20insect%20insect%3Abutterfly%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20outdoors%20realistic%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/19d5bc7b52085b9f6ee22590ca26c2e4/thumb.jpg"
+src="https://louiswain.org/_images/19d5bc7b52085b9f6ee22590ca26c2e4/4122%20-%201subject%20cat%20cat%3Atabby%20color%3Agrey%20flower%20insect%20insect%3Abutterfly%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20outdoors%20realistic%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/19d5bc7b52085b9f6ee22590ca26c2e4/thumb.jpg"
 alt="Watching the Butterfly"
 caption="Watching the Butterfly"
 >}}
@@ -1491,8 +1491,8 @@ caption="Watching the Butterfly"
 ## Последние годы перед госпитализацией
 
 {{< gallery
-src="https://catland.distin.org/_images/7179edb6e69e93ebcd652d986e13bfe2/1950%20-%20bird%20bird%3ACanary%20bird%3Aowl%20cat%20cat%3Atabby%20clothes%20color%3Abrown%20color%3Agreen%20color%3Ayellow%20frightened%20humanised%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20moon%20night%20outdoors%20profile%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/7179edb6e69e93ebcd652d986e13bfe2/thumb.jpg"
+src="https://louiswain.org/_images/7179edb6e69e93ebcd652d986e13bfe2/1950%20-%20bird%20bird%3ACanary%20bird%3Aowl%20cat%20cat%3Atabby%20clothes%20color%3Abrown%20color%3Agreen%20color%3Ayellow%20frightened%20humanised%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20moon%20night%20outdoors%20profile%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/7179edb6e69e93ebcd652d986e13bfe2/thumb.jpg"
 alt="Название неизвестно"
 caption="Название неизвестно"
 >}}
@@ -1521,7 +1521,7 @@ caption="Название неизвестно"
 
 В этом есть определённая ирония: Уэйн, славившийся невероятной скоростью выполнения отдельных рисунков, по всей видимости, испытывал значительные трудности при создании последовательностей изображений, необходимых для мультипликации.
 
-Ещё одно весьма любопытное свидетельство Киган обнаружила в газетной статье [«Makers of the Moving Picture Industry: Early Struggles of Cinema Pioneers»](https://beta.distin.org/article/view/189), опубликованной вскоре после смерти Уэйна в 1939 году (*Portsmouth Evening News*, 21 июля 1939).
+Ещё одно весьма любопытное свидетельство Киган обнаружила в газетной статье [«Makers of the Moving Picture Industry: Early Struggles of Cinema Pioneers»](https://louiswain.org/article/view/189), опубликованной вскоре после смерти Уэйна в 1939 году (*Portsmouth Evening News*, 21 июля 1939).
 
 В статье приводятся воспоминания Харви Харрисона (Harvey Harrison), кинооператора, довольно продолжительное время работавшего с Уэйном над созданием мультфильмов. Харрисон сообщает несколько необычных подробностей об организации их работы:
 
@@ -1572,7 +1572,7 @@ caption="Название неизвестно"
 
 > Выставка картин, рисунков, иллюстрированных книг, керамических изделий, открыток и мультфильмов Луиса Уэйна.
 
-Ещё более интересные сведения содержатся в [буклете, подготовленном Брайаном Ридом к этой выставке](https://beta.distin.org/book/read/31), который Киган оцифровала и разместила на сайте Catland.
+Ещё более интересные сведения содержатся в [буклете, подготовленном Брайаном Ридом к этой выставке](https://louiswain.org/book/read/31), который Киган оцифровала и разместила на сайте Catland.
 
 Рид сообщает, что фрагмент одного из мультфильмов Уэйна, повествовавшего о приключениях собаки, находится в коллекции семьи Мортнер (Mortner). Там же находилось некоторое количество кукол, изготовленных самим художником. Впоследствии этот фрагмент киноплёнки был передан в дар самому Риду.
 
@@ -1593,8 +1593,8 @@ caption="Название неизвестно"
 #### Поиски мультфильмов Уэйна
 
 {{< gallery
-  src="https://catland.distin.org/_images/12175a419a791a04e4fa705b52c53aa3/3317%20-%202subjects%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Abrown%20color%3Agrey%20fruit%20humanised%20indoors%20meta%3Aneedsyear%20signature%20smiling.jpg"
-  preview="https://catland.distin.org/_thumbs/12175a419a791a04e4fa705b52c53aa3/thumb.jpg"
+  src="https://louiswain.org/_images/12175a419a791a04e4fa705b52c53aa3/3317%20-%202subjects%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Abrown%20color%3Agrey%20fruit%20humanised%20indoors%20meta%3Aneedsyear%20signature%20smiling.jpg"
+  preview="https://louiswain.org/_thumbs/12175a419a791a04e4fa705b52c53aa3/thumb.jpg"
   alt="A Toast"
   caption="A Toast"
 >}}
@@ -1621,8 +1621,8 @@ caption="Название неизвестно"
 После окончания войны издательство Valentine & Sons попыталось устроить Уэйну своего рода возвращение. Художнику заказали серию из четырёх детских книжек, а затем ещё несколько необычных изданий с подвижными элементами: при открытии страницы фигурки приподнимались и раскачивались, отчего казалось, будто у нарисованных животных двигаются глаза. Однако прежнего успеха эти книги уже не имели. В 1921 году Hutchinson выпустил последний *Louis Wain's Annual*. Как довольно жёстко замечает Дейл, имя Уэйна больше не обладало прежней магией, а его старая формула, видимо, успела надоесть публике.
 
 {{< gallery
-  src="https://catland.distin.org/_images/9db756ca6c4b81f826c0dc6339dd1367/18%20-%20bird%20bird%3Aduck%20black_and_white%20carrying%20cat%20cat%3Atuxedo%20clothes%3Ahat%20color%3Awhite%20cow%20drinking%20house%20humanised%20kitten%20landscape%20manysubjects%20meta%3Aneedsyear%20newspaper%20outdoors%20profile%20reading%20sign%20signature%20smoking%20sports%20sports%3Acricket%20sports%3Agolf%20train.jpg"
-  preview="https://catland.distin.org/_thumbs/9db756ca6c4b81f826c0dc6339dd1367/thumb.jpg"
+  src="https://louiswain.org/_images/9db756ca6c4b81f826c0dc6339dd1367/18%20-%20bird%20bird%3Aduck%20black_and_white%20carrying%20cat%20cat%3Atuxedo%20clothes%3Ahat%20color%3Awhite%20cow%20drinking%20house%20humanised%20kitten%20landscape%20manysubjects%20meta%3Aneedsyear%20newspaper%20outdoors%20profile%20reading%20sign%20signature%20smoking%20sports%20sports%3Acricket%20sports%3Agolf%20train.jpg"
+  preview="https://louiswain.org/_thumbs/9db756ca6c4b81f826c0dc6339dd1367/thumb.jpg"
   alt="Golfing Cats"
   caption="Golfing Cats"
 >}}
@@ -1646,8 +1646,8 @@ caption="Название неизвестно"
 ## Когда началась болезнь
 
 {{< gallery
-src="https://catland.distin.org/_images/5eed3b4372e202b2473a70d02948fee8/2283%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20meta%3Ahas_source%20meta%3Aneedsyear%20portrait%20realistic%20signature.png"
-preview="https://catland.distin.org/_thumbs/5eed3b4372e202b2473a70d02948fee8/thumb.jpg"
+src="https://louiswain.org/_images/5eed3b4372e202b2473a70d02948fee8/2283%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20meta%3Ahas_source%20meta%3Aneedsyear%20portrait%20realistic%20signature.png"
+preview="https://louiswain.org/_thumbs/5eed3b4372e202b2473a70d02948fee8/thumb.jpg"
 alt="The Feathered Hat"
 caption="The Feathered Hat"
 align="left"
@@ -1676,8 +1676,8 @@ align="left"
 Уэйн присутствует сразу в нескольких сохранившихся регистрационных книгах, содержащих сведения о его поступлении, пребывании в больнице и последующем переводе в Бетлем.
 
 {{< gallery
-  src="https://catland.distin.org/_images/692729fa37e980c5bdb6e18d461315e4/4116%20-%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablack%20color%3Awhite%20gnome%20house%20humanised%20kitten%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20music%3Adrum%20music%3Awind%20outdoors%20profile%20signature%20smiling%20subject%3Amusic%20subject%3Atheatre%20waving.jpg"
-  preview="https://catland.distin.org/_thumbs/692729fa37e980c5bdb6e18d461315e4/thumb.jpg"
+  src="https://louiswain.org/_images/692729fa37e980c5bdb6e18d461315e4/4116%20-%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablack%20color%3Awhite%20gnome%20house%20humanised%20kitten%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20music%3Adrum%20music%3Awind%20outdoors%20profile%20signature%20smiling%20subject%3Amusic%20subject%3Atheatre%20waving.jpg"
+  preview="https://louiswain.org/_thumbs/692729fa37e980c5bdb6e18d461315e4/thumb.jpg"
   alt="The Punch and Judy Show"
   caption="The Punch and Judy Show"
 >}}
@@ -1742,8 +1742,8 @@ align="left"
 ## Пребывание в Спрингфилде
 
 {{< gallery
-src="https://catland.distin.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
-preview="https://catland.distin.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
+src="https://louiswain.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
+preview="https://louiswain.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
 alt="In All Eyes!"
 caption="In All Eyes!"
 align="left"
@@ -1775,9 +1775,9 @@ align="left"
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/a903b6710f6e5125e4ca911c9d291a4a/4115%20-%2010subjects%20book_item%20caption%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abonnet%20clothes%3Abowtie%20clothes%3Amonocle%20clothes%3Apointed_hat%20color%3Abrown%20color%3Aorange%20crying%20eating%20humanised%20indoors%20ink%20kitten%20map%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20profile%20reading%20school%20sign%20smiling%20tongue_out%20unhappy%20writing.jpg"
+  src="https://louiswain.org/_images/a903b6710f6e5125e4ca911c9d291a4a/4115%20-%2010subjects%20book_item%20caption%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abonnet%20clothes%3Abowtie%20clothes%3Amonocle%20clothes%3Apointed_hat%20color%3Abrown%20color%3Aorange%20crying%20eating%20humanised%20indoors%20ink%20kitten%20map%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20profile%20reading%20school%20sign%20smiling%20tongue_out%20unhappy%20writing.jpg"
 
-  preview="https://catland.distin.org/_thumbs/a903b6710f6e5125e4ca911c9d291a4a/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/a903b6710f6e5125e4ca911c9d291a4a/thumb.jpg"
 
   alt="The Naughty Puss"
 
@@ -1796,8 +1796,8 @@ align="left"
 ## Пребывание в Бетлеме
 
 {{< gallery
-src="https://catland.distin.org/_images/41f05b6aa1b6c532923baefb60f5e14d/4181%20-%207subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20fruit%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20profile%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/41f05b6aa1b6c532923baefb60f5e14d/thumb.jpg"
+src="https://louiswain.org/_images/41f05b6aa1b6c532923baefb60f5e14d/4181%20-%207subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20fruit%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20profile%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/41f05b6aa1b6c532923baefb60f5e14d/thumb.jpg"
 alt="In the Vineyard"
 caption="In the Vineyard"
 >}}
@@ -1854,9 +1854,9 @@ caption="In the Vineyard"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/97ab5bf4645902460d75cdafceef6dbe/8756%20-%203subjects%20bird%20bird%3Achicken%20biting%20book%20book%3Athe_cat_scouts%20cane%20cat%20clothes%20clothes%3Ahat%20color%3Abrown%20color%3Agrey%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
+src="https://louiswain.org/_images/97ab5bf4645902460d75cdafceef6dbe/8756%20-%203subjects%20bird%20bird%3Achicken%20biting%20book%20book%3Athe_cat_scouts%20cane%20cat%20clothes%20clothes%3Ahat%20color%3Abrown%20color%3Agrey%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
 
-preview="https://catland.distin.org/_thumbs/97ab5bf4645902460d75cdafceef6dbe/thumb.jpg"
+preview="https://louiswain.org/_thumbs/97ab5bf4645902460d75cdafceef6dbe/thumb.jpg"
 
 alt="A Peck of Troubles"
 
@@ -1871,9 +1871,9 @@ caption="A Peck of Troubles"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/0dcca1ce171ce884304570baf4308f3a/4%20-%201subject%20cat%20cat%3Atabby%20cat%3Atommy_catkins%20clothes%3Ahat%20color%3Abrown%20gun%20humanised%20meta%3Aneedsyear%20meta%3Aupscaled%20meta%3Awallpaper%20outdoors%20signature%20smoking%20subject%3Awar.jpg"
+src="https://louiswain.org/_images/0dcca1ce171ce884304570baf4308f3a/4%20-%201subject%20cat%20cat%3Atabby%20cat%3Atommy_catkins%20clothes%3Ahat%20color%3Abrown%20gun%20humanised%20meta%3Aneedsyear%20meta%3Aupscaled%20meta%3Awallpaper%20outdoors%20signature%20smoking%20subject%3Awar.jpg"
 
-preview="https://catland.distin.org/_thumbs/0dcca1ce171ce884304570baf4308f3a/thumb.jpg"
+preview="https://louiswain.org/_thumbs/0dcca1ce171ce884304570baf4308f3a/thumb.jpg"
 
 alt="Entrenched"
 
@@ -1899,9 +1899,9 @@ align="left"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/6fe8fa5c583100b57d7ea0ef1d735607/5625%20-%20bird%20bird%3ACanary%20bird%3Acrow%20color%3Ablack%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20fish%20flower%20forest%20landscape%20manysubjects%20meta%3Aneedstitle%20meta%3Aneedsyear%20napsbury%20nature%20outdoors%20profile%20realistic.jpg"
+src="https://louiswain.org/_images/6fe8fa5c583100b57d7ea0ef1d735607/5625%20-%20bird%20bird%3ACanary%20bird%3Acrow%20color%3Ablack%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20fish%20flower%20forest%20landscape%20manysubjects%20meta%3Aneedstitle%20meta%3Aneedsyear%20napsbury%20nature%20outdoors%20profile%20realistic.jpg"
 
-preview="https://catland.distin.org/_thumbs/6fe8fa5c583100b57d7ea0ef1d735607/thumb.jpg"
+preview="https://louiswain.org/_thumbs/6fe8fa5c583100b57d7ea0ef1d735607/thumb.jpg"
 
 alt="Судя по всему, поздняя работа"
 
@@ -1932,9 +1932,9 @@ align="left"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/824d478a6dd1eab65a549346ce332c28/3573%20-%20aggressive%20car%20carrying%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20color%3Awhite%20crying%20dog%20gun%20humanised%20kitten%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20outdoors%20profile%20robbery%20signature%20snow%20subject%3Areligion%20unhappy%20winter.png"
+src="https://louiswain.org/_images/824d478a6dd1eab65a549346ce332c28/3573%20-%20aggressive%20car%20carrying%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20color%3Awhite%20crying%20dog%20gun%20humanised%20kitten%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20outdoors%20profile%20robbery%20signature%20snow%20subject%3Areligion%20unhappy%20winter.png"
 
-preview="https://catland.distin.org/_thumbs/824d478a6dd1eab65a549346ce332c28/thumb.jpg"
+preview="https://louiswain.org/_thumbs/824d478a6dd1eab65a549346ce332c28/thumb.jpg"
 
 alt="A Highway Robbery"
 
@@ -1977,9 +1977,9 @@ align="left"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/4c37228f1a8a73a57ca7ca09e0eab789/4278%20-%20abstract%20cat%20color%3Amulti%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20psychedelic%20smiling.jpg"
+src="https://louiswain.org/_images/4c37228f1a8a73a57ca7ca09e0eab789/4278%20-%20abstract%20cat%20color%3Amulti%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20psychedelic%20smiling.jpg"
 
-preview="https://catland.distin.org/_thumbs/4c37228f1a8a73a57ca7ca09e0eab789/thumb.jpg"
+preview="https://louiswain.org/_thumbs/4c37228f1a8a73a57ca7ca09e0eab789/thumb.jpg"
 
 alt="Early Greek"
 
@@ -2028,9 +2028,9 @@ align="left"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/ead6a4821e4cec9b76ee2fdc3bb3b593/4133%20-%205subjects%20black_and_white%20cat%20cat%3Atabby%20color%3Ared%20color%3Awhite%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20realistic%20signature%20smiling.jpg"
+src="https://louiswain.org/_images/ead6a4821e4cec9b76ee2fdc3bb3b593/4133%20-%205subjects%20black_and_white%20cat%20cat%3Atabby%20color%3Ared%20color%3Awhite%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20realistic%20signature%20smiling.jpg"
 
-preview="https://catland.distin.org/_thumbs/ead6a4821e4cec9b76ee2fdc3bb3b593/thumb.jpg"
+preview="https://louiswain.org/_thumbs/ead6a4821e4cec9b76ee2fdc3bb3b593/thumb.jpg"
 
 alt="A Kitten Line"
 
@@ -2054,9 +2054,9 @@ align="left"
 
 {{< gallery
 
-src="https://catland.distin.org/_images/0102fc79ba76e00ab6b5357225ad1f93/1468%20-%202subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20indoors%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20realistic%20signature.jpg"
+src="https://louiswain.org/_images/0102fc79ba76e00ab6b5357225ad1f93/1468%20-%202subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20indoors%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20realistic%20signature.jpg"
 
-preview="https://catland.distin.org/_thumbs/0102fc79ba76e00ab6b5357225ad1f93/thumb.jpg"
+preview="https://louiswain.org/_thumbs/0102fc79ba76e00ab6b5357225ad1f93/thumb.jpg"
 
 alt="By The Fire"
 
@@ -2107,8 +2107,8 @@ align="left"
 > Луис Уэйн
 
 {{< gallery
-  src="https://catland.distin.org/_images/023c12eea654a75c91fe85165cf58c66/4339%20-%201subject%20cat%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20outdoors%20portrait%20psychedelic%20signature%20unhappy%20wink.jpg"
-  preview="https://catland.distin.org/_thumbs/023c12eea654a75c91fe85165cf58c66/thumb.jpg"
+  src="https://louiswain.org/_images/023c12eea654a75c91fe85165cf58c66/4339%20-%201subject%20cat%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20outdoors%20portrait%20psychedelic%20signature%20unhappy%20wink.jpg"
+  preview="https://louiswain.org/_thumbs/023c12eea654a75c91fe85165cf58c66/thumb.jpg"
   alt="Название неизвестно"
   caption="Название неизвестно"
   align="left"
@@ -2131,8 +2131,8 @@ align="left"
 ## Нэпсбери
 
 {{< gallery
-src="https://catland.distin.org/_images/1ef2bdf473b760af26e7d851d9ac7e65/5638%20-%203subjects%20bird%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20frightened%20house%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20mouse%20napsbury%20outdoors%20profile%20psychedelic%20realistic.jpg"
-preview="https://catland.distin.org/_thumbs/1ef2bdf473b760af26e7d851d9ac7e65/thumb.jpg"
+src="https://louiswain.org/_images/1ef2bdf473b760af26e7d851d9ac7e65/5638%20-%203subjects%20bird%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20frightened%20house%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20mouse%20napsbury%20outdoors%20profile%20psychedelic%20realistic.jpg"
+preview="https://louiswain.org/_thumbs/1ef2bdf473b760af26e7d851d9ac7e65/thumb.jpg"
 alt="Pleasant Daydreams"
 caption="Pleasant Daydreams"
 >}}
@@ -2150,8 +2150,8 @@ caption="Pleasant Daydreams"
 Несмотря на ухудшение общего состояния, Дейл снова делает довольно примечательное наблюдение: художественное мастерство Уэйна, по его мнению, почти не пострадало.
 
 {{< gallery
-src="https://catland.distin.org/_images/2e8a9efb26832fc8cf2b1d96874ef3ec/222%20-%202subjects%20carrying%20cat%20color%3Ayellow%20humanised%20kitten%20meta%3Afeatured%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20psychedelic%20signature%20smiling%20subject%3Afamily.jpg"
-preview="https://catland.distin.org/_thumbs/2e8a9efb26832fc8cf2b1d96874ef3ec/thumb.jpg"
+src="https://louiswain.org/_images/2e8a9efb26832fc8cf2b1d96874ef3ec/222%20-%202subjects%20carrying%20cat%20color%3Ayellow%20humanised%20kitten%20meta%3Afeatured%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20psychedelic%20signature%20smiling%20subject%3Afamily.jpg"
+preview="https://louiswain.org/_thumbs/2e8a9efb26832fc8cf2b1d96874ef3ec/thumb.jpg"
 alt="Mother with Kitten"
 caption="Mother with Kitten"
 align="left"
@@ -2174,8 +2174,8 @@ align="left"
 *Daily Express* позднее сообщала об успехе выставки и о том, что благодаря собранным средствам удалось сохранить дом семьи Уэйна в Брондсбери. По приведённым Дейлом сведениям, заказы поступали даже из США, Индии и континентальной Европы, а для сестёр удалось собрать около тысячи фунтов.
 
 {{< gallery
-src="https://catland.distin.org/_images/79516adf01f0ba502d238ce33c0609c8/1525%20-%204subjects%20bird%20cat%20cat%3Atabby%20color%3Abrown%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedstitle%20meta%3Aneedsyear%20nature%20outdoors%20realistic%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/79516adf01f0ba502d238ce33c0609c8/thumb.jpg"
+src="https://louiswain.org/_images/79516adf01f0ba502d238ce33c0609c8/1525%20-%204subjects%20bird%20cat%20cat%3Atabby%20color%3Abrown%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedstitle%20meta%3Aneedsyear%20nature%20outdoors%20realistic%20signature.jpg"
+preview="https://louiswain.org/_thumbs/79516adf01f0ba502d238ce33c0609c8/thumb.jpg"
 alt="Без названия"
 caption="Без названия"
 >}}
@@ -2199,8 +2199,8 @@ caption="Без названия"
 ## Что это была за болезнь?
 
 {{< gallery
-  src="https://catland.distin.org/_images/0a22213b93d86d2abc829f86e2cff13e/1053%20-%201933%201subject%20book_item%20cat%20cat%3Atabby%20color%3Abrown%20humanised%20indoors%20ink%20meta%3Afeatured%20napsbury%20signature%20smiling%20telephone%20writing.jpg"
-  preview="https://catland.distin.org/_thumbs/0a22213b93d86d2abc829f86e2cff13e/thumb.jpg"
+  src="https://louiswain.org/_images/0a22213b93d86d2abc829f86e2cff13e/1053%20-%201933%201subject%20book_item%20cat%20cat%3Atabby%20color%3Abrown%20humanised%20indoors%20ink%20meta%3Afeatured%20napsbury%20signature%20smiling%20telephone%20writing.jpg"
+  preview="https://louiswain.org/_thumbs/0a22213b93d86d2abc829f86e2cff13e/thumb.jpg"
   alt="Dr. Alan Barham Carter As A Cat"
   caption="\"Dr. Alan Barham Carter As A Cat\", почти наверняка 1933 год"
 >}}
@@ -2212,8 +2212,8 @@ caption="Без названия"
 Более того, многие особенности характера Луиса задолго до госпитализации — замкнутость, эксцентричность, фантазирование, склонность уходить от основной темы разговора, необычные теории об электричестве и здоровье — трактуются как ранние проявления некой врождённой предрасположенности. В финале автор фактически предполагает, что и Луис, и Мари родились с повышенной восприимчивостью к развитию шизофрении, а жизненные трудности лишь постепенно усилили уже существовавшие особенности.
 
 {{< gallery
-  src="https://catland.distin.org/_images/c3c705f0ae7bae7f1403b3ed1cbfe522/24%20-%201934%201subject%20book_item%20cat%20cat%3Atabby%20color%3Ablue%20meta%3Ahas_source%20napsbury%20portrait%20smiling.png"
-  preview="https://catland.distin.org/_thumbs/c3c705f0ae7bae7f1403b3ed1cbfe522/thumb.jpg"
+  src="https://louiswain.org/_images/c3c705f0ae7bae7f1403b3ed1cbfe522/24%20-%201934%201subject%20book_item%20cat%20cat%3Atabby%20color%3Ablue%20meta%3Ahas_source%20napsbury%20portrait%20smiling.png"
+  preview="https://louiswain.org/_thumbs/c3c705f0ae7bae7f1403b3ed1cbfe522/thumb.jpg"
   alt="Pensive Puss, 1934"
   caption="Pensive Puss, 1934"
   align="left"
@@ -2230,8 +2230,8 @@ caption="Без названия"
 То же относится к ранним теориям Уэйна. Действительно, здесь есть любопытная преемственность: ещё в 1890-е годы он рассуждал об электричестве, эфире, здоровье и воздействии физических сил на организм, а во время болезни электрические «токи» и эфир уже стали частью его бредовых убеждений. Но сходство содержания ещё не доказывает, что ранние фантазии сами по себе были симптомами болезни. Уэйн вообще был человеком с богатым воображением, увлекался популярной наукой и строил довольно дикие теории задолго до появления очевидного психоза.
 
 {{< gallery
-  src="https://catland.distin.org/_images/8253ccad350742bf3f92898bf9ebb229/2059%20-%205subjects%20carrying%20cat%20christmas%20clothes%20clothes%3Apointed_hat%20color%3Aorange%20color%3Awhite%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedsyear%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
-  preview="https://catland.distin.org/_thumbs/8253ccad350742bf3f92898bf9ebb229/thumb.jpg"
+  src="https://louiswain.org/_images/8253ccad350742bf3f92898bf9ebb229/2059%20-%205subjects%20carrying%20cat%20christmas%20clothes%20clothes%3Apointed_hat%20color%3Aorange%20color%3Awhite%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedsyear%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
+  preview="https://louiswain.org/_thumbs/8253ccad350742bf3f92898bf9ebb229/thumb.jpg"
   alt="Cats' Christmas. Олдерридж относит эту картину к 1935 году. Отмечу, что данный файл, судя по всему, был зачем-то инвертирован по вертикальной оси"
   caption="Cats' Christmas. Олдерридж относит эту картину к 1935 году. Отмечу, что данный файл, судя по всему, был зачем-то инвертирован по вертикальной оси"
 >}}
@@ -2245,8 +2245,8 @@ caption="Без названия"
 ## «Калейдоскопические» кошки
 
 {{< gallery
-  src="https://catland.distin.org/_images/6742fb017d02bd53432a397056621c17/1587%20-%201subject%20cat%20color%3Amulti%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20napsbury%20portrait%20profile%20psychedelic%20signature.jpg"
-  preview="https://catland.distin.org/_thumbs/6742fb017d02bd53432a397056621c17/thumb.jpg"
+  src="https://louiswain.org/_images/6742fb017d02bd53432a397056621c17/1587%20-%201subject%20cat%20color%3Amulti%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20napsbury%20portrait%20profile%20psychedelic%20signature.jpg"
+  preview="https://louiswain.org/_thumbs/6742fb017d02bd53432a397056621c17/thumb.jpg"
   alt="Название и дата неизвестны"
   caption="Название и дата неизвестны"
   align="left"
@@ -2267,8 +2267,8 @@ caption="Без названия"
 В полученном ответе сотрудник больницы сообщил, что Уэйн был погружён в работу вплоть до своей смерти, его картины оставались очень хорошими, хотя в последние годы стали заметны некоторые признаки ухудшения техники. Олдерридж с раздражением отмечает, что, несмотря на это и на отсутствие дат у большинства работ, Маклей всё равно продолжил исходить из предположения, что «распадающиеся коты» были нарисованы уже на более поздних стадиях болезни.
 
 {{< gallery
-  src="https://catland.distin.org/_images/edada19af4291007db076c2b13b2e0ad/1157%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Abrown%20flower%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20portrait%20signature%20smiling.jpg"
-  preview="https://catland.distin.org/_thumbs/edada19af4291007db076c2b13b2e0ad/thumb.jpg"
+  src="https://louiswain.org/_images/edada19af4291007db076c2b13b2e0ad/1157%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Abrown%20flower%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20portrait%20signature%20smiling.jpg"
+  preview="https://louiswain.org/_thumbs/edada19af4291007db076c2b13b2e0ad/thumb.jpg"
   alt="Happy Flower Cat, 1933"
   caption="Happy Flower Cat, 1933"
 >}}
@@ -2288,8 +2288,8 @@ caption="Без названия"
 Карстэрс работал в больнице Модсли, где в своё время также трудился Маклей, и стал своего рода специалистом по коллекции Гуттмана — Маклея. В статье он демонстрирует несколько картин из уже набившей оскомину последовательности, при этом переставляя некоторые из них в другом порядке. Карстэрс пишет, что сначала из-под кисти Уэйна якобы выходили «реалистичные, милые и полные жизни» животные, но затем они становились «всё более стилизованными, фрагментированными, устрашающими и странными».
 
 {{< gallery
-src="https://catland.distin.org/_images/3863313cbb3b4ab95c35ee48dcfd376c/1500%20-%201subject%20caption%20cat%20clothes%3Abowtie%20color%3Ablack%20humanised%20indoors%20ink%20meta%3Ahas_source%20meta%3Aneedsyear%20postcard%20smiling%20writing.jpg"
-preview="https://catland.distin.org/_thumbs/3863313cbb3b4ab95c35ee48dcfd376c/thumb.jpg"
+src="https://louiswain.org/_images/3863313cbb3b4ab95c35ee48dcfd376c/1500%20-%201subject%20caption%20cat%20clothes%3Abowtie%20color%3Ablack%20humanised%20indoors%20ink%20meta%3Ahas_source%20meta%3Aneedsyear%20postcard%20smiling%20writing.jpg"
+preview="https://louiswain.org/_thumbs/3863313cbb3b4ab95c35ee48dcfd376c/thumb.jpg"
 alt="Just a Few Lines"
 caption="Just a Few Lines"
 align="left"

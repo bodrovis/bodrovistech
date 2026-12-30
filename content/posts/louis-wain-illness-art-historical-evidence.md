@@ -20,9 +20,9 @@ This blog post <a href="/posts/luis-ueyn-bolezn-iskusstvo-istoricheskie-svidetel
 
 {{< gallery
 
-src="https://catland.distin.org/_images/576b8926ab9bae425f8cbe34716882b6/9162%20-%201904%202subjects%20book%20book%3Apriscilla_purr%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%20clothes%3Ahat%20color%3Abrown%20forest%20frightened%20humanised%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20profile%20signature%20smiling.jpg"
+src="https://louiswain.org/_images/576b8926ab9bae425f8cbe34716882b6/9162%20-%201904%202subjects%20book%20book%3Apriscilla_purr%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%20clothes%3Ahat%20color%3Abrown%20forest%20frightened%20humanised%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20profile%20signature%20smiling.jpg"
 
-preview="https://catland.distin.org/_thumbs/576b8926ab9bae425f8cbe34716882b6/thumb.jpg"
+preview="https://louiswain.org/_thumbs/576b8926ab9bae425f8cbe34716882b6/thumb.jpg"
 
 alt="Whatever is the Matter, Priscilla, my Love?"
 
@@ -55,8 +55,8 @@ Before going any further, it is worth briefly listing the main sources I will be
 First, there is **Rodney Dale, *Louis Wain: The Man Who Drew Cats*, revised edition, 1991** — probably the single most important biographical source, directly or indirectly relied upon by most authors writing about Wain. Dale was his first full-scale biographer: the original edition of the book appeared back in 1968. Interestingly, the section dealing with Wain's illness was originally written by psychiatrist David L. Davies. For the revised 1991 edition, however, those chapters were substantially reworked, and Dale took responsibility for the final text himself.
 
 {{< gallery
-src="https://catland.distin.org/_images/3f085e84a723bf93f94b30e71251c922/3141%20-%201subject%20caption%20cat%20clothes%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20humanised%20meta%3Aneedsyear%20portrait%20postcard%20signature%20smiling%20smoking.png"
-preview="https://catland.distin.org/_thumbs/3f085e84a723bf93f94b30e71251c922/thumb.jpg"
+src="https://louiswain.org/_images/3f085e84a723bf93f94b30e71251c922/3141%20-%201subject%20caption%20cat%20clothes%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20humanised%20meta%3Aneedsyear%20portrait%20postcard%20signature%20smiling%20smoking.png"
+preview="https://louiswain.org/_thumbs/3f085e84a723bf93f94b30e71251c922/thumb.jpg"
 alt="Real Festive! Eh?"
 caption="Real Festive! Eh?"
 align="left"
@@ -76,7 +76,7 @@ Dale explicitly states that while preparing the revised edition of his book, he 
 
 There is still a gap when it comes to the final period of Wain's life. In 1930, he was transferred from Bethlem to Napsbury Hospital, where he remained until his death in 1939. The hospital archive survives only in part and is now divided between several repositories. I have already contacted the Wellcome Collection, which holds a small collection of Napsbury records from 1927–1956 (`GC/135`), but staff confirmed that it contains no individual patient case files. The main Napsbury collection (`H50`) is held by The London Archives; some registration records relating to Wain survive there, but so far I have been unable to locate his medical record from this period.
 
-Most of the artwork reproduced in this article comes from [Catland](https://catland.distin.org/). A special thank-you goes to Keegan, with whom I've been conducting what has gradually turned into a joint historical investigation. Together, we've been digging through old newspapers, tracking down forgotten publications, sharing archival discoveries, and trying to separate fact from fiction in the many accounts of Wain's life.
+Most of the artwork reproduced in this article comes from [Catland](https://louiswain.org/). A special thank-you goes to Keegan, with whom I've been conducting what has gradually turned into a joint historical investigation. Together, we've been digging through old newspapers, tracking down forgotten publications, sharing archival discoveries, and trying to separate fact from fiction in the many accounts of Wain's life.
 
 With all the necessary preliminaries out of the way, let us move on to the main part of the article.
 
@@ -85,8 +85,8 @@ With all the necessary preliminaries out of the way, let us move on to the main 
 ### Family and early years
 
 {{< gallery
-src="https://catland.distin.org/_images/841da9679eb4e5f2f0dddd27f0ea6ba8/8821%20-%206subjects%20cat%20color%3Ablue%20color%3Abrown%20color%3Aorange%20drinking%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedsyear%20napsbury%20postcard%20profile%20signature%20smiling%20sports%20sports%3Abilliards%20tea.png"
-preview="https://catland.distin.org/_thumbs/841da9679eb4e5f2f0dddd27f0ea6ba8/thumb.jpg"
+src="https://louiswain.org/_images/841da9679eb4e5f2f0dddd27f0ea6ba8/8821%20-%206subjects%20cat%20color%3Ablue%20color%3Abrown%20color%3Aorange%20drinking%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedsyear%20napsbury%20postcard%20profile%20signature%20smiling%20sports%20sports%3Abilliards%20tea.png"
+preview="https://louiswain.org/_thumbs/841da9679eb4e5f2f0dddd27f0ea6ba8/thumb.jpg"
 alt="Billiards"
 caption="Billiards"
 >}}
@@ -99,7 +99,7 @@ One particularly valuable source for this period of Wain's life is his autobiogr
 
 As we will see, some of Wain's recollections are difficult to verify, and others contain identifiable inaccuracies. Nevertheless, his autobiography is especially valuable because it allows us to examine his own account of his experiences before they became the subject of later psychiatric and biographical interpretations.
 
-Another source to which we will return on several occasions is the biographical article ["Personalities and Power: Louis Wain"](https://beta.distin.org/article/view/112), published in *Time & Tide* on 18 December 1925. It contains a number of interesting details concerning Wain's education, personality, artistic and literary work, and financial difficulties.
+Another source to which we will return on several occasions is the biographical article ["Personalities and Power: Louis Wain"](https://louiswain.org/article/view/112), published in *Time & Tide* on 18 December 1925. It contains a number of interesting details concerning Wain's education, personality, artistic and literary work, and financial difficulties.
 
 Although this article was published during Wain's lifetime, it contains several identifiable biographical inaccuracies. For instance, it incorrectly dates his admission to a psychiatric hospital to 1923 rather than 1924 and the publication of his famous Christmas cat illustration to 1883 rather than 1886. There are also inaccuracies concerning his family and marriage. Its other claims should therefore be treated with some caution, particularly where independent corroboration is unavailable.
 
@@ -114,8 +114,8 @@ The most disturbing of these experiences involved a seemingly endless globe:
 > But above all, for years I was haunted, in the streets and at home, by day and night, by a vast globe, which seemed to have endless surface, and I seemed to see myself climbing over and over it, until, from sheer fright I came to myself, and the vision went.
 
 {{< gallery
-src="https://catland.distin.org/_images/b3ab9b143ab26b4e533482507972eba2/4329%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20humanised%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20signature%20smiling%20subject%3Atheatre%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/b3ab9b143ab26b4e533482507972eba2/thumb.jpg"
+src="https://louiswain.org/_images/b3ab9b143ab26b4e533482507972eba2/4329%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20humanised%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20signature%20smiling%20subject%3Atheatre%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/b3ab9b143ab26b4e533482507972eba2/thumb.jpg"
 alt="A Mixed Reaction"
 caption="A Mixed Reaction"
 >}}
@@ -141,8 +141,8 @@ Whether some of his childhood experiences could be classified as hallucinations 
 ### Education, music, and scientific interests
 
 {{< gallery
-src="https://catland.distin.org/_images/e9680e1014276aad3891e8b95b8f7820/86%20-%207subjects%20cat%20cat%3Atuxedo%20color%3Ablack%20humanised%20kitten%20meta%3Aneedsyear%20mouse%20outdoors%20profile%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/e9680e1014276aad3891e8b95b8f7820/thumb.jpg"
+src="https://louiswain.org/_images/e9680e1014276aad3891e8b95b8f7820/86%20-%207subjects%20cat%20cat%3Atuxedo%20color%3Ablack%20humanised%20kitten%20meta%3Aneedsyear%20mouse%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/e9680e1014276aad3891e8b95b8f7820/thumb.jpg"
 alt="Kitten and Mice's Playtime"
 caption="Kitten and Mice's Playtime"
 >}}
@@ -174,8 +174,8 @@ Even after deciding to pursue an artistic career, Wain continued to devote consi
 ### Choosing an artistic career
 
 {{< gallery
-src="https://catland.distin.org/_images/3bfea87ae4828af316714ba765728009/661%20-%201935%203subjects%20cat%20cat%3Atabby%20christmas%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20flower%20humanised%20kitten%20meta%3Ahas_source%20meta%3Ascan_artifact%20meta%3Awallpaper%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
-preview="https://catland.distin.org/_thumbs/3bfea87ae4828af316714ba765728009/thumb.jpg"
+src="https://louiswain.org/_images/3bfea87ae4828af316714ba765728009/661%20-%201935%203subjects%20cat%20cat%3Atabby%20christmas%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablue%20color%3Abrown%20color%3Ayellow%20flower%20humanised%20kitten%20meta%3Ahas_source%20meta%3Ascan_artifact%20meta%3Awallpaper%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
+preview="https://louiswain.org/_thumbs/3bfea87ae4828af316714ba765728009/thumb.jpg"
 alt="Three Cats and a Plum Pudding"
 caption="Three Cats and a Plum Pudding"
 >}}
@@ -201,8 +201,8 @@ Wain recalled that his first published drawing, depicting bullfinches, had been 
 He later claimed that from around the age of twenty he had been taking commissions from small publications and producing work for colour printing, sometimes under different names.
 
 {{< gallery
-src="https://catland.distin.org/_images/14d0e20af709bf294f0b5db55be115cd/9117%20-%206subjects%20bike%20bird%20bird%3Aduck%20black_and_white%20book%20cat%20clothes%20clothes%3Ahat%20color%3Ablack%20color%3Awhite%20frightened%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20police%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/14d0e20af709bf294f0b5db55be115cd/thumb.jpg"
+src="https://louiswain.org/_images/14d0e20af709bf294f0b5db55be115cd/9117%20-%206subjects%20bike%20bird%20bird%3Aduck%20black_and_white%20book%20cat%20clothes%20clothes%3Ahat%20color%3Ablack%20color%3Awhite%20frightened%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aourscan%20outdoors%20police%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/14d0e20af709bf294f0b5db55be115cd/thumb.jpg"
 alt="Title unknown"
 caption="Title unknown"
 >}}
@@ -237,9 +237,9 @@ Then, however, another official record turned up. The GRO birth index contains a
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/6159456f8d5478e351c85cfe1b4bf81a/4076%20-%209subjects%20boat%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Apointed_hat%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20knife%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20ocean%20outdoors%20signature%20smiling.jpg"
+  src="https://louiswain.org/_images/6159456f8d5478e351c85cfe1b4bf81a/4076%20-%209subjects%20boat%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Apointed_hat%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20knife%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20ocean%20outdoors%20signature%20smiling.jpg"
 
-  preview="https://catland.distin.org/_thumbs/6159456f8d5478e351c85cfe1b4bf81a/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/6159456f8d5478e351c85cfe1b4bf81a/thumb.jpg"
 
   alt="All At Sea"
 
@@ -289,9 +289,9 @@ The early records therefore consistently point to 1843, with two separate record
 
 {{< gallery
 
-src="https://catland.distin.org/_images/b391eaa6f4c6f6a7033805ac6405545a/1148%20-%201932%201933%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20grooming%20humanised%20indoors%20napsbury%20signature%20smiling.png"
+src="https://louiswain.org/_images/b391eaa6f4c6f6a7033805ac6405545a/1148%20-%201932%201933%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20grooming%20humanised%20indoors%20napsbury%20signature%20smiling.png"
 
-preview="https://catland.distin.org/_thumbs/b391eaa6f4c6f6a7033805ac6405545a/thumb.jpg"
+preview="https://louiswain.org/_thumbs/b391eaa6f4c6f6a7033805ac6405545a/thumb.jpg"
 
 alt="A Shadow Draped for Worldly Life - Sprucing Up"
 
@@ -354,8 +354,8 @@ It is also worth bearing this passage in mind when considering Wain's later fasc
 To amuse Emily, Wain began teaching the cat tricks and drawing him in all sorts of situations. Louis often worked while sitting beside his sick wife's bed, and the cat proved to be an excellent “model.” Emily advised her husband to show these sketches to publishers, but he believed no one would be interested.
 
 {{< gallery
-src="https://catland.distin.org/_images/04a28f2f869e1a5b9f811cbae17da542/2401%20-%20black_and_white%20caption%20crab%20fish%20lobster%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20octopus%20profile%20realistic%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/04a28f2f869e1a5b9f811cbae17da542/thumb.jpg"
+src="https://louiswain.org/_images/04a28f2f869e1a5b9f811cbae17da542/2401%20-%20black_and_white%20caption%20crab%20fish%20lobster%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20octopus%20profile%20realistic%20signature.jpg"
+preview="https://louiswain.org/_thumbs/04a28f2f869e1a5b9f811cbae17da542/thumb.jpg"
 alt="Odd Fish at the International Fisheries Exhibition"
 caption="Odd Fish at the International Fisheries Exhibition"
 >}}
@@ -369,8 +369,8 @@ It very much seems that the black-and-white cat really did change the direction 
 It should be said that other cats later appeared in Wain's household as well. According to one eyewitness, acquaintances brought Louis abandoned kittens, and before long there were so many furry residents in the house that some of them had to move out into the yard. Despite this, Peter always remained a kind of patriarch — or “proto-cat,” as the artist called him.
 
 {{< gallery
-src="https://catland.distin.org/_images/f0a4de9ee733af7a19a6f1f09202652a/8579%20-%208subjects%20black_and_white%20book_item%20cane%20carrying%20cat%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Awhite%20dog%20frightened%20indoors%20ink%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20profile%20realistic%20unhappy.png"
-preview="https://catland.distin.org/_thumbs/f0a4de9ee733af7a19a6f1f09202652a/thumb.jpg"
+src="https://louiswain.org/_images/f0a4de9ee733af7a19a6f1f09202652a/8579%20-%208subjects%20black_and_white%20book_item%20cane%20carrying%20cat%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Awhite%20dog%20frightened%20indoors%20ink%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20profile%20realistic%20unhappy.png"
+preview="https://louiswain.org/_thumbs/f0a4de9ee733af7a19a6f1f09202652a/thumb.jpg"
 alt="The New Dog Fancy - Bassett Hounds"
 caption="The New Dog Fancy - Bassett Hounds"
 >}}
@@ -384,8 +384,8 @@ Emily died in 1887, and Louis moved with Peter into the home of an old acquainta
 Around the same time, Wain gradually began moving in the circles of London artists and journalists. In 1925, Alfred Praga recalled frequently meeting Louis at the studio of the well-known artist Phil May. Wain also attended Praga's musical evenings, where he improvised at the piano and surprised those present with unusual harmonies. His love of music had clearly never disappeared: Praga also remembered Wain talking about several operas he had written and still hoped one day to see performed on stage.
 
 {{< gallery
-src="https://catland.distin.org/_images/5012efb56e0b46622fd1ee705299f9ac/2263%20-%201884%20bird%20biting%20black_and_white%20cage%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Awhite%20drinking%20grooming%20knife%20manysubjects%20meta%3Ahas_source%20meta%3Aneedstranscribing%20mouse%20profile%20realistic%20sign%20signature%20sleeping%20tongue_out%20toy.jpg"
-preview="https://catland.distin.org/_thumbs/5012efb56e0b46622fd1ee705299f9ac/thumb.jpg"
+src="https://louiswain.org/_images/5012efb56e0b46622fd1ee705299f9ac/2263%20-%201884%20bird%20biting%20black_and_white%20cage%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Awhite%20drinking%20grooming%20knife%20manysubjects%20meta%3Ahas_source%20meta%3Aneedstranscribing%20mouse%20profile%20realistic%20sign%20signature%20sleeping%20tongue_out%20toy.jpg"
+preview="https://louiswain.org/_thumbs/5012efb56e0b46622fd1ee705299f9ac/thumb.jpg"
 alt="Our Cats, a Domestic History"
 caption="Our Cats, a Domestic History"
 >}}
@@ -427,8 +427,8 @@ That same year, Wain was elected president of the National Cat Club, succeeding 
 ## "Cat science"
 
 {{< gallery
-src="https://catland.distin.org/_images/b756e6f6ca3e4ad9eb6ff5f8086d7f27/8913%20-%201912%203subjects%20book%20book%3Aannual1912%20cat%20cat%3Atabby%20color%3Abrown%20color%3Agrey%20color%3Aorange%20humanised%20indoors%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aourscan%20profile%20signature%20smiling%20wet%20wink.jpg"
-preview="https://catland.distin.org/_thumbs/b756e6f6ca3e4ad9eb6ff5f8086d7f27/thumb.jpg"
+src="https://louiswain.org/_images/b756e6f6ca3e4ad9eb6ff5f8086d7f27/8913%20-%201912%203subjects%20book%20book%3Aannual1912%20cat%20cat%3Atabby%20color%3Abrown%20color%3Agrey%20color%3Aorange%20humanised%20indoors%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aourscan%20profile%20signature%20smiling%20wet%20wink.jpg"
+preview="https://louiswain.org/_thumbs/b756e6f6ca3e4ad9eb6ff5f8086d7f27/thumb.jpg"
 alt="Title unknown"
 caption="Title unknown"
 >}}
@@ -441,9 +441,9 @@ Some of Wain's advice still sounds perfectly reasonable today. He was strongly o
 
 {{< gallery
 
-src="https://catland.distin.org/_images/6e4045b2d8cafd3a1dfa7901ced4fe08/8922%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20music%3Awind%20profile%20shadow%20sign%20subject%3Amusic.jpg"
+src="https://louiswain.org/_images/6e4045b2d8cafd3a1dfa7901ced4fe08/8922%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20music%3Awind%20profile%20shadow%20sign%20subject%3Amusic.jpg"
 
-preview="https://catland.distin.org/_thumbs/6e4045b2d8cafd3a1dfa7901ced4fe08/thumb.jpg"
+preview="https://louiswain.org/_thumbs/6e4045b2d8cafd3a1dfa7901ced4fe08/thumb.jpg"
 
 alt="Title unknown"
 
@@ -473,9 +473,9 @@ Around 1894, Wain reconciled with his family, after which Louis, his mother, and
 
 {{< gallery
 
-src="https://catland.distin.org/_images/d3c27cdd33a7d9e09aefe6a028e87b4b/4749%20-%201subject%20book_item%20cat%20cat%3Atabby%20clothes%3Aglasses%20color%3Aorange%20double_signature%20humanised%20indoors%20ink%20meta%3Aneedsyear%20napsbury%20portrait%20signature%20smiling.png"
+src="https://louiswain.org/_images/d3c27cdd33a7d9e09aefe6a028e87b4b/4749%20-%201subject%20book_item%20cat%20cat%3Atabby%20clothes%3Aglasses%20color%3Aorange%20double_signature%20humanised%20indoors%20ink%20meta%3Aneedsyear%20napsbury%20portrait%20signature%20smiling.png"
 
-preview="https://catland.distin.org/_thumbs/d3c27cdd33a7d9e09aefe6a028e87b4b/thumb.jpg"
+preview="https://louiswain.org/_thumbs/d3c27cdd33a7d9e09aefe6a028e87b4b/thumb.jpg"
 
 alt="Scholar At Work"
 
@@ -497,9 +497,9 @@ At some point, Wain's imagination moved far beyond feline physiology. He specula
 
 {{< gallery
 
-src="https://catland.distin.org/_images/1c94d96d604a0b0509f0945b183418bc/5107%20-%201899%20black_and_white%20book%20book%3Apussies_and_puppies%20caption%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Agrey%20frightened%20humanised%20knife%20manysubjects%20meta%3Ahas_source%20mouse%20music%3Adancing%20outdoors%20picnic%20profile%20ring_around%20signature%20smiling%20spillage%20sports%3Acricket%20subject%3Amusic%20swing%20unhappy.png"
+src="https://louiswain.org/_images/1c94d96d604a0b0509f0945b183418bc/5107%20-%201899%20black_and_white%20book%20book%3Apussies_and_puppies%20caption%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Agrey%20frightened%20humanised%20knife%20manysubjects%20meta%3Ahas_source%20mouse%20music%3Adancing%20outdoors%20picnic%20profile%20ring_around%20signature%20smiling%20spillage%20sports%3Acricket%20subject%3Amusic%20swing%20unhappy.png"
 
-preview="https://catland.distin.org/_thumbs/1c94d96d604a0b0509f0945b183418bc/thumb.jpg"
+preview="https://louiswain.org/_thumbs/1c94d96d604a0b0509f0945b183418bc/thumb.jpg"
 
 alt="The Pussies' Picnic"
 
@@ -534,8 +534,8 @@ It is somewhat ironic that a man who devoted a considerable part of his working 
 ### Wain as a writer
 
 {{< gallery
-src="https://catland.distin.org/_images/0ad02cea0087314397f1affddaf14413/8793%20-%203subjects%20book%20book%3Asomebodys_pussies%20cat%20cat%3Atabby%20color%3Agrey%20color%3Aorange%20meta%3Afeatured%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20outdoors%20sign%20signature%20smiling%20surreal%20tongue_out.jpg"
-preview="https://catland.distin.org/_thumbs/0ad02cea0087314397f1affddaf14413/thumb.jpg"
+src="https://louiswain.org/_images/0ad02cea0087314397f1affddaf14413/8793%20-%203subjects%20book%20book%3Asomebodys_pussies%20cat%20cat%3Atabby%20color%3Agrey%20color%3Aorange%20meta%3Afeatured%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20outdoors%20sign%20signature%20smiling%20surreal%20tongue_out.jpg"
+preview="https://louiswain.org/_thumbs/0ad02cea0087314397f1affddaf14413/thumb.jpg"
 alt="Milk and Saucer Land"
 caption="Milk and Saucer Land"
 align="left"
@@ -562,8 +562,8 @@ Unfortunately, I have not established what became of these unpublished manuscrip
 #### The literary side of Louis Wain's Annual
 
 {{< gallery
-src="https://catland.distin.org/_images/83ab1589327088d1975308ced5be1e8a/1616%20-%201subject%20caption%20cat%20cat%3Atabby%20color%3Abrown%20meta%3Aneedsyear%20meta%3Awallpaper%20orb%20portrait%20realistic%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/83ab1589327088d1975308ced5be1e8a/thumb.jpg"
+src="https://louiswain.org/_images/83ab1589327088d1975308ced5be1e8a/1616%20-%201subject%20caption%20cat%20cat%3Atabby%20color%3Abrown%20meta%3Aneedsyear%20meta%3Awallpaper%20orb%20portrait%20realistic%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/83ab1589327088d1975308ced5be1e8a/thumb.jpg"
 alt="Who's There?"
 caption="Who's There?"
 >}}
@@ -572,8 +572,8 @@ Despite what their name and covers might suggest, the volumes of *Louis Wain's A
 
 Wain himself occasionally contributed stories, some of which appear to have been aimed at a considerably more mature audience than one might expect. Two particularly interesting examples are:
 
-- [The Devil's Dip, published in the 1912 Annual](https://beta.distin.org/book/read/19).
-- [The Cat's Rubaiyat, published in the 1915 Annual](https://beta.distin.org/book/view/21).
+- [The Devil's Dip, published in the 1912 Annual](https://louiswain.org/book/read/19).
+- [The Cat's Rubaiyat, published in the 1915 Annual](https://louiswain.org/book/view/21).
 
 Interestingly, Louis was not the only member of the Wain family to contribute literary material to these publications. While reading the 1912 Annual, I also came across a story entitled **The Sixth Sense**, explicitly attributed to Miss Caroline Wain, the eldest of the sisters.
 
@@ -628,8 +628,8 @@ It therefore appears that the author of the Time & Tide article simply confused 
 ##### A rather unusual writing style
 
 {{< gallery
-src="https://catland.distin.org/_images/6e7c034cd354d0641770dfcc18c2b66a/4863%20-%20bird%20bird%3Achicken%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Ablack%20color%3Abrown%20color%3Awhite%20farm%20humanised%20manysubjects%20meta%3Aneedsyear%20moon%20night%20outdoors%20profile%20signature%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/6e7c034cd354d0641770dfcc18c2b66a/thumb.jpg"
+src="https://louiswain.org/_images/6e7c034cd354d0641770dfcc18c2b66a/4863%20-%20bird%20bird%3Achicken%20caption%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20color%3Ablack%20color%3Abrown%20color%3Awhite%20farm%20humanised%20manysubjects%20meta%3Aneedsyear%20moon%20night%20outdoors%20profile%20signature%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/6e7c034cd354d0641770dfcc18c2b66a/thumb.jpg"
 alt="There's Many A Slip Twixt Cup & Lip"
 caption="There's Many A Slip Twixt Cup & Lip"
 >}}
@@ -665,8 +665,8 @@ Rather than telling a conventional story, he appears to be describing an enormou
 #### The Cat's Rubaiyat (1915)
 
 {{< gallery
-src="https://catland.distin.org/_images/39800bc7fa5e0a6356f6dcb80bc8a74b/1617%20-%201subject%20cat%20cat%3Atabby%20color%3Aorange%20meta%3Aneedsyear%20portrait%20profile%20realistic%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/39800bc7fa5e0a6356f6dcb80bc8a74b/thumb.jpg"
+src="https://louiswain.org/_images/39800bc7fa5e0a6356f6dcb80bc8a74b/1617%20-%201subject%20cat%20cat%3Atabby%20color%3Aorange%20meta%3Aneedsyear%20portrait%20profile%20realistic%20signature.jpg"
+preview="https://louiswain.org/_thumbs/39800bc7fa5e0a6356f6dcb80bc8a74b/thumb.jpg"
 alt="The Ginger Tom"
 caption="The Ginger Tom"
 >}}
@@ -694,8 +694,8 @@ This literary connection also helps explain Wain's deliberately archaic vocabula
 ##### The great beyond
 
 {{< gallery
-src="https://catland.distin.org/_images/1019fe6dc03299d839c215aa45a63f4a/3262%20-%208subjects%20book%3Aking_of_the_cat_artists%20cane%20caption%20cat%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20color%3Awhite%20house%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20moon%20music%3Adancing%20night%20outdoors%20profile%20smiling%20snow%20subject%3Amusic%20tongue_out%20waving%20wink%20winter.jpg"
-preview="https://catland.distin.org/_thumbs/1019fe6dc03299d839c215aa45a63f4a/thumb.jpg"
+src="https://louiswain.org/_images/1019fe6dc03299d839c215aa45a63f4a/3262%20-%208subjects%20book%3Aking_of_the_cat_artists%20cane%20caption%20cat%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20color%3Awhite%20house%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20moon%20music%3Adancing%20night%20outdoors%20profile%20smiling%20snow%20subject%3Amusic%20tongue_out%20waving%20wink%20winter.jpg"
+preview="https://louiswain.org/_thumbs/1019fe6dc03299d839c215aa45a63f4a/thumb.jpg"
 alt="We Won't Go Home Till Morning!"
 caption="We Won't Go Home Till Morning!"
 >}}
@@ -783,8 +783,8 @@ The story concludes with the cat apparently having acquired a new understanding 
 #### Some observations on Wain's literary work
 
 {{< gallery
-src="https://catland.distin.org/_images/c639759725e72bc83f684ed20bd26c06/298%20-%207subjects%20bicycle%20clothes%3Abowtie%20color%3Abrown%20color%3Agrey%20color%3Awhite%20dog%20house%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20profile%20riding%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/c639759725e72bc83f684ed20bd26c06/thumb.jpg"
+src="https://louiswain.org/_images/c639759725e72bc83f684ed20bd26c06/298%20-%207subjects%20bicycle%20clothes%3Abowtie%20color%3Abrown%20color%3Agrey%20color%3Awhite%20dog%20house%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20profile%20riding%20signature.jpg"
+preview="https://louiswain.org/_thumbs/c639759725e72bc83f684ed20bd26c06/thumb.jpg"
 alt="And We're Off to See the Pictures"
 caption="And We're Off to See the Pictures"
 >}}
@@ -846,8 +846,8 @@ Despite all this, Ingram remembered his friend with obvious affection. He descri
 ### Eccentricity and the recollections of contemporaries
 
 {{< gallery
-src="https://catland.distin.org/_images/0a8b8c0f70f937680bf0b109a75df8c9/74%20-%202subjects%20cat%20cat%3Atabby%20clothes%20clothes%3Ahat%20color%3Abrown%20humanised%20kitten%20meta%3Aneedsyear%20meta%3Awallpaper%20muff%20outdoors%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/0a8b8c0f70f937680bf0b109a75df8c9/thumb.jpg"
+src="https://louiswain.org/_images/0a8b8c0f70f937680bf0b109a75df8c9/74%20-%202subjects%20cat%20cat%3Atabby%20clothes%20clothes%3Ahat%20color%3Abrown%20humanised%20kitten%20meta%3Aneedsyear%20meta%3Awallpaper%20muff%20outdoors%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/0a8b8c0f70f937680bf0b109a75df8c9/thumb.jpg"
 alt="Out with Auntie"
 caption="Out with Auntie"
 >}}
@@ -861,8 +861,8 @@ This does not invalidate Ingram's testimony, but it is worth bearing in mind whe
 ## Mental illness in the Wain family
 
 {{< gallery
-src="https://catland.distin.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
-preview="https://catland.distin.org/_thumbs/9d982d691f88383eec00ac1e97542643/thumb.jpg"
+src="https://louiswain.org/_images/9d982d691f88383eec00ac1e97542643/8013%20-%201subject%202tone%20book%20book%3Aunknown%20cane%20caption%20cat%20cat%3Atuxedo%20clothes%3Amonocle%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20unhappy.png"
+preview="https://louiswain.org/_thumbs/9d982d691f88383eec00ac1e97542643/thumb.jpg"
 alt="But, Oh! 'Twas Newly Painted"
 caption="But, Oh! 'Twas Newly Painted"
 >}}
@@ -898,8 +898,8 @@ I was, however, able to locate and purchase a digital image of Marie's original 
 Archival reference: General Register Office, Bridge registration district, March quarter 1913, vol. 2a, p. 1242, entry no. 398.
 
 {{< gallery
-src="https://catland.distin.org/_images/7987ba909059da8c9811a02738aee2cf/9010%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20portrait%20profile%20realistic%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/7987ba909059da8c9811a02738aee2cf/thumb.jpg"
+src="https://louiswain.org/_images/7987ba909059da8c9811a02738aee2cf/9010%20-%201912%201subject%20black_and_white%20book%20book%3Aannual1912%20cat%20color%3Awhite%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20portrait%20profile%20realistic%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/7987ba909059da8c9811a02738aee2cf/thumb.jpg"
 alt="Title Unknown"
 caption="Title Unknown"
 >}}
@@ -934,8 +934,8 @@ Below, I shall examine these documents in detail and consider what they might te
 ### The case notes from Kent County Asylum
 
 {{< gallery
-src="https://catland.distin.org/_images/4f8ad61f04d6a341fc0a4ec2a5047655/8974%20-%201912%202subjects%20black_and_white%20book%20book%3Aannual1912%20cat%20clothes%20color%3Awhite%20humanised%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/4f8ad61f04d6a341fc0a4ec2a5047655/thumb.jpg"
+src="https://louiswain.org/_images/4f8ad61f04d6a341fc0a4ec2a5047655/8974%20-%201912%202subjects%20black_and_white%20book%20book%3Aannual1912%20cat%20clothes%20color%3Awhite%20humanised%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/4f8ad61f04d6a341fc0a4ec2a5047655/thumb.jpg"
 alt="Title Unknown"
 caption="Title Unknown"
 >}}
@@ -983,8 +983,8 @@ Thus, even the earliest observations provide a fairly detailed account of Marie'
 #### The course of Marie's illness
 
 {{< gallery
-src="https://catland.distin.org/_images/bee00574c37dcf62673b52c9d759410a/1394%20-%205subjects%20cards%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Ablue%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20meta%3Awallpaper%20signature%20smiling%20smoking%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/bee00574c37dcf62673b52c9d759410a/thumb.jpg"
+src="https://louiswain.org/_images/bee00574c37dcf62673b52c9d759410a/1394%20-%205subjects%20cards%20cat%20cat%3Atabby%20clothes%3Amonocle%20color%3Ablue%20color%3Abrown%20color%3Agrey%20color%3Aorange%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20meta%3Awallpaper%20signature%20smiling%20smoking%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/bee00574c37dcf62673b52c9d759410a/thumb.jpg"
 alt="The Card Game"
 caption="The Card Game"
 >}}
@@ -1038,8 +1038,8 @@ The special report dated 9 February 1905 does, however, provide a few additional
 Around this time, there is a noticeable change in the handwriting, presumably because another doctor had taken over Marie's care. An entry dated 30 October 1905 states that she has no interests and spends the entire day sitting in the asylum courtyard.
 
 {{< gallery
-src="https://catland.distin.org/_images/54e0d3ee6bb95f64357bce324e30fdea/1386%20-%204subjects%20bird%20bird%3Agoose%20bird%3Aowl%20book%20book%3Asomebodys_pussies%20cane%20cat%20cat%3Atabby%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Abrown%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20pointing%20profile%20signature%20smiling%20subject%3Afairy_tales.jpg"
-preview="https://catland.distin.org/_thumbs/54e0d3ee6bb95f64357bce324e30fdea/thumb.jpg"
+src="https://louiswain.org/_images/54e0d3ee6bb95f64357bce324e30fdea/1386%20-%204subjects%20bird%20bird%3Agoose%20bird%3Aowl%20book%20book%3Asomebodys_pussies%20cane%20cat%20cat%3Atabby%20clothes%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Abrown%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Awallpaper%20outdoors%20pointing%20profile%20signature%20smiling%20subject%3Afairy_tales.jpg"
+preview="https://louiswain.org/_thumbs/54e0d3ee6bb95f64357bce324e30fdea/thumb.jpg"
 alt="Mother Goose at Home"
 caption="Mother Goose at Home"
 >}}
@@ -1083,8 +1083,8 @@ Below it is the following note: *Continued. See CCB 2. Fol 24.*
 #### The second volume of case notes
 
 {{< gallery
-src="https://catland.distin.org/_images/eca7bf7f338e22716507ad3ac058a233/1371%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Awhite%20flower%20fruit%20garden%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20profile%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/eca7bf7f338e22716507ad3ac058a233/thumb.jpg"
+src="https://louiswain.org/_images/eca7bf7f338e22716507ad3ac058a233/1371%20-%203subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Awhite%20flower%20fruit%20garden%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20profile%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/eca7bf7f338e22716507ad3ac058a233/thumb.jpg"
 alt="Berry Picking"
 caption="Berry Picking"
 >}}
@@ -1132,8 +1132,8 @@ And so Marie Wain's case notes come to an end. She died just one day short of th
 #### The notice of death
 
 {{< gallery
-src="https://catland.distin.org/_images/02f464a4dac2908761cae872fb3deeb4/1381%20-%202subjects%20black_and_white%20candle%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20prehensile_tail%20signature%20smiling%20subject%3Alove%20tongue_out%20unhappy.jpg"
-preview="https://catland.distin.org/_thumbs/02f464a4dac2908761cae872fb3deeb4/thumb.jpg"
+src="https://louiswain.org/_images/02f464a4dac2908761cae872fb3deeb4/1381%20-%202subjects%20black_and_white%20candle%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Awhite%20humanised%20indoors%20meta%3Aneedsyear%20prehensile_tail%20signature%20smiling%20subject%3Alove%20tongue_out%20unhappy.jpg"
+preview="https://louiswain.org/_thumbs/02f464a4dac2908761cae872fb3deeb4/thumb.jpg"
 alt="The Advance"
 caption="The Advance"
 >}}
@@ -1153,8 +1153,8 @@ I should also point out a minor discrepancy between the two hospital documents. 
 #### What did Marie's diagnosis mean?
 
 {{< gallery
-src="https://catland.distin.org/_images/8a1e40680ef483fb5d1056fc9662bdd0/1370%20-%201subject%20black_and_white%20cat%20color%3Awhite%20humanised%20meta%3Aneedsyear%20signature%20unhappy%20wet.jpg"
-preview="https://catland.distin.org/_thumbs/8a1e40680ef483fb5d1056fc9662bdd0/thumb.jpg"
+src="https://louiswain.org/_images/8a1e40680ef483fb5d1056fc9662bdd0/1370%20-%201subject%20black_and_white%20cat%20color%3Awhite%20humanised%20meta%3Aneedsyear%20signature%20unhappy%20wet.jpg"
+preview="https://louiswain.org/_thumbs/8a1e40680ef483fb5d1056fc9662bdd0/thumb.jpg"
 alt="An Unhappy Bath"
 caption="An Unhappy Bath"
 >}}
@@ -1190,8 +1190,8 @@ Turning to the actual descriptions of Marie's symptoms, a number of features des
 I would also like to draw attention to certain aspects of Marie's motor behaviour. In January 1909, the doctor notes that she "sits in same position continually". In April of the same year, she "lies on a bench almost all day", while in July 1912 we are told that she "sits huddled up all day".
 
 {{< gallery
-src="https://catland.distin.org/_images/8de0cc2546d1eef8a94e5737ff21f4c7/1378%20-%203subjects%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Aneedsyear%20mushroom%20night%20profile%20signature.jpg"
-preview="https://catland.distin.org/_thumbs/8de0cc2546d1eef8a94e5737ff21f4c7/thumb.jpg"
+src="https://louiswain.org/_images/8de0cc2546d1eef8a94e5737ff21f4c7/1378%20-%203subjects%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Aneedsyear%20mushroom%20night%20profile%20signature.jpg"
+preview="https://louiswain.org/_thumbs/8de0cc2546d1eef8a94e5737ff21f4c7/thumb.jpg"
 alt="Meeting by Moonlight"
 caption="Meeting by Moonlight"
 >}}
@@ -1212,9 +1212,9 @@ What is already significant for our investigation is that, long before Louis Wai
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/9137cc70187da67c77fe402ee6bbebf9/8257%20-%201subject%20black_and_white%20boat%20book%20book%3Acat_tales%20caption%20cat%20cat%3Atabby%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20tongue_out.jpg"
+  src="https://louiswain.org/_images/9137cc70187da67c77fe402ee6bbebf9/8257%20-%201subject%20black_and_white%20boat%20book%20book%3Acat_tales%20caption%20cat%20cat%3Atabby%20humanised%20meta%3Aneedsyear%20outdoors%20shadow%20signature%20tongue_out.jpg"
 
-  preview="https://catland.distin.org/_thumbs/9137cc70187da67c77fe402ee6bbebf9/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/9137cc70187da67c77fe402ee6bbebf9/thumb.jpg"
 
   alt="Cat Tales"
 
@@ -1247,8 +1247,8 @@ At the same time, by the early 1920s some of Wain's acquaintances really were be
 Wain went to the United States with a rather optimistic plan: he expected to stay for about four months, make a fortune, and return home. In the end, the trip stretched to more than two years. To his own surprise, the artist discovered that he was already well known in America: he got a contract with Hearst newspapers, drew the comics **Grimalkin** and **Cats About Town** for them, appeared at cat shows, and was received by the public almost as the world's most famous painter of cats. The American cat fancy also welcomed him very warmly.
 
 {{< gallery
-src="https://catland.distin.org/_images/1463ba6eadd34f8922db63d628b2bd9e/2906%20-%201915%201subject%20book%3Aannual1915%20cat%20cat%3Atabby%20color%3Agrey%20court%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aourscan%20portrait%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/1463ba6eadd34f8922db63d628b2bd9e/thumb.jpg"
+src="https://louiswain.org/_images/1463ba6eadd34f8922db63d628b2bd9e/2906%20-%201915%201subject%20book%3Aannual1915%20cat%20cat%3Atabby%20color%3Agrey%20court%20humanised%20indoors%20meta%3Ahas_source%20meta%3Aourscan%20portrait%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/1463ba6eadd34f8922db63d628b2bd9e/thumb.jpg"
 alt="The judge always has his own way"
 caption="The judge always has his own way"
 >}}
@@ -1318,7 +1318,7 @@ This brings the total number of registered designs to nineteen. Keegan suggests 
 
 Curiously, the confusion is also apparent in Wain's own biographical entries in *Who's Who*. Earlier editions mention nineteen designs, whereas in the 1923 edition this number was inexplicably reduced to nine, a figure that was subsequently carried over into later editions. Both Dale's biography and these later entries may have contributed to the widespread belief that the series consisted of only nine designs.
 
-There is, however, a further distinction to be made between the number of registered designs and the number of actual ceramic models. One of the registered designs was used to produce two substantially different models: a [large version](https://beta.distin.org/ceramics/view/8) and a [small version](https://beta.distin.org/ceramics/view/9).
+There is, however, a further distinction to be made between the number of registered designs and the number of actual ceramic models. One of the registered designs was used to produce two substantially different models: a [large version](https://louiswain.org/ceramics/view/8) and a [small version](https://louiswain.org/ceramics/view/9).
 
 The smaller version is consistent with the other small figurines in terms of its manufacturing origins, simpler detailing, and more limited colour palette, while the larger version shares the characteristics of the other large figurines. It therefore makes sense to regard them as two distinct ceramic models, despite their sharing a registered design.
 
@@ -1341,7 +1341,7 @@ align="left"
 
 Interestingly, some of the post-war figurines were apparently rebranded as "Felix" cats, presumably in an attempt to capitalize on the growing popularity of Felix the Cat. Whether Wain himself received any financial benefit from this later production remains unknown.
 
-The original figurines were sometimes decorated with paper stickers in the shape of lucky horseshoes, bearing individual names and amusing slogans. A [1914 advertisement for John Walsh's department store](https://beta.distin.org/article/view/113) also indicates that the large models were available in six different colors. In other words, this was a fairly elaborate commercial venture, with multiple manufacturers, different sizes and color schemes, distinctive branding, and public appearances by the artist himself.
+The original figurines were sometimes decorated with paper stickers in the shape of lucky horseshoes, bearing individual names and amusing slogans. A [1914 advertisement for John Walsh's department store](https://louiswain.org/article/view/113) also indicates that the large models were available in six different colors. In other words, this was a fairly elaborate commercial venture, with multiple manufacturers, different sizes and color schemes, distinctive branding, and public appearances by the artist himself.
 
 Dale describes the figurines without much enthusiasm and suspects that Wain deliberately made them as provocative and absurd as possible in order to attract attention. For our purposes, however, they are interesting for another reason: before the outbreak of the First World War, Wain was already quite consciously experimenting with unusual, distorted, and "futuristic" cat images. So the strangeness of his later work does not by itself give us any convenient scale of the artist's mental condition.
 
@@ -1357,7 +1357,7 @@ align="left"
 
 Although the outbreak of the First World War is often presented as having effectively put an end to Wain's ceramic venture, contemporary advertisements suggest a somewhat more complicated picture.
 
-For example, an advertisement published in the American newspaper [Cleveland Leader on 6 June 1915](https://beta.distin.org/article/view/180) offered Wain's creations under the heading "Good Luck Flower Vases":
+For example, an advertisement published in the American newspaper [Cleveland Leader on 6 June 1915](https://louiswain.org/article/view/180) offered Wain's creations under the heading "Good Luck Flower Vases":
 
 > Weird effects in the Futurist style designed by Louis Wain. Their charm lies largely in their unusualness and vivid colorings.
 >
@@ -1365,7 +1365,7 @@ For example, an advertisement published in the American newspaper [Cleveland Lea
 
 The figurines were advertised by the Jones Russell Company in Cleveland, Ohio, at one dollar each. Rather than presenting them as works of art or collectors' items, the retailer emphasized their practical use as decorative flower vases.
 
-An even more interesting advertisement appeared in the New Zealand newspaper [Wellington Dominion on 31 October 1916](https://beta.distin.org/article/view/179), more than two years after the outbreak of the war. The Wellington department store Kirkcaldie & Stains announced a special display of Wain's ceramics in its china department:
+An even more interesting advertisement appeared in the New Zealand newspaper [Wellington Dominion on 31 October 1916](https://louiswain.org/article/view/179), more than two years after the outbreak of the war. The Wellington department store Kirkcaldie & Stains announced a special display of Wain's ceramics in its china department:
 
 > In our China Department we are making a unique display of the popular Lucky Cats—each one is signed by the well-known ceramic artist, Louis Wain. These good luck mascots for the home are in grand variety—Mystic Cats, Master Cats, Maul-tease Cats; Futurist Cats; Good-luck Cats; Mascot Cats, Purrsian Cats; Sphinx Cats.
 
@@ -1391,7 +1391,7 @@ align="left"
 
 In 1914 several troubles hit Wain at once. According to a story that spread later, a large shipment of his "futurist cats" sent to America was lost when the vessel carrying them was torpedoed by a German submarine. However, as we shall see, the early sources tell a somewhat different story, and the American destination appears in Dale's biography merely as a hypothesis.
 
-I was able to locate an early account of this supposed incident in the 18 December 1925 issue of **Time & Tide**, in a biographical article entitled ["Personalities and Power: Louis Wain"](https://beta.distin.org/article/view/112). The relevant passage reads as follows:
+I was able to locate an early account of this supposed incident in the 18 December 1925 issue of **Time & Tide**, in a biographical article entitled ["Personalities and Power: Louis Wain"](https://louiswain.org/article/view/112). The relevant passage reads as follows:
 
 > A cargo of futurist china cats designed by the artist for various firms and manufactured abroad was torpedoed.
 
@@ -1401,7 +1401,7 @@ Thus, we can establish that the story was already circulating in December 1925, 
 
 As noted earlier, the Time & Tide article contains several identifiable biographical inaccuracies, so its account of the incident should also be treated with caution.
 
-Thanks to the Catland researchers, I subsequently came across another, considerably more interesting account of the incident. It appeared in the **Daily Express** on 18 May 1931, in an article entitled ["Sisters' Fight to Save Famous Artist's Home"](https://beta.distin.org/article/view/173).
+Thanks to the Catland researchers, I subsequently came across another, considerably more interesting account of the incident. It appeared in the **Daily Express** on 18 May 1931, in an article entitled ["Sisters' Fight to Save Famous Artist's Home"](https://louiswain.org/article/view/173).
 
 The journalist had personally visited the Wain family home in Brondesbury and interviewed Claire Wain about her brother's career, illness, and financial difficulties. While describing the collection of some three hundred cat figurines kept in the house, the journalist writes:
 
@@ -1470,9 +1470,9 @@ Another episode is much better documented. On 7 October 1914, Louis Wain fell in
 
 {{< gallery
 
-src="https://catland.distin.org/_images/0b4ae63fe78e971a3dc6efbea1c82e88/4127%20-%202subjects%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20color%3Abrown%20fishing%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20outdoors%20signature%20smiling%20smoking.jpg"
+src="https://louiswain.org/_images/0b4ae63fe78e971a3dc6efbea1c82e88/4127%20-%202subjects%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20color%3Abrown%20fishing%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20outdoors%20signature%20smiling%20smoking.jpg"
 
-preview="https://catland.distin.org/_thumbs/0b4ae63fe78e971a3dc6efbea1c82e88/thumb.jpg"
+preview="https://louiswain.org/_thumbs/0b4ae63fe78e971a3dc6efbea1c82e88/thumb.jpg"
 
 alt="Fishing"
 
@@ -1499,8 +1499,8 @@ Some interesting details of Wain's financial troubles can also be found in the p
 We have already discussed the possible identity of this company in connection with Wain's Swiss oil burner patent. The reference to a cinema contract, however, is particularly interesting in light of his subsequent experiments with animation. If the author's account is accurate, an opportunity to work in the film industry had already presented itself to Wain in 1914. Unfortunately, the article does not identify the parties involved in the project.
 
 {{< gallery
-src="https://catland.distin.org/_images/19d5bc7b52085b9f6ee22590ca26c2e4/4122%20-%201subject%20cat%20cat%3Atabby%20color%3Agrey%20flower%20insect%20insect%3Abutterfly%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20outdoors%20realistic%20signature%20smiling.jpg"
-preview="https://catland.distin.org/_thumbs/19d5bc7b52085b9f6ee22590ca26c2e4/thumb.jpg"
+src="https://louiswain.org/_images/19d5bc7b52085b9f6ee22590ca26c2e4/4122%20-%201subject%20cat%20cat%3Atabby%20color%3Agrey%20flower%20insect%20insect%3Abutterfly%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20outdoors%20realistic%20signature%20smiling.jpg"
+preview="https://louiswain.org/_thumbs/19d5bc7b52085b9f6ee22590ca26c2e4/thumb.jpg"
 alt="Watching the Butterfly"
 caption="Watching the Butterfly"
 >}}
@@ -1524,8 +1524,8 @@ More generally, various sources repeatedly describe Wain as having no business s
 ## The final years before hospitalization
 
 {{< gallery
-  src="https://catland.distin.org/_images/7179edb6e69e93ebcd652d986e13bfe2/1950%20-%20bird%20bird%3ACanary%20bird%3Aowl%20cat%20cat%3Atabby%20clothes%20color%3Abrown%20color%3Agreen%20color%3Ayellow%20frightened%20humanised%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20moon%20night%20outdoors%20profile%20smiling.jpg"
-  preview="https://catland.distin.org/_thumbs/7179edb6e69e93ebcd652d986e13bfe2/thumb.jpg"
+  src="https://louiswain.org/_images/7179edb6e69e93ebcd652d986e13bfe2/1950%20-%20bird%20bird%3ACanary%20bird%3Aowl%20cat%20cat%3Atabby%20clothes%20color%3Abrown%20color%3Agreen%20color%3Ayellow%20frightened%20humanised%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20moon%20night%20outdoors%20profile%20smiling.jpg"
+  preview="https://louiswain.org/_thumbs/7179edb6e69e93ebcd652d986e13bfe2/thumb.jpg"
   alt="Title unknown"
   caption="Title unknown"
 >}}
@@ -1554,7 +1554,7 @@ As for the animation project itself, Pearson recalls:
 
 There is a certain irony here. Wain, who was renowned for his extraordinary speed when producing individual drawings, apparently found the process of creating animated sequences considerably more demanding.
 
-Another particularly interesting account was located by Keegan in a newspaper article entitled ["Makers of the Moving Picture Industry: Early Struggles of Cinema Pioneers"](https://beta.distin.org/article/view/189), published shortly after Wain's death in 1939 (*Portsmouth Evening News*, 21 July 1939).
+Another particularly interesting account was located by Keegan in a newspaper article entitled ["Makers of the Moving Picture Industry: Early Struggles of Cinema Pioneers"](https://louiswain.org/article/view/189), published shortly after Wain's death in 1939 (*Portsmouth Evening News*, 21 July 1939).
 
 The article contains an interview with Harvey Harrison, a cameraman who had worked with Wain for a considerable period during the early days of his animation experiments. Harrison provides some rather unusual details about their working arrangements:
 
@@ -1605,7 +1605,7 @@ From 7 December 1972 to 14 January 1973, the Victoria and Albert Museum in Londo
 
 > An exhibition of Louis Wain's paintings, drawings, illustrated books, ceramics, postcards and animated cartoons.
 
-Even more interesting information can be found in [the booklet accompanying the exhibition, written by Brian Reade](https://beta.distin.org/book/read/31), which Keegan has digitised and made available through Catland.
+Even more interesting information can be found in [the booklet accompanying the exhibition, written by Brian Reade](https://louiswain.org/book/read/31), which Keegan has digitised and made available through Catland.
 
 Reade mentions that a portion of one of Wain's animated films, depicting the adventures of a dog, had survived in the possession of the Mortner family, along with a collection of puppets made by Wain. The surviving film fragment was subsequently given to Reade himself.
 
@@ -1648,9 +1648,9 @@ After the war, the publisher Valentine & Sons attempted something of a comeback 
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/9db756ca6c4b81f826c0dc6339dd1367/18%20-%20bird%20bird%3Aduck%20black_and_white%20carrying%20cat%20cat%3Atuxedo%20clothes%3Ahat%20color%3Awhite%20cow%20drinking%20house%20humanised%20kitten%20landscape%20manysubjects%20meta%3Aneedsyear%20newspaper%20outdoors%20profile%20reading%20sign%20signature%20smoking%20sports%20sports%3Acricket%20sports%3Agolf%20train.jpg"
+  src="https://louiswain.org/_images/9db756ca6c4b81f826c0dc6339dd1367/18%20-%20bird%20bird%3Aduck%20black_and_white%20carrying%20cat%20cat%3Atuxedo%20clothes%3Ahat%20color%3Awhite%20cow%20drinking%20house%20humanised%20kitten%20landscape%20manysubjects%20meta%3Aneedsyear%20newspaper%20outdoors%20profile%20reading%20sign%20signature%20smoking%20sports%20sports%3Acricket%20sports%3Agolf%20train.jpg"
 
-  preview="https://catland.distin.org/_thumbs/9db756ca6c4b81f826c0dc6339dd1367/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/9db756ca6c4b81f826c0dc6339dd1367/thumb.jpg"
 
   alt="Golfing Cats"
 
@@ -1677,8 +1677,8 @@ Eventually, the family could no longer cope. Doctors were called in, and on 16 J
 ## When did the illness begin
 
 {{< gallery
-src="https://catland.distin.org/_images/5eed3b4372e202b2473a70d02948fee8/2283%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20meta%3Ahas_source%20meta%3Aneedsyear%20portrait%20realistic%20signature.png"
-preview="https://catland.distin.org/_thumbs/5eed3b4372e202b2473a70d02948fee8/thumb.jpg"
+src="https://louiswain.org/_images/5eed3b4372e202b2473a70d02948fee8/2283%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20clothes%3Ahat%20color%3Abrown%20meta%3Ahas_source%20meta%3Aneedsyear%20portrait%20realistic%20signature.png"
+preview="https://louiswain.org/_thumbs/5eed3b4372e202b2473a70d02948fee8/thumb.jpg"
 alt="The Feathered Hat"
 caption="The Feathered Hat"
 align="left"
@@ -1708,9 +1708,9 @@ Wain does, however, appear in several surviving registers covering his admission
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/692729fa37e980c5bdb6e18d461315e4/4116%20-%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablack%20color%3Awhite%20gnome%20house%20humanised%20kitten%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20music%3Adrum%20music%3Awind%20outdoors%20profile%20signature%20smiling%20subject%3Amusic%20subject%3Atheatre%20waving.jpg"
+  src="https://louiswain.org/_images/692729fa37e980c5bdb6e18d461315e4/4116%20-%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abowtie%20clothes%3Apointed_hat%20color%3Ablack%20color%3Awhite%20gnome%20house%20humanised%20kitten%20manysubjects%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20music%3Adrum%20music%3Awind%20outdoors%20profile%20signature%20smiling%20subject%3Amusic%20subject%3Atheatre%20waving.jpg"
 
-  preview="https://catland.distin.org/_thumbs/692729fa37e980c5bdb6e18d461315e4/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/692729fa37e980c5bdb6e18d461315e4/thumb.jpg"
 
   alt="The Punch and Judy Show"
 
@@ -1779,8 +1779,8 @@ The following details can be made out in Louis Wain's entry under number 6272:
 ## Life at Springfield
 
 {{< gallery
-src="https://catland.distin.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
-preview="https://catland.distin.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
+src="https://louiswain.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
+preview="https://louiswain.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
 alt="In All Eyes!"
 caption="In All Eyes!"
 align="left"
@@ -1812,9 +1812,9 @@ The final Springfield document is the register of patient discharges and transfe
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/a903b6710f6e5125e4ca911c9d291a4a/4115%20-%2010subjects%20book_item%20caption%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abonnet%20clothes%3Abowtie%20clothes%3Amonocle%20clothes%3Apointed_hat%20color%3Abrown%20color%3Aorange%20crying%20eating%20humanised%20indoors%20ink%20kitten%20map%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20profile%20reading%20school%20sign%20smiling%20tongue_out%20unhappy%20writing.jpg"
+  src="https://louiswain.org/_images/a903b6710f6e5125e4ca911c9d291a4a/4115%20-%2010subjects%20book_item%20caption%20cat%20cat%3Acalico%20cat%3Atabby%20cat%3Atuxedo%20clothes%3Abonnet%20clothes%3Abowtie%20clothes%3Amonocle%20clothes%3Apointed_hat%20color%3Abrown%20color%3Aorange%20crying%20eating%20humanised%20indoors%20ink%20kitten%20map%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20profile%20reading%20school%20sign%20smiling%20tongue_out%20unhappy%20writing.jpg"
 
-  preview="https://catland.distin.org/_thumbs/a903b6710f6e5125e4ca911c9d291a4a/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/a903b6710f6e5125e4ca911c9d291a4a/thumb.jpg"
 
   alt="The Naughty Puss"
 
@@ -1836,9 +1836,9 @@ The document therefore gives us a clear end point for Wain's stay at Springfield
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/41f05b6aa1b6c532923baefb60f5e14d/4181%20-%207subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20fruit%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20profile%20signature%20smiling.jpg"
+  src="https://louiswain.org/_images/41f05b6aa1b6c532923baefb60f5e14d/4181%20-%207subjects%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20color%3Aorange%20fruit%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20profile%20signature%20smiling.jpg"
 
-  preview="https://catland.distin.org/_thumbs/41f05b6aa1b6c532923baefb60f5e14d/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/41f05b6aa1b6c532923baefb60f5e14d/thumb.jpg"
 
   alt="In the Vineyard"
 
@@ -1898,9 +1898,9 @@ Even this brief summary gives us several interesting details. First, the medical
 
 {{< gallery
 
-src="https://catland.distin.org/_images/97ab5bf4645902460d75cdafceef6dbe/8756%20-%203subjects%20bird%20bird%3Achicken%20biting%20book%20book%3Athe_cat_scouts%20cane%20cat%20clothes%20clothes%3Ahat%20color%3Abrown%20color%3Agrey%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
+src="https://louiswain.org/_images/97ab5bf4645902460d75cdafceef6dbe/8756%20-%203subjects%20bird%20bird%3Achicken%20biting%20book%20book%3Athe_cat_scouts%20cane%20cat%20clothes%20clothes%3Ahat%20color%3Abrown%20color%3Agrey%20humanised%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20profile%20shadow%20signature%20smiling%20unhappy.jpg"
 
-preview="https://catland.distin.org/_thumbs/97ab5bf4645902460d75cdafceef6dbe/thumb.jpg"
+preview="https://louiswain.org/_thumbs/97ab5bf4645902460d75cdafceef6dbe/thumb.jpg"
 
 alt="A Peck of Troubles"
 
@@ -1916,9 +1916,9 @@ Finally, the diagnosis written in the record is paraphrenia. That is the word ac
 
 {{< gallery
 
-src="https://catland.distin.org/_images/0dcca1ce171ce884304570baf4308f3a/4%20-%201subject%20cat%20cat%3Atabby%20cat%3Atommy_catkins%20clothes%3Ahat%20color%3Abrown%20gun%20humanised%20meta%3Aneedsyear%20meta%3Aupscaled%20meta%3Awallpaper%20outdoors%20signature%20smoking%20subject%3Awar.jpg"
+src="https://louiswain.org/_images/0dcca1ce171ce884304570baf4308f3a/4%20-%201subject%20cat%20cat%3Atabby%20cat%3Atommy_catkins%20clothes%3Ahat%20color%3Abrown%20gun%20humanised%20meta%3Aneedsyear%20meta%3Aupscaled%20meta%3Awallpaper%20outdoors%20signature%20smoking%20subject%3Awar.jpg"
 
-preview="https://catland.distin.org/_thumbs/0dcca1ce171ce884304570baf4308f3a/thumb.jpg"
+preview="https://louiswain.org/_thumbs/0dcca1ce171ce884304570baf4308f3a/thumb.jpg"
 
 alt="Entrenched"
 
@@ -1968,9 +1968,9 @@ Patricia Allderidge also notes that some of the surviving accounts of Wain's let
 
 {{< gallery
 
-src="https://catland.distin.org/_images/824d478a6dd1eab65a549346ce332c28/3573%20-%20aggressive%20car%20carrying%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20color%3Awhite%20crying%20dog%20gun%20humanised%20kitten%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20outdoors%20profile%20robbery%20signature%20snow%20subject%3Areligion%20unhappy%20winter.png"
+src="https://louiswain.org/_images/824d478a6dd1eab65a549346ce332c28/3573%20-%20aggressive%20car%20carrying%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20color%3Awhite%20crying%20dog%20gun%20humanised%20kitten%20manysubjects%20meta%3Ahas_source%20meta%3Aneedsyear%20outdoors%20profile%20robbery%20signature%20snow%20subject%3Areligion%20unhappy%20winter.png"
 
-preview="https://catland.distin.org/_thumbs/824d478a6dd1eab65a549346ce332c28/thumb.jpg"
+preview="https://louiswain.org/_thumbs/824d478a6dd1eab65a549346ce332c28/thumb.jpg"
 
 alt="A Highway Robbery"
 
@@ -2014,9 +2014,9 @@ Louis then began refusing to go to bed, reacted strongly when others tried to in
 
 {{< gallery
 
-src="https://catland.distin.org/_images/4c37228f1a8a73a57ca7ca09e0eab789/4278%20-%20abstract%20cat%20color%3Amulti%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20psychedelic%20smiling.jpg"
+src="https://louiswain.org/_images/4c37228f1a8a73a57ca7ca09e0eab789/4278%20-%20abstract%20cat%20color%3Amulti%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20psychedelic%20smiling.jpg"
 
-preview="https://catland.distin.org/_thumbs/4c37228f1a8a73a57ca7ca09e0eab789/thumb.jpg"
+preview="https://louiswain.org/_thumbs/4c37228f1a8a73a57ca7ca09e0eab789/thumb.jpg"
 
 alt="Early Greek"
 
@@ -2074,9 +2074,9 @@ A much fuller entry appears on 17 September 1926:
 
 {{< gallery
 
-src="https://catland.distin.org/_images/ead6a4821e4cec9b76ee2fdc3bb3b593/4133%20-%205subjects%20black_and_white%20cat%20cat%3Atabby%20color%3Ared%20color%3Awhite%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20realistic%20signature%20smiling.jpg"
+src="https://louiswain.org/_images/ead6a4821e4cec9b76ee2fdc3bb3b593/4133%20-%205subjects%20black_and_white%20cat%20cat%3Atabby%20color%3Ared%20color%3Awhite%20kitten%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20realistic%20signature%20smiling.jpg"
 
-preview="https://catland.distin.org/_thumbs/ead6a4821e4cec9b76ee2fdc3bb3b593/thumb.jpg"
+preview="https://louiswain.org/_thumbs/ead6a4821e4cec9b76ee2fdc3bb3b593/thumb.jpg"
 
 alt="A Kitten Line"
 
@@ -2096,9 +2096,9 @@ This is certainly evidence that at least one doctor noticed a change in Wain's s
 
 {{< gallery
 
-src="https://catland.distin.org/_images/0102fc79ba76e00ab6b5357225ad1f93/1468%20-%202subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20indoors%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20realistic%20signature.jpg"
+src="https://louiswain.org/_images/0102fc79ba76e00ab6b5357225ad1f93/1468%20-%202subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Agrey%20indoors%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20realistic%20signature.jpg"
 
-preview="https://catland.distin.org/_thumbs/0102fc79ba76e00ab6b5357225ad1f93/thumb.jpg"
+preview="https://louiswain.org/_thumbs/0102fc79ba76e00ab6b5357225ad1f93/thumb.jpg"
 
 alt="By The Fire"
 
@@ -2163,9 +2163,9 @@ The document is written in fairly neat and even handwriting and is undoubtedly o
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/023c12eea654a75c91fe85165cf58c66/4339%20-%201subject%20cat%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20outdoors%20portrait%20psychedelic%20signature%20unhappy%20wink.jpg"
+  src="https://louiswain.org/_images/023c12eea654a75c91fe85165cf58c66/4339%20-%201subject%20cat%20color%3Abrown%20color%3Aorange%20humanised%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Awallpaper%20napsbury%20outdoors%20portrait%20psychedelic%20signature%20unhappy%20wink.jpg"
 
-  preview="https://catland.distin.org/_thumbs/023c12eea654a75c91fe85165cf58c66/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/023c12eea654a75c91fe85165cf58c66/thumb.jpg"
 
   alt="Title unknown"
 
@@ -2193,9 +2193,9 @@ The file also contains a short separate note dated 9 April 1926, apparently rela
 
 {{< gallery
 
-src="https://catland.distin.org/_images/1ef2bdf473b760af26e7d851d9ac7e65/5638%20-%203subjects%20bird%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20frightened%20house%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20mouse%20napsbury%20outdoors%20profile%20psychedelic%20realistic.jpg"
+src="https://louiswain.org/_images/1ef2bdf473b760af26e7d851d9ac7e65/5638%20-%203subjects%20bird%20cat%20cat%3Atabby%20color%3Ablue%20color%3Abrown%20frightened%20house%20indoors%20meta%3Afeatured%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedsyear%20meta%3Aourscan%20meta%3Ascan_artifact%20mouse%20napsbury%20outdoors%20profile%20psychedelic%20realistic.jpg"
 
-preview="https://catland.distin.org/_thumbs/1ef2bdf473b760af26e7d851d9ac7e65/thumb.jpg"
+preview="https://louiswain.org/_thumbs/1ef2bdf473b760af26e7d851d9ac7e65/thumb.jpg"
 
 alt="Pleasant Daydreams"
 
@@ -2217,9 +2217,9 @@ Despite the decline in his general condition, Dale once again makes a rather str
 
 {{< gallery
 
-src="https://catland.distin.org/_images/2e8a9efb26832fc8cf2b1d96874ef3ec/222%20-%202subjects%20carrying%20cat%20color%3Ayellow%20humanised%20kitten%20meta%3Afeatured%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20psychedelic%20signature%20smiling%20subject%3Afamily.jpg"
+src="https://louiswain.org/_images/2e8a9efb26832fc8cf2b1d96874ef3ec/222%20-%202subjects%20carrying%20cat%20color%3Ayellow%20humanised%20kitten%20meta%3Afeatured%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20outdoors%20psychedelic%20signature%20smiling%20subject%3Afamily.jpg"
 
-preview="https://catland.distin.org/_thumbs/2e8a9efb26832fc8cf2b1d96874ef3ec/thumb.jpg"
+preview="https://louiswain.org/_thumbs/2e8a9efb26832fc8cf2b1d96874ef3ec/thumb.jpg"
 
 alt="Mother with Kitten"
 
@@ -2247,9 +2247,9 @@ The *Daily Express* later reported on the exhibition's success and said that the
 
 {{< gallery
 
-src="https://catland.distin.org/_images/79516adf01f0ba502d238ce33c0609c8/1525%20-%204subjects%20bird%20cat%20cat%3Atabby%20color%3Abrown%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedstitle%20meta%3Aneedsyear%20nature%20outdoors%20realistic%20signature.jpg"
+src="https://louiswain.org/_images/79516adf01f0ba502d238ce33c0609c8/1525%20-%204subjects%20bird%20cat%20cat%3Atabby%20color%3Abrown%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedstitle%20meta%3Aneedsyear%20nature%20outdoors%20realistic%20signature.jpg"
 
-preview="https://catland.distin.org/_thumbs/79516adf01f0ba502d238ce33c0609c8/thumb.jpg"
+preview="https://louiswain.org/_thumbs/79516adf01f0ba502d238ce33c0609c8/thumb.jpg"
 
 alt="Untitled"
 
@@ -2277,9 +2277,9 @@ Even in his final years, Wain continued to work from time to time. The press not
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/0a22213b93d86d2abc829f86e2cff13e/1053%20-%201933%201subject%20book_item%20cat%20cat%3Atabby%20color%3Abrown%20humanised%20indoors%20ink%20meta%3Afeatured%20napsbury%20signature%20smiling%20telephone%20writing.jpg"
+  src="https://louiswain.org/_images/0a22213b93d86d2abc829f86e2cff13e/1053%20-%201933%201subject%20book_item%20cat%20cat%3Atabby%20color%3Abrown%20humanised%20indoors%20ink%20meta%3Afeatured%20napsbury%20signature%20smiling%20telephone%20writing.jpg"
 
-  preview="https://catland.distin.org/_thumbs/0a22213b93d86d2abc829f86e2cff13e/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/0a22213b93d86d2abc829f86e2cff13e/thumb.jpg"
 
   alt="Dr. Alan Barham Carter As A Cat"
 
@@ -2295,9 +2295,9 @@ Moreover, many features of Louis's personality long before his hospitalization �
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/c3c705f0ae7bae7f1403b3ed1cbfe522/24%20-%201934%201subject%20book_item%20cat%20cat%3Atabby%20color%3Ablue%20meta%3Ahas_source%20napsbury%20portrait%20smiling.png"
+  src="https://louiswain.org/_images/c3c705f0ae7bae7f1403b3ed1cbfe522/24%20-%201934%201subject%20book_item%20cat%20cat%3Atabby%20color%3Ablue%20meta%3Ahas_source%20napsbury%20portrait%20smiling.png"
 
-  preview="https://catland.distin.org/_thumbs/c3c705f0ae7bae7f1403b3ed1cbfe522/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/c3c705f0ae7bae7f1403b3ed1cbfe522/thumb.jpg"
 
   alt="Pensive Puss, 1934"
 
@@ -2319,9 +2319,9 @@ The same applies to Wain's earlier theories. There is certainly an intriguing co
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/8253ccad350742bf3f92898bf9ebb229/2059%20-%205subjects%20carrying%20cat%20christmas%20clothes%20clothes%3Apointed_hat%20color%3Aorange%20color%3Awhite%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedsyear%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
+  src="https://louiswain.org/_images/8253ccad350742bf3f92898bf9ebb229/2059%20-%205subjects%20carrying%20cat%20christmas%20clothes%20clothes%3Apointed_hat%20color%3Aorange%20color%3Awhite%20house%20humanised%20kitten%20meta%3Ahas_source%20meta%3Alowquality%20meta%3Aneedsyear%20napsbury%20outdoors%20plum_pudding%20profile%20smiling%20toy.jpg"
 
-  preview="https://catland.distin.org/_thumbs/8253ccad350742bf3f92898bf9ebb229/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/8253ccad350742bf3f92898bf9ebb229/thumb.jpg"
 
   alt="Cats' Christmas. Allderidge dates this painting to 1935. Note that this image appears to have been flipped horizontally for some reason"
 
@@ -2339,9 +2339,9 @@ This fits particularly well with the Bethlem case record itself. There, two thin
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/6742fb017d02bd53432a397056621c17/1587%20-%201subject%20cat%20color%3Amulti%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20napsbury%20portrait%20profile%20psychedelic%20signature.jpg"
+  src="https://louiswain.org/_images/6742fb017d02bd53432a397056621c17/1587%20-%201subject%20cat%20color%3Amulti%20meta%3Afrom_beetles%20meta%3Ahas_source%20meta%3Aneedstitle%20meta%3Aneedsyear%20meta%3Aourscan%20napsbury%20portrait%20profile%20psychedelic%20signature.jpg"
 
-  preview="https://catland.distin.org/_thumbs/6742fb017d02bd53432a397056621c17/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/6742fb017d02bd53432a397056621c17/thumb.jpg"
 
   alt="Title and date unknown"
 
@@ -2367,9 +2367,9 @@ In the reply, a member of the hospital staff reported that Wain had remained abs
 
 {{< gallery
 
-  src="https://catland.distin.org/_images/edada19af4291007db076c2b13b2e0ad/1157%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Abrown%20flower%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20portrait%20signature%20smiling.jpg"
+  src="https://louiswain.org/_images/edada19af4291007db076c2b13b2e0ad/1157%20-%201subject%20cat%20cat%3Atabby%20clothes%3Abowtie%20color%3Abrown%20flower%20humanised%20meta%3Aneedsyear%20meta%3Awallpaper%20napsbury%20portrait%20signature%20smiling.jpg"
 
-  preview="https://catland.distin.org/_thumbs/edada19af4291007db076c2b13b2e0ad/thumb.jpg"
+  preview="https://louiswain.org/_thumbs/edada19af4291007db076c2b13b2e0ad/thumb.jpg"
 
   alt="Happy Flower Cat, 1933"
 
@@ -2393,9 +2393,9 @@ Carstairs worked at the Maudsley Hospital, where Maclay had also worked, and bec
 
 {{< gallery
 
-src="https://catland.distin.org/_images/3863313cbb3b4ab95c35ee48dcfd376c/1500%20-%201subject%20caption%20cat%20clothes%3Abowtie%20color%3Ablack%20humanised%20indoors%20ink%20meta%3Ahas_source%20meta%3Aneedsyear%20postcard%20smiling%20writing.jpg"
+src="https://louiswain.org/_images/3863313cbb3b4ab95c35ee48dcfd376c/1500%20-%201subject%20caption%20cat%20clothes%3Abowtie%20color%3Ablack%20humanised%20indoors%20ink%20meta%3Ahas_source%20meta%3Aneedsyear%20postcard%20smiling%20writing.jpg"
 
-preview="https://catland.distin.org/_thumbs/3863313cbb3b4ab95c35ee48dcfd376c/thumb.jpg"
+preview="https://louiswain.org/_thumbs/3863313cbb3b4ab95c35ee48dcfd376c/thumb.jpg"
 
 alt="Just a Few Lines"
 
