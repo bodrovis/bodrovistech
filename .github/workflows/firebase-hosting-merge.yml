@@ -36,6 +36,7 @@ jobs:
         uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf
         with:
           hugo-version: "latest"
+          dart-sass-version: "2.3.0"
 
       - name: Install npm dependencies
         run: npm ci --ignore-scripts
