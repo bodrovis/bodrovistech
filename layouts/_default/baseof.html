@@ -20,6 +20,13 @@
 
   {{ block "footer" . }}
   {{ end }}
+
+  {{ if hugo.IsProduction -}}
+    <script type='module'
+            src='https://static.cloudflareinsights.com/beacon.min.js'
+            data-cf-beacon='{"token": "bf7848716947430bb7c8694117738318"}'>
+    </script>
+  {{-end }}
 </body>
 
 </html>
