@@ -4,7 +4,6 @@ draft: false
 meta_desc: "What do we actually know about Louis Wain's illness? We compare his biography, medical records, archival documents, and the story behind the famous kaleidoscopic cats."
 date: 2026-08-28T01:00:00
 tags:
-- personal
 - Louis Wain
 ---
 
