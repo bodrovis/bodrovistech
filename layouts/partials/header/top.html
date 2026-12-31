@@ -1,22 +1,69 @@
 <header class="menu-header">
   <div id="main-top-block" class="light_gradient">
-    <nav>
-      <a href="{{ "/" | relURL }}" class="icon icon-home" title="Homepage"></a>
-      <a class="icon icon-book" title="Blog" href="{{ "/blog" | relURL }}"></a>
-      <a class="icon icon-tags" title="Tags" href="{{ "/tags" | relURL }}"></a>
-      <a class="icon icon-search with-spacer" title="Search" href="{{ "/search" | relURL }}"></a>
+    <nav aria-label="Main navigation">
+      <a
+        href="{{ "/" | relURL }}"
+        class="icon icon-home"
+        title="Homepage"
+        aria-label="Homepage"
+      ></a>
 
-      <a class="icon icon-github" title="GitHub" href="https://github.com/bodrovis" target="_blank"
-        rel="noopener noreferrer"></a>
+      <a
+        href="{{ "/blog" | relURL }}"
+        class="icon icon-book"
+        title="Blog"
+        aria-label="Blog"
+      ></a>
 
-      <a class="icon icon-youtube" title="YouTube" href="https://www.youtube.com/@IlyaBodrovKrukowski" target="_blank"
-        rel="noopener noreferrer"></a>
+      <a
+        href="{{ "/tags" | relURL }}"
+        class="icon icon-tags"
+        title="Tags"
+        aria-label="Tags"
+      ></a>
 
-      <a class="icon icon-telegram" title="Telegram" href="https://t.me/dev_in_ruby_colors" target="_blank"
-        rel="noopener noreferrer"></a>
+      <a
+        href="{{ "/search" | relURL }}"
+        class="icon icon-search with-spacer"
+        title="Search"
+        aria-label="Search"
+      ></a>
 
-      <a class="icon icon-linkedin" title="LinkedIn" href="https://linkedin.com/in/bodrovis" target="_blank"
-        rel="noopener noreferrer"></a>
+      <a
+        href="https://github.com/bodrovis"
+        class="icon icon-github"
+        title="GitHub"
+        aria-label="GitHub"
+        target="_blank"
+        rel="noopener noreferrer"
+      ></a>
+
+      <a
+        href="https://www.youtube.com/@IlyaBodrovKrukowski"
+        class="icon icon-youtube"
+        title="YouTube"
+        aria-label="YouTube"
+        target="_blank"
+        rel="noopener noreferrer"
+      ></a>
+
+      <a
+        href="https://t.me/dev_in_ruby_colors"
+        class="icon icon-telegram"
+        title="Telegram"
+        aria-label="Telegram"
+        target="_blank"
+        rel="noopener noreferrer"
+      ></a>
+
+      <a
+        href="https://linkedin.com/in/bodrovis"
+        class="icon icon-linkedin"
+        title="LinkedIn"
+        aria-label="LinkedIn"
+        target="_blank"
+        rel="noopener noreferrer"
+      ></a>
     </nav>
   </div>
 
@@ -27,7 +74,7 @@
           src="{{ .RelPermalink }}"
           width="{{ .Width }}"
           height="{{ .Height }}"
-          alt="Ilya Krukowski logo"
+          alt=""
           class="img-logo"
         >
       {{ end }}

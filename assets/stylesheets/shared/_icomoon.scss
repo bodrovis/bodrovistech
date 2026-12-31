@@ -4,23 +4,24 @@
     url("/fonts/icomoon.woff2?5ucb3y") format("woff2"),
     url("/fonts/icomoon.woff?5ucb3y") format("woff");
 
-  font-weight: normal;
+  font-weight: 400;
   font-style: normal;
   font-display: block;
 }
 
-[class^="icon-"],
-[class*=" icon-"] {
-  font-family: "icomoon" !important;
-
-  font-style: normal;
-  font-weight: normal;
-  font-variant: normal;
-  text-transform: none;
+:is([class^="icon-"], [class*=" icon-"]) {
   line-height: 1;
 
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  &::before {
+    font-family: "icomoon";
+    font-style: normal;
+    font-weight: 400;
+    font-variant: normal;
+    text-transform: none;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 }
 
 .icon-tags::before {

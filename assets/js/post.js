@@ -2,171 +2,189 @@ function ready(fn) {
   if (document.readyState !== 'loading') {
     fn();
   } else {
-    document.addEventListener('DOMContentLoaded', fn);
+    document.addEventListener('DOMContentLoaded', fn, { once: true });
   }
 }
 
-ready(function () {
-  var body = document.body;
-  var galleryDialog = null;
-  var galleryContent = null;
+ready(() => {
+  const body = document.body;
+
+  let galleryDialog = null;
+  let galleryContent = null;
+  let previousBodyOverflow = null;
+
+  /* ===== IMAGE GALLERY ===== */
 
   function ensureGalleryDialog() {
     if (galleryDialog) return;
 
-    galleryDialog = document.createElement('div');
+    galleryDialog = document.createElement('dialog');
     galleryDialog.className = 'dialog js-image-dialog';
-    galleryDialog.setAttribute('role', 'dialog');
-    galleryDialog.setAttribute('aria-modal', 'true');
+    galleryDialog.setAttribute('aria-label', 'Image preview');
 
-    galleryDialog.innerHTML =
-      '<a href="#" class="js-close-gallery close-dialog" aria-label="Close gallery">&times;</a>' +
-      '<div class="dialog-content"></div>';
+    galleryDialog.innerHTML = `
+      <button
+        type="button"
+        class="js-close-gallery close-dialog"
+        aria-label="Close gallery"
+        autofocus
+      >
+        &times;
+      </button>
+
+      <div class="dialog-content"></div>
+    `;
 
     galleryContent = galleryDialog.querySelector('.dialog-content');
+
+    galleryDialog
+      .querySelector('.js-close-gallery')
+      .addEventListener('click', () => galleryDialog.close());
+
+    galleryDialog.addEventListener('click', (e) => {
+      if (e.target === galleryDialog) {
+        galleryDialog.close();
+      }
+    });
+
+    galleryDialog.addEventListener('close', () => {
+      if (galleryDialog.open) return;
+
+      if (previousBodyOverflow !== null) {
+        body.style.overflow = previousBodyOverflow;
+        previousBodyOverflow = null;
+      }
+
+      galleryContent.replaceChildren();
+    });
 
     body.appendChild(galleryDialog);
   }
 
-  function closeGallery() {
-    if (!galleryDialog || galleryDialog.style.display === 'none') {
-      return;
-    }
-
-    galleryDialog.style.display = 'none';
-    body.style.overflow = '';
-  }
-
-  function openGallery(href, preview, caption) {
+  function openGallery(href, preview, caption, alt) {
     ensureGalleryDialog();
 
-    galleryContent.innerHTML = '';
-
-    var img = document.createElement('img');
-    img.alt = caption;
+    const img = document.createElement('img');
+    img.alt = alt;
+    img.hidden = !preview;
 
     if (preview) {
       img.src = preview;
     }
 
-    var loader = document.createElement('div');
+    const loader = document.createElement('div');
     loader.className = 'gallery-loader';
     loader.setAttribute('role', 'status');
     loader.textContent = 'Loading full image…';
 
-    var p = null;
+    galleryContent.replaceChildren(img, loader);
 
     if (caption) {
-      p = document.createElement('p');
+      const p = document.createElement('p');
       p.textContent = caption;
+      galleryContent.append(p);
     }
 
-    galleryContent.appendChild(img);
-    galleryContent.appendChild(loader);
+    if (!galleryDialog.open) {
+      galleryDialog.showModal();
 
-    if (p) {
-      galleryContent.appendChild(p);
+      if (previousBodyOverflow === null) {
+        previousBodyOverflow = body.style.overflow;
+      }
+
+      body.style.overflow = 'hidden';
     }
 
-    var fullImage = new Image();
+    const fullImage = new Image();
 
-    fullImage.addEventListener('load', function () {
-      img.src = href;
+    fullImage.addEventListener('load', () => {
+      if (!galleryDialog.open || !img.isConnected) return;
+
+      img.src = fullImage.src;
+      img.hidden = false;
       loader.remove();
-    });
+    }, { once: true });
 
-    fullImage.addEventListener('error', function () {
+    fullImage.addEventListener('error', () => {
+      if (!galleryDialog.open || !img.isConnected) return;
+
+      loader.classList.add('is-error');
       loader.textContent = 'Could not load full image.';
-    });
+    }, { once: true });
 
     fullImage.src = href;
-
-    galleryDialog.style.display = 'flex';
-    body.style.overflow = 'hidden';
   }
 
-  document.addEventListener('click', function (e) {
-    var target = e.target.closest('.js-show-gallery');
+  document.addEventListener('click', (e) => {
+    if (!(e.target instanceof Element)) return;
 
-    if (!target) {
+    const target = e.target.closest('.js-show-gallery');
+
+    if (!target || !target.href || e.defaultPrevented) return;
+
+    // Preserve native browser behavior for modified clicks.
+    if (
+      e.button !== 0 ||
+      e.ctrlKey ||
+      e.metaKey ||
+      e.shiftKey ||
+      e.altKey
+    ) {
+      return;
+    }
+
+    // Fall back to the original link in unsupported browsers.
+    if (
+      typeof HTMLDialogElement === 'undefined' ||
+      typeof HTMLDialogElement.prototype.showModal !== 'function'
+    ) {
       return;
     }
 
     e.preventDefault();
 
-    var href = target.getAttribute('href');
-    var preview = target.dataset.preview || '';
-    var caption = target.dataset.caption || '';
+    const href = target.href;
+    const preview = target.dataset.preview || '';
+    const caption = target.dataset.caption || '';
+    const alt = target.querySelector('img')?.getAttribute('alt')
+      ?? caption;
 
-    openGallery(href, preview, caption);
-  }, false);
-
-  document.addEventListener('click', function (e) {
-    if (!galleryDialog || galleryDialog.style.display === 'none') {
-      return;
-    }
-
-    if (e.target.closest('.js-close-gallery')) {
-      e.preventDefault();
-      closeGallery();
-      return;
-    }
-
-    if (e.target === galleryDialog) {
-      closeGallery();
-    }
-  }, false);
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') {
-      closeGallery();
-    }
+    openGallery(href, preview, caption, alt);
   });
 
-  document.addEventListener('click', function (e) {
-    var target = e.target.closest('.js-show-source');
+  /* ===== SOURCE CITATIONS ===== */
 
-    if (!target) {
-      return;
-    }
+  document.addEventListener('click', (e) => {
+    if (!(e.target instanceof Element)) return;
+
+    const target = e.target.closest('.js-show-source');
+
+    if (!target) return;
 
     e.preventDefault();
 
-    var citation = target.closest('.source-citation');
+    const citation = target.closest('.source-citation');
+    const content = citation?.querySelector('.source-content');
 
-    if (!citation) {
-      return;
-    }
+    if (!content) return;
 
-    var content = citation.querySelector('.source-content');
+    const isOpen = !content.hidden;
 
-    if (!content) {
-      return;
-    }
-
-    var isOpen = !content.hidden;
-
-    var openedSources = document.querySelectorAll(
+    document.querySelectorAll(
       '.source-content:not([hidden])'
-    );
-
-    openedSources.forEach(function (source) {
+    ).forEach((source) => {
       source.hidden = true;
 
-      var parent = source.closest('.source-citation');
+      const link = source
+        .closest('.source-citation')
+        ?.querySelector('.js-show-source');
 
-      if (parent) {
-        var link = parent.querySelector('.js-show-source');
-
-        if (link) {
-          link.setAttribute('aria-expanded', 'false');
-        }
-      }
+      link?.setAttribute('aria-expanded', 'false');
     });
 
     if (!isOpen) {
       content.hidden = false;
       target.setAttribute('aria-expanded', 'true');
     }
-  }, false);
+  });
 });

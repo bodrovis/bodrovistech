@@ -1,0 +1,33 @@
+@use "./shared/shared";
+@use "sass:color";
+
+html {
+  font-size: 100%;
+  scrollbar-gutter: stable;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: shared.$lightgrey;
+  font-size: 1rem;
+  overflow-wrap: break-word;
+  @include shared.font_body();
+}
+
+:where(img, picture, video, canvas) {
+  max-inline-size: 100%;
+}
+
+:where(input, button, textarea, select) {
+  font: inherit;
+}
+
+::selection {
+  background-color: color.adjust(#ccc, $lightness: -5%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}

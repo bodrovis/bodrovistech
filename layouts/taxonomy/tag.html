@@ -1,57 +1,39 @@
 {{ define "css" }}
-<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" media="print"
-  onload="this.media='all'">
-<noscript>
-  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-</noscript>
-{{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/posts.scss") }}
+  {{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/posts.scss") }}
 {{ end }}
 
-{{ define "main_title" }}Tags | Ilya Krukowski{{end}}
 {{ define "main" }}
-{{ partial "header/top.html" . }}
+  {{ partial "header/top.html" . }}
 
-<main id="content">
-  <section class="preamble">
-    <h3>Posts tagged with "{{ .Title }}"</h3>
-    <p>Total posts: {{ len .Pages }}</p>
-    <p><a href="{{ "/tags" | relURL }}">View all tags</a></p>
-  </section>
+  {{ $pages := .Pages.ByDate }}
 
-  <div id="posts-list">
+  {{ if ne (.Params.sort_order | default "desc") "asc" }}
+    {{ $pages = $pages.Reverse }}
+  {{ end }}
 
-    {{ $pages := .Data.Pages }}
+  <main id="content">
+    <section class="preamble">
+      <h1>Posts tagged with "{{ .Title }}"</h1>
 
-    {{ if eq (.Params.sort_order | default "desc") "asc" }}
-      {{ $pages = $pages.ByDate }}
-    {{ else }}
-      {{ $pages = $pages.ByDate.Reverse }}
-    {{ end }}
+      <p>Total posts: {{ len $pages }}</p>
 
-    {{ range $pages }}
-
-    <article class="entry">
-
-      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-
-      <aside>
-        <time class="subtext" datetime='{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}'>
-          {{ .Date.Format "January 2, 2006" }}
-        </time>
-      </aside>
-
-      <p class="post-preview">
-        {{ .Content | plainify | htmlUnescape | truncate 500 }}
+      <p>
+        <a href="{{ "/tags" | relLangURL }}">View all tags</a>
       </p>
+    </section>
 
-      <hr>
+    <div id="posts-list">
+      {{ range $pages }}
+        {{ partial "blog/post_preview.html" (dict
+          "page" .
+          "showTags" false
+          "shortDivider" false
+        ) }}
+      {{ else }}
+        <p>No posts found for this tag.</p>
+      {{ end }}
+    </div>
+  </main>
 
-    </article>
-
-    {{ end }}
-
-  </div>
-</main>
-
-{{ partial "footer/footer.html" . }}
+  {{ partial "footer/footer.html" . }}
 {{ end }}

@@ -1,14 +1,14 @@
 ---
 title: "Xray VLESS + XHTTP + TLS Relay, WARP: Настройка надёжного проксирования через два сервера"
 draft: false
-meta_desc: "В этом уроке пошагово настраиваем Xray на двух серверах, Caddy reverse proxy, VLESS + XHTTP + TLS, WARP как выходной канал."
+meta_desc: "В этом уроке пошагово настраиваем Xray на двух серверах, Caddy reverse proxy, VLESS + XHTTP + TLS, WARP через MASQUE как выходной канал."
 date: 2026-05-06T12:00:00
 tags:
 - криптография
 - проксирование
 ---
 
-Итак, сегодня мы поговорим о том, <strong>как пошагово настроить проксирование вашего трафика через два сервера</strong>. Мы установим Xray, используем Caddy как reverse proxy, задействуем связку VLESS + XHTTP + TLS, а также используем WARP как выходной канал.
+Итак, сегодня мы поговорим о том, **как пошагово настроить проксирование вашего трафика через два сервера**. Мы установим Xray, используем Caddy как reverse proxy, задействуем связку VLESS + XHTTP + TLS, а также используем WARP через MASQUE как выходной канал.
 
 Это может быть полезно, если вы беспокоитесь о приватности и хотите спрятать свой реальный IP. Скажу сразу, что любой человек имеет право на разумный уровень приватности, доступ к независимой информации и на тайну личной переписки без каких-либо объяснений. Впрочем, в рамках данной статьи мы просто решаем сферическую инженерную задачу в вакууме ради спортивного интереса. Учтите, что:
 
@@ -28,7 +28,7 @@ tags:
 
 - Два сервера. Можно купить VPS, предложений на рынке выше крыши. Главное, чтобы был публичный IP и доступ с правами root
 - Установленная ОС (Linux). Мы будем использовать Ubuntu (24 или 26), но подойдут и другие дистрибутивы, просто команды могут несколько отличаться. Windows здесь не рассматривается. Учтите также, что я не показываю полный процесс настройки сервера с нуля &mdash; мы будем выполнять лишь минимально необходимые действия. Если вы хотите узнать, как настроить вход на сервер по ключам, сделать свой DNS resolver, врубить BBR и прочее, <a href="https://www.youtube.com/watch?v=5_67h-HjwfA&list=PLWlFXymvoaJ9eyhChuHFyRrw0nLQfrey8">то смотрите отдельное видео</a>, где также описана более простая схема проксирования. Вообще, многое из этого видео я действительно советую сделать.
-- Купленное доменное имя, которое указывает на IP одного из двух серверов (запись типа `A` либо `AAAA`). Поддомен тоже подойдёт.
+- Купленное доменное имя, которое указывает на публичный IPv4 сервера Б (запись типа `A`). Поддомен тоже подойдёт.
 - Установленный терминал.
 - Базовое понимание команд Linux или по крайней мере опыт работы в терминале.
 
@@ -38,20 +38,20 @@ tags:
 
 - **Промежуточный сервер** (сокращённо "сервер А") &mdash; это тот сервер, куда будет подключаться ваш клиент. Он будет проксировать трафик дальше на внешний сервер.
 - **Внешний сервер** (сокращённо "сервер Б") будет выпускать трафик непосредственно в интернет через такой сервис, как **WARP**. Ваше купленное доменное имя должно как раз указывать на адрес сервера Б.
-  + WARP &mdash; это поделка Cloudflare, которая позволяет бесплатно пропускать через себя трафик. В результате, когда трафик наконец доезжает до нужного сервиса, этот сервис будет видеть не IP вашего выходного сервака, а IP, принадлежащий Cloudflare. Это может быть удобно для скрытия IP или для случаев, когда какой-то ресурс наотрез отказывается вас впустить, так как вы "используете VPN". Впрочем, наличие WARP в этой схеме не является обязательным.
+С WARP сайт, на который мы заходим, видит выходной IP Cloudflare. В этом примере сервер Б подключается к Cloudflare по MASQUE поверх HTTP/2. Для этого ему нужен исходящий TCP на порт 443. Входящий порт 443 на том же сервере занимает Caddy.
 
 Короче, сервер А принимает трафик клиента, шлёт его на сервер Б, а тот уже выпускает всё это в бескрайние просторы интернета. Не перепутайте, где какая команда запускается!
 
-Кстати, отмечу, что на сервере А при желании можно не устанавливать Xray, а просто сделать его тупым передатчиком с помощью решения socat (спасибо за идею зрителю на YouTube).
+**Обновление от 31 декабря 2026 года.** В видеоверсии вы можете встретить старую настройку WARP через WireGuard. Ниже я показываю вариант с MASQUE. Примеры рассчитаны на Xray-core v26.12.31. На обоих серверах понадобятся права sudo и Bash.
 
 ## Установка и настройка Xray на сервере А
 
 Итак, на севере диком... Точнее, на сервере промежуточном устанавливаем Xray:
 
 ```plain
-sudo apt update && sudo apt install -y curl jq openssl
+sudo apt update && sudo apt install -y vim curl jq openssl
 
-bash <(curl -Ls https://github.com/XTLS/Xray-install/raw/main/install-release.sh)
+curl -fsSL https://raw.githubusercontent.com/XTLS/Xray-install/main/install-release.sh -o install-release.sh && sudo bash install-release.sh install --version 26.12.31
 
 xray version
 ```
@@ -71,7 +71,9 @@ sudo vim /usr/local/etc/xray/config.json
   "log": {
     "access": "/var/log/xray/access.log",
     "error": "/var/log/xray/error.log",
-    "loglevel": "warning"
+    "loglevel": "warning",
+    "maskAddress": "full",
+    "dnsLog": false
   },
   "dns": {
     "servers": [
@@ -140,20 +142,11 @@ sudo vim /usr/local/etc/xray/config.json
       "tag": "relay-b",
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "SERVER_B_DOMAIN",
-            "port": 443,
-            "users": [
-              {
-                "id": "A_TO_B_UUID",
-                "encryption": "A_TO_B_ENCRYPTION",
-                "flow": "xtls-rprx-vision",
-                "packetEncoding": "xudp"
-              }
-            ]
-          }
-        ]
+        "address": "SERVER_B_DOMAIN",
+        "port": 443,
+        "id": "A_TO_B_UUID",
+        "encryption": "A_TO_B_ENCRYPTION",
+        "flow": "xtls-rprx-vision"
       },
       "streamSettings": {
         "network": "xhttp",
@@ -168,23 +161,12 @@ sudo vim /usr/local/etc/xray/config.json
         },
         "xhttpSettings": {
           "path": "/assets",
-          "mode": "stream-one"
+          "mode": "stream-up"
         },
         "sockopt": {
           "domainStrategy": "UseIPv4"
         }
       }
-    },
-    {
-      "tag": "direct",
-      "protocol": "freedom",
-      "settings": {
-        "domainStrategy": "UseIPv4"
-      }
-    },
-    {
-      "tag": "block",
-      "protocol": "blackhole"
     }
   ],
   "routing": {
@@ -202,7 +184,7 @@ sudo vim /usr/local/etc/xray/config.json
 }
 ```
 
-Вставьте в этот конфиг *свои* значения, в частности:
+Вставьте в этот конфиг **свои** значения, в частности:
 
 - `CLIENT_UUID` генерируется через `xray uuid`, потом это надо будет сообщить клиенту
 - `CLIENT_TO_A_DECRYPTION` генерируется через `xray vlessenc`, оттуда берётся блок `decryption`. Учтите, что там будет их два варианта, выбирайте один. Только не потеряйте вывод этой команды, нам ещё потребуется парное значение.
@@ -238,9 +220,9 @@ sudo systemctl status xray
 
 ```plain
 sudo apt update
-sudo apt install -y curl jq debian-keyring debian-archive-keyring apt-transport-https ca-certificates gnupg
+sudo apt install -y vim curl jq debian-keyring debian-archive-keyring apt-transport-https ca-certificates gnupg
 
-bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release.sh)" @ install -u root
+curl -fsSL https://raw.githubusercontent.com/XTLS/Xray-install/main/install-release.sh -o install-release.sh && sudo bash install-release.sh install --version 26.12.31
 ```
 
 Теперь ставим там Caddy (если хотите, можно и nginx, только сертификаты правильно выпустите):
@@ -259,44 +241,74 @@ sudo apt update
 sudo apt install -y caddy
 ```
 
-## Данные для WARP на сервере Б
+## Регистрируем устройство в Cloudflare WARP на сервере Б
 
-Всё на том же сервере Б можно получить данные для коннекта через WARP, если вы хотите его использовать. Это необязательно и добавит дополнительный промежуточный узел, что не лучшим образом может сказаться на скорости.
+Чтобы Xray смог подключиться к WARP, нам понадобятся ключи и адреса. Получим их с помощью [usque](https://github.com/Diniboy1123/usque), стороннего клиента WARP. Он нужен ровно на этапе регистрации. Поднимать ещё один прокси, добавлять usque в автозагрузку и менять маршруты на VPS не придётся.
 
-Запускаем:
+Если у вас уже есть рабочий `config.json` от usque, пропустите регистрацию. В команде сборки ниже укажите путь к существующему файлу. На своём сервере я сравнил оба ключа и оба IPv4-адреса из usque с действующим конфигом Xray. Совпали все четыре значения.
 
-```plain
-bash -c "$(curl -L warp-reg.vercel.app)"
+Для новой установки возьмём [usque v5.0.0](https://github.com/Diniboy1123/usque/releases/tag/v5.0.0). На сервере Б под обычным пользователем с sudo выполним:
+
+```bash
+sudo apt install -y unzip jq curl
+(
+  set -eu
+  umask 077
+  mkdir -p "$HOME/usque-masque"
+  cd "$HOME/usque-masque"
+  if [ -e config.json ]; then
+    echo "config.json уже существует, регистрацию пропускаем"
+    exit 0
+  fi
+  case "$(uname -m)" in
+    x86_64)
+      arch=amd64
+      sha=5a59df1db181e4bb3b8f362534c033d5a547477656c231b6bea906b01ce7be72
+      ;;
+    aarch64)
+      arch=arm64
+      sha=8139041c0eaf372c2dd5408c3be0bfee56b736d50aba4d03ef1856b135783531
+      ;;
+    *) echo "Для этой архитектуры выберите архив вручную" >&2; exit 1 ;;
+  esac
+  curl -fLsS "https://github.com/Diniboy1123/usque/releases/download/v5.0.0/usque_5.0.0_linux_${arch}.zip" -o usque.zip
+  printf '%s  usque.zip\n' "$sha" | sha256sum -c -
+  unzip -p usque.zip usque > usque
+  chmod 700 usque
+  ./usque register
+  chmod 600 config.json
+)
 ```
 
-Вам будет выведен объект JSON, оттуда потребуется следующая информация:
+При регистрации прочитайте условия Cloudflare и следуйте подсказкам. Если команда завершилась с ошибкой, сначала разберитесь с ней. Результат регистрации лежит в `~/usque-masque/config.json`. В нём есть приватный ключ и токен доступа, так что целиком этот файл в чат не кидайте.
 
-```plain
-private_key   -> WARP_SECRET_KEY
-public_key    -> WARP_PUBLIC_KEY
-reserved_dec  -> WARP_RESERVED
-endpoint.v4   -> WARP_ENDPOINT
-v4            -> WARP_ADDRESS
+Посмотрим, что получилось, не выводя секреты:
+
+```bash
+jq '{endpoint_h2_v4, ipv4, fields: keys}' "$HOME/usque-masque/config.json"
 ```
 
-Пока просто сохраните эти данные куда-нибудь.
+Тут легко перепутать два адреса. По `endpoint_h2_v4` Xray подключается к Cloudflare, а `ipv4` получает наше устройство внутри туннеля. У меня это `162.159.198.2` и `172.16.0.2` соответственно. Если поле для HTTP/2 пустое, usque использует `162.159.198.2`. Ниже мы сделаем так же.
 
 ## Настройка Xray на сервере Б
 
-Открываем конфигурацию Xray на сервере Б:
+Теперь создадим шаблон. Файл регистрации usque оставляем в покое.
 
-```plain
-sudo vim /usr/local/etc/xray/config.json
+```bash
+umask 077
+vim "$HOME/xray-b.template.json"
 ```
 
-Редактируем так:
+Вставьте следующий JSON. Руками замените только `A_TO_B_UUID` и `A_TO_B_DECRYPTION`. Первый уже указан в `relay-b` на А, второй берём из той же пары `xray vlessenc`, из которой взяли `A_TO_B_ENCRYPTION`. Все четыре значения с префиксом `WARP_` пока оставьте как есть.
 
 ```json
 {
   "log": {
     "access": "/var/log/xray/access.log",
     "error": "/var/log/xray/error.log",
-    "loglevel": "warning"
+    "loglevel": "warning",
+    "maskAddress": "full",
+    "dnsLog": false
   },
   "dns": {
     "servers": [
@@ -326,7 +338,7 @@ sudo vim /usr/local/etc/xray/config.json
         "security": "none",
         "xhttpSettings": {
           "path": "/assets",
-          "mode": "stream-one"
+          "mode": "stream-up"
         }
       },
       "sniffing": {
@@ -341,43 +353,32 @@ sudo vim /usr/local/etc/xray/config.json
   ],
   "outbounds": [
     {
-      "tag": "warp",
-      "protocol": "wireguard",
+      "tag": "warp-masque",
+      "protocol": "masque",
+      "targetStrategy": "ForceIPv4",
       "settings": {
-        "secretKey": "WARP_SECRET_KEY",
-        "address": [
-          "WARP_ADDRESS/32"
-        ],
-        "peers": [
-          {
+        "address": "WARP_ENDPOINT",
+        "port": 443
+      },
+      "streamSettings": {
+        "method": "masque",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "consumer-masque.cloudflareclient.com",
+          "alpn": [
+            "h2"
+          ]
+        },
+        "masqueSettings": {
+          "warp": {
+            "privateKey": "WARP_PRIVATE_KEY",
             "publicKey": "WARP_PUBLIC_KEY",
-            "allowedIPs": [
-              "0.0.0.0/0"
-            ],
-            "endpoint": "WARP_ENDPOINT:2408",
-            "keepAlive": 25
+            "address": [
+              "WARP_ADDRESS/32"
+            ]
           }
-        ],
-        "reserved": [
-          0,
-          0,
-          0
-        ],
-        "mtu": 1280,
-        "domainStrategy": "ForceIPv4",
-        "noKernelTun": true
+        }
       }
-    },
-    {
-      "tag": "direct",
-      "protocol": "freedom",
-      "settings": {
-        "domainStrategy": "UseIPv4"
-      }
-    },
-    {
-      "tag": "block",
-      "protocol": "blackhole"
     }
   ],
   "routing": {
@@ -387,31 +388,55 @@ sudo vim /usr/local/etc/xray/config.json
         "inboundTag": [
           "vless-xhttp-from-a"
         ],
-        "outboundTag": "warp"
+        "outboundTag": "warp-masque"
       }
     ]
   }
 }
 ```
 
-Тут подставьте свои значения:
+За разрешение доменных имён отвечает `targetStrategy: ForceIPv4` на уровне исходящего подключения. Xray запрашивает IPv4 через свой DNS до отправки трафика в MASQUE. В этом примере DNS-запросы к `1.1.1.1` и `8.8.8.8` уходят с сервера Б вне WARP. У меня на Б работает Unbound, поэтому я использую `"servers": ["tcp+local://127.0.0.1:53"]`. Подставляйте этот вариант, только если у вас там действительно слушает DNS-резолвер с поддержкой TCP.
 
-- `A_TO_B_UUID` &mdash; это тот идентификатор, который вы генерировали при настройке сервера А. Не перепутайте его с идентификатором, который предназначается для клиента.
-- `A_TO_B_DECRYPTION` &mdash; поле `decryption`, которое выдала команда `xray vlessenc` на сервере А. Соответствующее значение `encryption` вы уже добавили на промежуточном сервере.
-- `WARP_SECRET_KEY` &mdash; это `private_key` из вывода команды `bash -c "$(curl -L warp-reg.vercel.app)"`.
-- `WARP_ADDRESS` &mdash; поле `v4` оттуда же.
-- `WARP_PUBLIC_KEY` &mdash; поле `public_key` оттуда же.
-- `WARP_ENDPOINT` &mdash; поле `endpoint.v4` оттуда же.
-- В массив `"reserved"` вместо трёх нулей подставьте те три числа, которые сообщила команда `bash -c "$(curl -L warp-reg.vercel.app)"` в `reserved_dec`. **Не оставляйте там три нуля**, как в примере.
+Теперь соберём конфиг. В `private_key` уже лежит нужная строка. А вот `endpoint_pub_key` — это публичный ключ сервера Cloudflare в формате PEM. От него нам нужна только начинка, без заголовка, подвала и переносов строк. Заодно добавим к внутреннему адресу маску `/32`.
 
-Затем всё проверяем и запускаем:
+```bash
+(
+  set -eu
+  umask 077
+  reg="$HOME/usque-masque/config.json"
+  tmp=$(mktemp --suffix=.json)
+  trap 'rm -f "$tmp"' EXIT
+  sudo jq -e --slurpfile reg "$reg" '
+    def required: if type == "string" and length > 0 then . else error("Пустое поле usque") end;
+    $reg[0] as $u |
+    .outbounds[0] |= (
+      .settings.address = ($u.endpoint_h2_v4 | if . == null or . == "" then "162.159.198.2" else . end) |
+      .streamSettings.masqueSettings.warp = {
+        privateKey: ($u.private_key | required),
+        publicKey: ($u.endpoint_pub_key | required |
+          gsub("-----BEGIN PUBLIC KEY-----|-----END PUBLIC KEY-----|\\s"; "") | required),
+        address: [($u.ipv4 | required) + "/32"]
+      }
+    )
+  ' "$HOME/xray-b.template.json" > "$tmp"
+  sudo /usr/local/bin/xray run -test -config "$tmp"
+  dest=/usr/local/etc/xray/config.json
+  if sudo test -f "$dest"; then
+    backup=$(sudo mktemp /root/xray-before-masque.XXXXXXXX)
+    sudo cp "$dest" "$backup"
+    echo "Копия прежнего конфига: $backup"
+  fi
+  owner=$(systemctl show xray -p User --value)
+  sudo install -o "${owner:-root}" -g root -m 600 "$tmp" "$dest"
+)
+```
 
-```plain
-sudo /usr/local/bin/xray run -test -config /usr/local/etc/xray/config.json
+Если проверка прошла успешно, запускаем Xray:
 
-sudo systemctl enable --now xray
-
+```bash
+sudo systemctl enable xray
 sudo systemctl restart xray
+sudo systemctl status xray --no-pager
 ```
 
 Заметьте, что в данном случае Xray вообще не торчит наружу, потому что трафик в него будет прилетать от Caddy.
@@ -428,26 +453,26 @@ sudo vim /etc/caddy/Caddyfile
 
 ```plain
 SERVER_B_DOMAIN {
+    @xhttp path /assets /assets/*
+    handle @xhttp {
+        reverse_proxy 127.0.0.1:10085 {
+            flush_interval -1
+            transport http {
+                versions h2c 1.1
+            }
+        }
+    }
+
+    handle /healthz {
+        header Content-Type application/json
+        respond `{"status":"ok","service":"api-gateway"}` 200
+    }
+
+    handle {
         encode gzip zstd
-
-        handle /assets* {
-                reverse_proxy 127.0.0.1:10085 {
-                        flush_interval -1
-                        transport http {
-                                versions h2c 1.1
-                        }
-                }
-        }
-
-        handle /healthz {
-                header Content-Type application/json
-                respond `{"status":"ok","service":"api-gateway"}` 200
-        }
-
-        handle {
-                root * /usr/share/caddy/api
-                file_server
-        }
+        root * /usr/share/caddy/api
+        file_server
+    }
 }
 ```
 
@@ -478,7 +503,7 @@ sudo systemctl restart caddy
 Запускаем:
 
 ```plain
-curl -I https://SERVER_B_DOMAIN
+curl -fsS https://SERVER_B_DOMAIN/
 
 sudo ss -lntup | grep -E ':80|:443|:10085'
 ```
@@ -490,14 +515,11 @@ sudo ss -lntup | grep -E ':80|:443|:10085'
 Теперь проверим канал между А и Б. На сервере А запустим:
 
 ```plain
-curl -vk --connect-timeout 8 SERVER_B_DOMAIN
-
-curl -v --max-time 30 -x socks5h://127.0.0.1:10808 https://cloudflare.com/cdn-cgi/trace
+curl -fsS --connect-timeout 8 https://SERVER_B_DOMAIN/
+curl -fsS --max-time 30 --noproxy "" -x socks5h://127.0.0.1:10808 https://www.cloudflare.com/cdn-cgi/trace
 ```
 
-После первой команды вы должны увидеть страницу-заглушку.
-
-После второй вы увидите довольно громоздкий вывод, где помимо прочего обычно написано `warp=on`. Это означает, что канал работает и WARP действительно используется.
+Первая команда проверяет HTTPS и страницу-заглушку на Б. Вторая отправляет запрос через тестовый SOCKS на А, затем через Б и WARP. Ищите строку `warp=on`. Вход через REALITY на А мы пока не проверили. Для этого импортируем ссылку ниже и откроем тот же адрес в браузере через клиент.
 
 ## Формируем клиентскую ссылку
 
@@ -528,10 +550,10 @@ vless://CLIENT_UUID@A_IP:443?encryption=CLIENT_TO_A_ENCRYPTION&flow=xtls-rprx-vi
 - **Проверьте Xray.** Запустите `sudo /usr/local/bin/xray run -test -config /usr/local/etc/xray/config.json` на обоих серверах. Если там какие-то ошибки, их нужно обязательно исправить.
 - **Не перепутайте UUID.** `CLIENT_UUID` используется только для клиента, а `A_TO_B_UUID` — только для связи сервера А с сервером Б.
 - **Не перепутайте encryption/decryption.** Значение `encryption` ставится на стороне клиента/исходящего подключения, а парное `decryption` — на принимающей стороне.
-- **Проверьте REALITY-ключи.** В клиентской ссылке должен быть публичный ключ, а на сервере А — приватный.
+- **Проверьте ключи REALITY.** В клиентской ссылке должен быть публичный ключ, а на сервере А — приватный.
 - **Проверьте `shortId`.** Значение в клиентской ссылке должно совпадать с `shortIds` на сервере А.
-- **Проверьте `path`.** Путь `/assets` должен совпадать в клиентской ссылке и конфиге сервера А, а также в конфиге сервера Б и Caddy.
-- **Проверьте WARP.** Если в `https://cloudflare.com/cdn-cgi/trace` нет `warp=on`, проверьте `WARP_SECRET_KEY`, `WARP_PUBLIC_KEY`, `WARP_ADDRESS`, `WARP_ENDPOINT` и `reserved`.
+- **Проверьте `path`.** Сверяйте путь отдельно для каждого участка. Клиент и вход А используют `stream-one`, а выход А и вход Б — `stream-up`. На втором участке путь должен подходить под правило Caddy.
+- **Проверьте WARP.** Если через тестовый SOCKS открывается `https://1.1.1.1/cdn-cgi/trace` и видно `warp=on`, а запрос по домену зависает, начните с DNS на Б. Если не работает и запрос по IP, проверьте доступность TCP 443 до `endpoint_h2_v4` и ошибки MASQUE на Б. Ответ от `/healthz` подтверждает только работу Caddy.
 - **Проверьте время на серверах.** Сильное расхождение времени может ломать TLS/REALITY.
-- **Проверьте версии Xray.** Для XHTTP, REALITY и VLESS Encryption нужна свежая версия Xray, по крайней мере v26.3.
+- **Проверьте версии Xray.** Выполните `xray version` на обоих серверах. В примерах используется плоский формат VLESS outbound без `vnext`. На Б нужна поддержка MASQUE.
 - **Смотрите логи.** Полезную информацию можно найти в `/var/log/xray/error.log`, `/var/log/xray/access.log`, а также в выводе `journalctl -u xray -e`.

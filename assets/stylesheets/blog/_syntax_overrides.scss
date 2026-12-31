@@ -1,0 +1,62 @@
+@use "shared/shared";
+
+/* ===== SYNTAX CONTRAST ===== */
+
+.chroma {
+  /* Comments */
+  .c,
+  .ch,
+  .cm,
+  .c1,
+  .cs,
+  .cp,
+  .cpf {
+    color: #666;
+  }
+
+  /* Numbers */
+  .m,
+  .mb,
+  .mf,
+  .mh,
+  .mi,
+  .il,
+  .mo {
+    color: #007575;
+  }
+
+  /* Built-in names */
+  .bp,
+  .nb {
+    color: #006d94;
+  }
+
+  /* Regular expressions */
+  .sr {
+    color: #007a20;
+  }
+
+  /* Generic tokens */
+  .gh,
+  .go,
+  .gu {
+    color: #666;
+  }
+
+  /* Line numbers */
+  .lnt,
+  .ln {
+    color: #666;
+  }
+
+  /* Keyboard navigation */
+  .lnlinks:focus-visible {
+    outline: 2px solid shared.$radiant;
+    outline-offset: 2px;
+  }
+}
+
+pre.chroma:focus-visible {
+  outline: 2px solid shared.$radiant;
+  outline-offset: 3px;
+}

@@ -1,6 +1,6 @@
-baseURL = 'https://bodrovis.tech/'
-locale = 'en-us'
-title = 'Ilya Krukowski'
+baseURL = "https://bodrovis.tech/"
+locale = "en-US"
+title = "Ilya Krukowski"
 
 enableRobotsTXT = true
 
@@ -11,13 +11,16 @@ meta_image = "og-image.png"
 [pagination]
 pagerSize = 15
 
-[markup]
-[markup.highlight]
-noClasses = false
-
 [taxonomies]
 tag = "tags"
 category = "blog"
+
+[markup.highlight]
+codeFences = true
+guessSyntax = false
+noClasses = false
+style = "github"
+tabWidth = 4
 
 [markup.goldmark.renderer]
 unsafe = true

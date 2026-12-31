@@ -496,15 +496,10 @@ At the same time, Wain clearly kept an eye on the "real" science of his day. Acc
 At some point, Wain's imagination moved far beyond feline physiology. He speculated about the existence of some kind of "principle of life" that could be preserved in a dormant state, transmitted electrically through space, and used to seed Mars or other planets with life. Once placed in a new environment, a tiny cell might awaken and develop in an entirely different way — for example, growing into an enormous creature under unfamiliar conditions.
 
 {{< gallery
-
-src="https://louiswain.org/_images/1c94d96d604a0b0509f0945b183418bc/5107%20-%201899%20black_and_white%20book%20book%3Apussies_and_puppies%20caption%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Agrey%20frightened%20humanised%20knife%20manysubjects%20meta%3Ahas_source%20mouse%20music%3Adancing%20outdoors%20picnic%20profile%20ring_around%20signature%20smiling%20spillage%20sports%3Acricket%20subject%3Amusic%20swing%20unhappy.png"
-
-preview="https://louiswain.org/_thumbs/1c94d96d604a0b0509f0945b183418bc/thumb.jpg"
-
+src="https://louiswain.org/_images/c391c3c6f7a8a94aadb72b14ef6cb7ef/5107%20-%201899%20black_and_white%20book%20book%3Apussies_and_puppies%20caption%20carrying%20cat%20cat%3Atabby%20cat%3Atuxedo%20color%3Ablack%20color%3Agrey%20frightened%20humanised%20knife%20manysubjects%20meta%3Ahas_source%20mouse%20music%3Adancing%20outdoors%20picnic%20profile%20ring_around%20signature%20smiling%20spillage%20sports%3Acricket%20subject%3Amusic%20swing%20unhappy.png"
+preview="https://louiswain.org/_thumbs/c391c3c6f7a8a94aadb72b14ef6cb7ef/thumb.jpg"
 alt="The Pussies' Picnic"
-
 caption="The Pussies' Picnic"
-
 >}}
 
 Wain suggested that human speech could somehow be literally recorded inside such cells, almost like sound on a phonograph record, and then sent to other planets. There, they were supposed to come to life and pass the encoded language on to unknown intelligent beings — perhaps even beings of a spiritual nature.
@@ -1779,8 +1774,8 @@ The following details can be made out in Louis Wain's entry under number 6272:
 ## Life at Springfield
 
 {{< gallery
-src="https://louiswain.org/_images/0b4a2b3344fcfe91d3b7223f01ad3b38/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
-preview="https://louiswain.org/_thumbs/0b4a2b3344fcfe91d3b7223f01ad3b38/thumb.jpg"
+src="https://louiswain.org/_images/c1edf00fddd5909e6db1a70b87ad6818/563%20-%201899%208subjects%20cat%20cat%3Atabby%20color%3Ablack%20color%3Abrown%20color%3Agrey%20indoors%20insect%20insect%3Abeetle%20kitten%20realistic%20signature.png"
+preview="https://louiswain.org/_thumbs/c1edf00fddd5909e6db1a70b87ad6818/thumb.jpg"
 alt="In All Eyes!"
 caption="In All Eyes!"
 align="left"
@@ -1915,17 +1910,11 @@ Finally, the diagnosis written in the record is paraphrenia. That is the word ac
 ### Testimonies
 
 {{< gallery
-
-src="https://louiswain.org/_images/0dcca1ce171ce884304570baf4308f3a/4%20-%201subject%20cat%20cat%3Atabby%20cat%3Atommy_catkins%20clothes%3Ahat%20color%3Abrown%20gun%20humanised%20meta%3Aneedsyear%20meta%3Aupscaled%20meta%3Awallpaper%20outdoors%20signature%20smoking%20subject%3Awar.jpg"
-
-preview="https://louiswain.org/_thumbs/0dcca1ce171ce884304570baf4308f3a/thumb.jpg"
-
+src="https://louiswain.org/_images/89de989dee98eb2dc96227daced1f3f4/4%20-%201subject%20cat%20cat%3Atabby%20cat%3Atommy_catkins%20clothes%3Ahat%20color%3Abrown%20gun%20humanised%20meta%3Aneedsyear%20meta%3Aupscaled%20meta%3Awallpaper%20outdoors%20signature%20smoking%20subject%3Awar.jpg"
+preview="https://louiswain.org/_thumbs/89de989dee98eb2dc96227daced1f3f4/thumb.jpg"
 alt="Entrenched"
-
 caption="Entrenched"
-
 align="left"
-
 >}}
 
 The case record also preserves the statements on which Wain's original medical certification was based. These are particularly valuable because they allow us to see what the doctors themselves observed and what was reported to them by Wain's relatives and acquaintances.

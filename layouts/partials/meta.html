@@ -1,69 +1,140 @@
-{{ $siteTitle := "Ilya Krukowski" }}
+{{- $siteTitle := "Ilya Krukowski" -}}
+{{- $is404 := eq .Kind "404" -}}
+{{- $isArticle := and .IsPage (eq .Section "posts") -}}
 
-{{ $title := .Params.meta_title | default .Title }}
+{{/* ===== TITLE ===== */}}
 
-{{ if not .IsHome }}
-  {{ $title = printf "%s | %s" $title $siteTitle }}
-{{ else }}
-  {{ $title = $siteTitle }}
-{{ end }}
+{{- $title := or .Params.meta_title .Title $siteTitle -}}
 
-{{ $fallbackDesc := "" }}
+{{- if $is404 -}}
+  {{- $title = printf "Page not found (404) | %s" $siteTitle -}}
+{{- else if .IsHome -}}
+  {{- $title = or .Params.meta_title $siteTitle -}}
+{{- else if ne $title $siteTitle -}}
+  {{- $title = printf "%s | %s" $title $siteTitle -}}
+{{- end -}}
 
-{{ if .IsPage }}
-  {{ $fallbackDesc = .Content | plainify | htmlUnescape | truncate 200 }}
-{{ end }}
+{{/* ===== DESCRIPTION ===== */}}
 
-{{ $desc := .Params.meta_desc | default .Description | default .Site.Params.description | default $fallbackDesc }}
-{{ $desc = $desc | plainify | htmlUnescape }}
+{{- $desc := or .Params.meta_desc .Description -}}
 
-{{ $image := .Params.meta_img | default .Site.Params.meta_image | default "og-image.png" }}
-{{ $imageURL := $image | absURL }}
-{{ $imageAlt := .Params.meta_img_alt | default $title }}
+{{- if $is404 -}}
+  {{- $desc = "The requested page could not be found." -}}
+{{- else -}}
+  {{- if and (not $desc) .IsPage -}}
+    {{- $desc = .Plain | htmlUnescape | truncate 200 -}}
+  {{- end -}}
+
+  {{- $desc = or $desc .Site.Params.description "" -}}
+{{- end -}}
+
+{{- $desc = $desc | plainify | htmlUnescape | strings.TrimSpace -}}
+
+{{/* ===== BASIC METADATA ===== */}}
 
 <title>{{ $title }}</title>
 
-<meta name="description" content="{{ $desc }}">
-<meta name="author" content="Ilya Krukowski">
+{{ with $desc }}
+  <meta name="description" content="{{ . }}">
+{{ end }}
 
-<link rel="canonical" href="{{ .Permalink }}">
+<meta name="author" content="{{ $siteTitle }}">
 
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" type="image/x-icon">
 
-<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-<meta property="og:title" content="{{ $title }}">
-<meta property="og:description" content="{{ $desc }}">
-<meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:site_name" content="{{ $siteTitle }}">
-<meta property="og:locale" content="{{ .Site.Language.Locale | replaceRE "-" "_" }}">
-
-<meta name="twitter:title" content="{{ $title }}">
-<meta name="twitter:description" content="{{ $desc }}">
-
-{{ if not .Params.skip_meta_img }}
-  <meta property="og:image" content="{{ $imageURL }}">
-  <meta property="og:image:alt" content="{{ $imageAlt }}">
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="{{ $imageURL }}">
-  <meta name="twitter:image:alt" content="{{ $imageAlt }}">
+{{ if $is404 }}
+  <meta name="robots" content="noindex">
 {{ else }}
-  <meta name="twitter:card" content="summary">
-{{ end }}
 
-{{ if .IsPage }}
-  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{/* ===== CANONICAL ===== */}}
 
-  {{ with .Lastmod }}
-    {{ if ne .Unix $.Date.Unix }}
-      <meta property="article:modified_time" content="{{ .Format "2006-01-02T15:04:05Z07:00" }}">
-    {{ end }}
+  <link rel="canonical" href="{{ .Permalink }}">
+
+  {{/* ===== LOCALE ===== */}}
+
+  {{- $lang := or .Params.lang .Site.Language.Locale "en-US" -}}
+  {{- $locale := replace $lang "-" "_" -}}
+
+  {{- if eq $locale "en" -}}
+    {{- $locale = "en_US" -}}
+  {{- else if eq $locale "ru" -}}
+    {{- $locale = "ru_RU" -}}
+  {{- end -}}
+
+  {{/* ===== OPEN GRAPH ===== */}}
+
+  <meta property="og:type" content="{{ if $isArticle }}article{{ else }}website{{ end }}">
+  <meta property="og:title" content="{{ $title }}">
+
+  {{ with $desc }}
+    <meta property="og:description" content="{{ . }}">
   {{ end }}
 
-  {{ with .Params.tags }}
-    {{ range . }}
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:site_name" content="{{ $siteTitle }}">
+  <meta property="og:locale" content="{{ $locale }}">
+
+  {{/* ===== TWITTER / X ===== */}}
+
+  <meta name="twitter:title" content="{{ $title }}">
+
+  {{ with $desc }}
+    <meta name="twitter:description" content="{{ . }}">
+  {{ end }}
+
+  {{/* ===== SOCIAL IMAGE ===== */}}
+
+  {{ if not .Params.skip_meta_img }}
+    {{- $image := or .Params.meta_img .Site.Params.meta_image "og-image.png" -}}
+    {{- $imageURL := $image | absURL -}}
+    {{- $imageAlt := or .Params.meta_img_alt .Title $siteTitle -}}
+
+    <meta property="og:image" content="{{ $imageURL }}">
+    <meta property="og:image:alt" content="{{ $imageAlt }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{{ $imageURL }}">
+    <meta name="twitter:image:alt" content="{{ $imageAlt }}">
+  {{ else }}
+    <meta name="twitter:card" content="summary">
+  {{ end }}
+
+  {{/* ===== ARTICLE METADATA ===== */}}
+
+  {{ if $isArticle }}
+    {{- $published := .PublishDate -}}
+
+    {{- if $published.IsZero -}}
+      {{- $published = .Date -}}
+    {{- end -}}
+
+    {{ if not $published.IsZero }}
+      <meta
+        property="article:published_time"
+        content="{{ $published.Format "2006-01-02T15:04:05Z07:00" }}"
+      >
+    {{ end }}
+
+    {{ if and (not .Lastmod.IsZero) (gt .Lastmod.Unix $published.Unix) }}
+      <meta
+        property="article:modified_time"
+        content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}"
+      >
+    {{ end }}
+
+    {{ range .Params.tags }}
       <meta property="article:tag" content="{{ . }}">
     {{ end }}
   {{ end }}
+
+  {{/* ===== STRUCTURED DATA ===== */}}
+
+  {{ partial "structured_data.html" (dict
+    "page" .
+    "description" $desc
+    "siteTitle" $siteTitle
+    "isArticle" $isArticle
+  ) }}
+
 {{ end }}

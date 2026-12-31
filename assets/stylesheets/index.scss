@@ -1,5 +1,7 @@
-@use 'shared/icomoon';
-@use 'modern-normalize/modern-normalize';
-@use 'index/typography';
-@use 'index/blocks';
-@use 'index/conditional';
+@use "modern-normalize/modern-normalize";
+@use "shared/icomoon";
+@use "shared/pt_sans";
+@use "shared/pt_serif";
+@use "index/base";
+@use "index/typography";
+@use "index/blocks";

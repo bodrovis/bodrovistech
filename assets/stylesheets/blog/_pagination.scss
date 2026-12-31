@@ -3,19 +3,15 @@
 .pagination {
   display: flex;
   padding: 0;
-  margin: 2rem 0 0;
+  margin: 0;
+  margin-block-start: 2rem;
   list-style: none;
+  max-inline-size: 100%;
 
   li {
+    flex-shrink: 0;
     border: 1px solid #ccc;
-    border-right: 0;
-
-    &.ellipsis {
-      span {
-        color: #777;
-        cursor: default;
-      }
-    }
+    border-inline-end: 0;
 
     a,
     span {
@@ -27,9 +23,11 @@
       color: shared.$radiant;
       text-decoration: none;
 
-      transition:
-        background-color 0.2s ease,
-        color 0.2s ease;
+      @media (prefers-reduced-motion: no-preference) {
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease;
+      }
 
       &:hover {
         color: #222;
@@ -37,41 +35,58 @@
       }
 
       &:focus-visible {
+        position: relative;
+        z-index: 1;
         outline: 2px solid shared.$radiant;
         outline-offset: 2px;
       }
     }
 
-    &.active {
-      span {
-        color: #222;
-        background-color: #f0f0f0;
-      }
+    &.ellipsis span {
+      color: #777;
     }
 
-    &.disabled {
-      span {
-        color: #ccc;
-        cursor: default;
-      }
+    &.active span,
+    a[aria-current="page"] {
+      color: #222;
+      background-color: #f0f0f0;
+    }
+
+    &.disabled span {
+      color: #999;
     }
 
     &:first-of-type {
-      border-radius: 10px 0 0 10px;
+      border-start-start-radius: 0.5rem;
+      border-end-start-radius: 0.5rem;
 
       a,
       span {
-        border-radius: 10px 0 0 10px;
+        border-radius: inherit;
       }
     }
 
     &:last-of-type {
-      border-right: 1px solid #ccc;
-      border-radius: 0 10px 10px 0;
+      border-inline-end: 1px solid #ccc;
+      border-start-end-radius: 0.5rem;
+      border-end-end-radius: 0.5rem;
 
       a,
       span {
-        border-radius: 0 10px 10px 0;
+        border-radius: inherit;
+      }
+    }
+  }
+
+  @media (max-width: 500px) {
+    font-size: 1rem;
+    overflow-x: auto;
+    padding: 4px;
+
+    li {
+      a,
+      span {
+        padding-inline: 0.5em;
       }
     }
   }

@@ -1,0 +1,32 @@
+{{- $page := .page -}}
+{{- $showTags := .showTags -}}
+{{- $shortDivider := .shortDivider -}}
+
+<article class="entry">
+  <h2>
+    <a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
+  </h2>
+
+  <div class="post-meta">
+    <time
+      class="subtext"
+      datetime="{{ $page.Date.Format "2006-01-02T15:04:05Z07:00" }}"
+    >
+      {{ $page.Date.Format "January 2, 2006" }}
+    </time>
+
+    {{ if $showTags }}
+      {{ range $page.GetTerms "tags" }}
+        <a class="badge" href="{{ .RelPermalink }}">
+          #{{ .LinkTitle | lower }}
+        </a>
+      {{ end }}
+    {{ end }}
+  </div>
+
+  <p class="post-preview">
+    {{ $page.Plain | htmlUnescape | truncate 500 }}
+  </p>
+
+  <hr{{ if $shortDivider }} class="posts-delimeter"{{ end }}>
+</article>

@@ -1,51 +1,70 @@
 {{ define "css" }}
-<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" media="print"
-  onload="this.media='all'">
-<noscript>
-  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-</noscript>
-{{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/single_post.scss") }}
+  {{ partial "css/styles.html" (dict
+    "stylesheetPath" "stylesheets/single_post.scss"
+    "chroma" true
+  ) }}
 {{ end }}
 
 {{ define "main" }}
-{{ partial "header/top.html" . }}
+  {{ partial "header/top.html" . }}
 
-<main id="content" data-pagefind-body>
-  <header class="page-header">
-    {{ with .Params.general_title }}
-      <p class="general-title">{{ . }}</p>
-    {{ end }}
-    
-    <h1>{{ .Title }}</h1>
+  <main id="content" data-pagefind-body>
+    <article class="full-entry">
+      <header class="page-header">
+        {{ with .Params.general_title }}
+          <p class="general-title">{{ . }}</p>
+        {{ end }}
 
-    {{ with .Params.subtitle }}
-      <p class="subtitle">{{ . }}</p>
-    {{ end }}
-  </header>
-  
-  <article class="full-entry">
-    <time class="timestamp subtext" datetime='{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}'>
-      {{ .Date.Format "January 2, 2006" }}
-    </time>
+        <h1>{{ .Title }}</h1>
 
-    {{ if .Params.tags }}
-    {{ range .Params.tags }}
-    <a class="badge" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">#{{ . | lower }}</a>
-    {{ end }}
-    {{ end }}
+        {{ with .Params.subtitle }}
+          <p class="subtitle">{{ . }}</p>
+        {{ end }}
+      </header>
 
-    <section id="post-body">
-      {{ partial "toc.html" . }}
+      <div class="post-meta">
+        <time
+          class="timestamp subtext"
+          datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}"
+        >
+          {{ .Date.Format "January 2, 2006" }}
+        </time>
 
-      {{ .Content }}
-    </section>
-  </article>
-</main>
+        {{ range .GetTerms "tags" }}
+          <a class="badge" href="{{ .RelPermalink }}">
+            #{{ .LinkTitle | lower }}
+          </a>
+        {{ end }}
+      </div>
 
-{{ partial "footer/footer.html" . }}
+      <div id="post-body">
+        {{ partial "toc.html" . }}
+
+        {{ .Content }}
+      </div>
+    </article>
+  </main>
+
+  {{ partial "footer/footer.html" . }}
 {{ end }}
 
 {{ define "footer" }}
-{{- $jsBundle := resources.Get "js/post.js" | js.Build | resources.Minify | resources.Fingerprint -}}
-<script src="{{ $jsBundle.RelPermalink }}" integrity="{{ $jsBundle.Data.Integrity }}" defer></script>
+  {{- $opts := dict
+    "sourceMap" (cond hugo.IsDevelopment "inline" "")
+  -}}
+
+  {{- $js := resources.Get "js/post.js" | js.Build $opts -}}
+
+  {{- if not hugo.IsDevelopment -}}
+    {{- $js = $js | resources.Minify | resources.Fingerprint "sha256" -}}
+  {{- end -}}
+
+  <script
+    src="{{ $js.RelPermalink }}"
+    {{- if not hugo.IsDevelopment }}
+      integrity="{{ $js.Data.Integrity }}"
+      crossorigin="anonymous"
+    {{- end }}
+    defer
+  ></script>
 {{ end }}

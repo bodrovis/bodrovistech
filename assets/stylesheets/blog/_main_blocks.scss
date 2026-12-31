@@ -7,14 +7,18 @@
 
 #content {
   width: 90%;
-  margin: 0 auto;
+  margin-inline: auto;
+
+  @media (max-width: 870px) {
+    width: 100%;
+    margin-block-end: 15px;
+  }
 
   .page-header {
     h1,
     .general-title,
     .subtitle {
-      margin-top: 0.7em;
-      margin-bottom: 0.7em;
+      margin-block: 0.7em;
     }
 
     .general-title {
@@ -24,7 +28,7 @@
     }
 
     .general-title + h1 {
-      margin-top: 0;
+      margin-block-start: 0;
     }
 
     .subtitle {
@@ -34,50 +38,65 @@
     }
 
     h1:has(+ .subtitle) {
-      margin-bottom: 0;
+      margin-block-end: 0;
     }
   }
 }
 
 header.menu-header {
   width: 100%;
-  margin-bottom: 3rem;
+  margin-block-end: 3rem;
 
   #main-top-block {
     width: 100%;
-    padding: 0.6rem 0 0.5rem 0;
-    border: 1px #9e9e9e solid;
-    border-top: none;
+    padding-block: 0.6rem 0.5rem;
+    border: 1px solid #9e9e9e;
+    border-block-start: none;
     border-radius: 0 0 15px 15px;
     display: flex;
-    flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
     font-size: 1.2rem;
 
     nav {
       flex: 1;
-      margin-left: 30px;
+      min-width: 0;
+      margin-inline-start: 30px;
+
+      @media (max-width: 895px) {
+        margin-inline-start: 15px;
+      }
 
       a {
         border: 0;
         text-decoration: underline;
-        margin-right: 0.9em;
+        margin-inline-end: 0.9em;
         color: #3c3c3c;
-        transition: color 0.2s ease;
+
+        @media (prefers-reduced-motion: no-preference) {
+          transition: color 0.2s ease;
+        }
 
         &:hover,
         &:focus-visible {
           color: color.adjust(#3c3c3c, $lightness: 10%);
         }
 
-        &:last-of-type {
-          margin-right: 0;
+        &.with-spacer {
+          border-inline-end: 1px solid #9e9e9e;
+          padding-inline-end: 0.9em;
         }
 
-        &.with-spacer {
-          border-right: 1px solid #9e9e9e;
-          padding-right: 0.9em;
+        @media (max-width: 500px) {
+          margin-inline-end: 0.7em;
+
+          &.with-spacer {
+            padding-inline-end: 0.7em;
+          }
+        }
+
+        &:last-of-type {
+          margin-inline-end: 0;
         }
       }
 
@@ -89,7 +108,8 @@ header.menu-header {
   }
 
   #logo {
-    margin: 1.5rem auto 0;
+    margin-inline: auto;
+    margin-block-start: 1.5rem;
     text-align: center;
 
     > a {
@@ -97,11 +117,12 @@ header.menu-header {
       flex-direction: column;
       align-items: center;
       justify-content: center;
-
       color: shared.$radiant;
       text-decoration: none;
 
-      transition: text-shadow 0.7s ease;
+      @media (prefers-reduced-motion: no-preference) {
+        transition: text-shadow 0.7s ease;
+      }
 
       &:hover {
         text-shadow: 1px 1px 9px #999;
@@ -117,18 +138,21 @@ header.menu-header {
     .img-logo {
       display: block;
       width: 150px;
-      max-width: 100%;
+      max-inline-size: 100%;
       height: auto;
     }
 
     p {
       margin: 0;
-
       font-family: "PT Sans Caption", sans-serif;
       font-weight: 700;
       font-size: 3.5rem;
       font-variant: small-caps;
       letter-spacing: 3px;
+
+      @media (max-width: 895px) {
+        font-size: 3.3rem;
+      }
 
       .capital {
         font-size: 1.1em;
@@ -136,8 +160,7 @@ header.menu-header {
 
       .subtitle {
         display: block;
-        margin-top: -10px;
-
+        margin-block-start: -10px;
         font-size: 1rem;
         letter-spacing: 1px;
         text-shadow: none;
@@ -148,9 +171,9 @@ header.menu-header {
 
 footer {
   width: 100%;
-  margin: 1rem 0 0.5rem 0;
+  margin-block: 1rem 0.5rem;
   padding: 1rem;
-  border: 1px #9e9e9e solid;
+  border: 1px solid #9e9e9e;
   border-radius: 15px;
 
   p {
@@ -160,31 +183,41 @@ footer {
 }
 
 a.badge {
+  display: inline-flex;
+  align-items: center;
   font-size: 0.9rem;
   background-color: shared.$radiant;
   color: shared.$lightgrey;
   border-radius: 0.5em;
-  padding-inline: 0.5em;
-  height: 2rem;
-  line-height: 2rem;
-  display: inline-block;
+  padding: 0.25em 0.5em;
+  min-height: 2rem;
+  line-height: 1.5;
   text-decoration: none;
 
   &:hover,
   &:focus-visible {
-    background-color: color.adjust(shared.$radiant, $lightness: -5%);
+    color: shared.$lightgrey;
+    background-color: color.adjust(
+      shared.$radiant,
+      $lightness: -5%
+    );
   }
 }
 
 .preamble {
-  margin-bottom: 2rem;
+  margin-block-end: 2rem;
 
-  h3 {
-    margin: 0 0 0.5em 0;
+  :where(h1, h3) {
+    margin: 0;
+    margin-block-end: 0.5em;
+    font-size: 1.563rem;
+    line-height: 1.2;
+    color: #222;
   }
 
   p {
-    margin: 0 0 0.2em 0;
+    margin: 0;
+    margin-block-end: 0.2em;
     font-size: 0.9rem;
   }
 }
@@ -192,4 +225,9 @@ a.badge {
 hr.posts-delimeter {
   margin-inline: auto;
   width: 50%;
+}
+
+.not-found {
+  text-align: center;
+  padding-block: clamp(2rem, 6vw, 5rem);
 }

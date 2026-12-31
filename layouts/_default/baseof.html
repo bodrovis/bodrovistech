@@ -1,32 +1,28 @@
 <!DOCTYPE html>
-{{ $lang := default "en-US" (or .Params.lang .Site.Language.Locale) }}
-<html lang="{{ $lang }}">
+{{- $lang := or .Params.lang .Site.Language.Locale "en-US" -}}
 
+<html lang="{{ $lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="theme-color" content="#fbfbfb">
 
   {{ partial "meta.html" . }}
 
-  {{ block "css" . }}
-  {{ end }}
+  {{ block "css" . }}{{ end }}
 </head>
 
 <body>
-  {{ block "main" . }}
-  {{ end }}
+  {{ block "main" . }}{{ end }}
 
-  {{ block "footer" . }}
-  {{ end }}
+  {{ block "footer" . }}{{ end }}
 
   {{ if hugo.IsProduction }}
-    <script type='module'
-            src='https://static.cloudflareinsights.com/beacon.min.js'
-            data-cf-beacon='{"token": "bf7848716947430bb7c8694117738318"}'>
-    </script>
+    <script
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "bf7848716947430bb7c8694117738318"}'
+    ></script>
   {{ end }}
 </body>
-
 </html>

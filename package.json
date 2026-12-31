@@ -1,16 +1,19 @@
 {
+  "private": true,
   "scripts": {
-    "index": "hugo --minify --gc && npx pagefind --site \"public\" --output-subdir ../static/pagefind --force-language en",
+    "index": "hugo --minify --gc && pagefind --site public --output-path static/pagefind --force-language en",
     "start": "npm run index && hugo server",
+    "build": "hugo --minify --gc && npm run build:search",
     "build:search": "pagefind --site public --force-language en"
   },
+  "browserslist": [
+    "defaults"
+  ],
   "devDependencies": {
     "modern-normalize": "^3.0.0",
     "pagefind": "^1.6.0",
     "postcss": "^8.5.33",
-    "postcss-cli": "^12.0"
-  },
-  "dependencies": {
+    "postcss-cli": "^12.0.0",
     "postcss-preset-env": "^11.2.0"
   }
 }

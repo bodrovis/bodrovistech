@@ -1,24 +1,23 @@
 {{ define "css" }}
-<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap"
-  rel="stylesheet">
-{{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/posts.scss") }}
+  {{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/posts.scss") }}
 {{ end }}
 
-{{ define "main_title" }}Страница не найдена (404) &ndash; {{ .Site.Title }} | Ilya Krukowski{{end}}
-
 {{ define "main" }}
-<div id="main-wrapper">
-  <div id="content-wrapper">
-    {{ partial "header/top.html" . }}
+  {{ partial "header/top.html" . }}
 
-    <div id="content">
-      <h1>Нет такой страницы на этом сайте (404)</h1>
+  <main id="content" class="not-found">
+    <h1>404 — Page not found</h1>
 
-      <a href="{{ "/" | relURL }}">Давайте лучше вернёмся на главную!</a>
-    </div>
-    <div class="push"></div>
-  </div>
+    <p>
+      The page you're looking for may have been moved,
+      deleted, or never existed in the first place.
+    </p>
+
+    <p>
+      You can <a href="{{ "/" | relURL }}">return to the homepage</a>
+      or <a href="{{ "/search" | relURL }}">search the website</a>.
+    </p>
+  </main>
 
   {{ partial "footer/footer.html" . }}
-</div>
 {{ end }}

@@ -1,27 +1,25 @@
 {{ define "css" }}
-<link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" media="print"
-  onload="this.media='all'">
-<noscript>
-  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-</noscript>
-{{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/search.scss") }}
+  <link
+    rel="stylesheet"
+    href="{{ "pagefind/pagefind-component-ui.css" | relURL }}"
+  >
+
+  {{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/search.scss") }}
 {{ end }}
 
-{{ define "meta_title" }}Search | Ilya Krukowski{{ end }}
-
-{{ define "meta_desc" }}Search articles on Ilya Krukowski website.{{ end }}
-
 {{ define "main" }}
-{{ partial "header/top.html" . }}
+  {{ partial "header/top.html" . }}
 
-<main id="content">
-  <pagefind-searchbox></pagefind-searchbox>
-</main>
+  <main id="content">
+    <pagefind-searchbox></pagefind-searchbox>
+  </main>
 
-{{ partial "footer/footer.html" . }}
+  {{ partial "footer/footer.html" . }}
 {{ end }}
 
 {{ define "footer" }}
-<script src="/pagefind/pagefind-component-ui.js" defer></script>
+  <script
+    src="{{ "pagefind/pagefind-component-ui.js" | relURL }}"
+    defer
+  ></script>
 {{ end }}

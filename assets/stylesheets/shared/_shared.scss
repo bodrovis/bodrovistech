@@ -2,7 +2,28 @@ $radiant: #007f7f;
 $lightgrey: #fbfbfb;
 $orange: #b24200;
 
+$font-body: "PT Sans", system-ui, sans-serif;
+$font-header: "PT Serif", Georgia, "Times New Roman", serif;
+$font-blog-header: "PT Sans Caption", "PT Sans", system-ui, sans-serif;
+
+$font-mono:
+  ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono",
+  monospace;
+
+@mixin font_body() {
+  font-family: $font-body;
+}
+
 @mixin font_header() {
-  font-family: "PT Serif", serif;
+  font-family: $font-header;
   font-weight: 700;
+}
+
+@mixin font_blog_header() {
+  font-family: $font-blog-header;
+  font-weight: 700;
+}
+
+@mixin font_mono() {
+  font-family: $font-mono;
 }

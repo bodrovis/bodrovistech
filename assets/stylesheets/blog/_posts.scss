@@ -2,20 +2,30 @@
 
 #posts-list {
   h2 {
-    margin-top: 0;
-    padding-top: 0;
+    margin-block-start: 0;
+    padding-block-start: 0;
 
     a {
       border: 0;
       text-decoration: none;
       color: shared.$radiant;
-      transition: text-shadow 0.8s ease;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: text-shadow 0.8s ease;
+      }
 
       &:hover,
       &:focus-visible {
         text-shadow: 1px 1px 4px #93c6c6;
       }
     }
+  }
+
+  .post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.5rem;
   }
 
   .entry:last-child hr {

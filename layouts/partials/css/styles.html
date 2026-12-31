@@ -1,29 +1,44 @@
 {{- $stylesheetPath := default "stylesheets/index.scss" .stylesheetPath -}}
+{{- $withChroma := default false .chroma -}}
+{{- $isDev := hugo.IsDevelopment -}}
+
+{{- $opts := dict
+  "transpiler" "dartsass"
+  "includePaths" (slice "node_modules" "static")
+  "enableSourceMap" $isDev
+  "sourceMapIncludeSources" $isDev
+  "outputStyle" "expanded"
+-}}
 
 {{- with resources.Get $stylesheetPath -}}
-  {{- $opts := dict
-    "transpiler" "dartsass"
-    "includePaths" (slice "node_modules" "static")
-    "enableSourceMap" hugo.IsDevelopment
-  -}}
+  {{- $css := . | css.Sass $opts | css.PostCSS -}}
 
-  {{- with . | css.Sass $opts | css.PostCSS -}}
-    {{- if hugo.IsDevelopment -}}
-      <link
-        rel="stylesheet"
-        href="{{ .RelPermalink }}"
-        media="all"
-      >
+  {{- if $withChroma -}}
+    {{- $chroma := css.ChromaStyles (dict
+      "targetPath" "stylesheets/chroma.css"
+      "omitClassComments" true
+    ) -}}
+
+    {{- if $isDev -}}
+      <link rel="stylesheet" href="{{ $chroma.RelPermalink }}">
     {{- else -}}
-      {{- with . | resources.Minify | resources.Fingerprint -}}
-        <link
-          rel="stylesheet"
-          href="{{ .RelPermalink }}"
-          integrity="{{ .Data.Integrity }}"
-          crossorigin="anonymous"
-          media="all"
-        >
-      {{- end -}}
+      {{- $bundlePath := printf "%s.bundle.css" (strings.TrimSuffix (path.Ext $stylesheetPath) $stylesheetPath) -}}
+      {{- $css = slice $chroma $css | resources.Concat $bundlePath -}}
     {{- end -}}
   {{- end -}}
+
+  {{- if not $isDev -}}
+    {{- $css = $css | resources.Minify | resources.Fingerprint "sha256" -}}
+  {{- end -}}
+
+  <link
+    rel="stylesheet"
+    href="{{ $css.RelPermalink }}"
+    {{- if not $isDev }}
+      integrity="{{ $css.Data.Integrity }}"
+      crossorigin="anonymous"
+    {{- end }}
+  >
+{{- else -}}
+  {{- errorf "Stylesheet not found: %s" $stylesheetPath -}}
 {{- end -}}

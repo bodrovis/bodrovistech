@@ -1,26 +1,22 @@
 {{ define "css" }}
-<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" media="print"
-  onload="this.media='all'">
-<noscript>
-  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-</noscript>
-{{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/posts.scss") }}
+  {{ partial "css/styles.html" (dict "stylesheetPath" "stylesheets/posts.scss") }}
 {{ end }}
 
-{{ define "main_title" }}{{ .Title }} | Ilya Krukowski{{end}}
-
 {{ define "main" }}
-{{ partial "header/top.html" . }}
+  {{ partial "header/top.html" . }}
 
-<main id="content">
-  <h1>{{ .Title }}</h1>
+  <main id="content">
+    <h1>{{ .Title }}</h1>
 
-  <ul>
-    {{ range .Data.Terms.Alphabetical }}
-    <li><a href="{{ .Page.Permalink }}">{{ .Page.Title }} ({{ .Count }})</a></li>
-    {{ end }}
-  </ul>
-</main>
+    <ul class="taxonomy-list">
+      {{ range .Data.Terms.Alphabetical }}
+        <li>
+          <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+          <span class="subtext">({{ .Count }})</span>
+        </li>
+      {{ end }}
+    </ul>
+  </main>
 
-{{ partial "footer/footer.html" . }}
+  {{ partial "footer/footer.html" . }}
 {{ end }}

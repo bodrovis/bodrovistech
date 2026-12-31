@@ -1,0 +1,157 @@
+{{- $page := .page -}}
+{{- $description := .description -}}
+{{- $siteTitle := .siteTitle -}}
+{{- $isArticle := .isArticle -}}
+
+{{- if or $page.IsHome $isArticle -}}
+
+  {{- $homeURL := "/" | absURL -}}
+  {{- $personID := printf "%s#person" $homeURL -}}
+  {{- $websiteID := printf "%s#website" $homeURL -}}
+
+  {{- $lang := or
+    $page.Params.lang
+    $page.Site.Language.Locale
+    "en-US"
+  -}}
+
+  {{/* ===== AUTHOR ===== */}}
+
+  {{- $person := dict
+    "@type" "Person"
+    "@id" $personID
+    "name" $siteTitle
+    "url" $homeURL
+    "sameAs" (slice
+      "https://github.com/bodrovis"
+      "https://www.youtube.com/@IlyaBodrovKrukowski"
+      "https://linkedin.com/in/bodrovis"
+      "https://t.me/dev_in_ruby_colors"
+    )
+  -}}
+
+  {{/* ===== WEBSITE ===== */}}
+
+  {{- $website := dict
+    "@type" "WebSite"
+    "@id" $websiteID
+    "url" $homeURL
+    "name" $siteTitle
+    "alternateName" "bodrovis.tech"
+    "inLanguage" (slice "en" "ru")
+    "publisher" (dict "@id" $personID)
+  -}}
+
+  {{- $graph := slice $person $website -}}
+
+  {{/* ===== HOMEPAGE ===== */}}
+
+  {{- if $page.IsHome -}}
+
+    {{- $profile := dict
+      "@type" "ProfilePage"
+      "@id" (printf "%s#profile" $homeURL)
+      "url" $homeURL
+      "name" $siteTitle
+      "inLanguage" $lang
+      "mainEntity" (dict "@id" $personID)
+      "isPartOf" (dict "@id" $websiteID)
+    -}}
+
+    {{- with $description -}}
+      {{- $profile = merge $profile (dict
+        "description" .
+      ) -}}
+    {{- end -}}
+
+    {{- $graph = $graph | append $profile -}}
+
+  {{- end -}}
+
+  {{/* ===== BLOG POST ===== */}}
+
+  {{- if $isArticle -}}
+
+    {{- $article := dict
+      "@type" "BlogPosting"
+      "@id" (printf "%s#article" $page.Permalink)
+      "url" $page.Permalink
+      "headline" $page.Title
+      "inLanguage" $lang
+      "author" (dict "@id" $personID)
+      "publisher" (dict "@id" $personID)
+      "isPartOf" (dict "@id" $websiteID)
+      "mainEntityOfPage" (dict
+        "@type" "WebPage"
+        "@id" $page.Permalink
+      )
+      "wordCount" $page.WordCount
+    -}}
+
+    {{- with $description -}}
+      {{- $article = merge $article (dict
+        "description" .
+      ) -}}
+    {{- end -}}
+
+    {{/* Publication date */}}
+
+    {{- $published := $page.PublishDate -}}
+
+    {{- if $published.IsZero -}}
+      {{- $published = $page.Date -}}
+    {{- end -}}
+
+    {{- if not $published.IsZero -}}
+      {{- $article = merge $article (dict
+        "datePublished"
+        ($published.Format "2006-01-02T15:04:05Z07:00")
+      ) -}}
+    {{- end -}}
+
+    {{/* Modification date */}}
+
+    {{- if and
+      (not $page.Lastmod.IsZero)
+      (ge $page.Lastmod.Unix $published.Unix)
+    -}}
+      {{- $article = merge $article (dict
+        "dateModified"
+        ($page.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+      ) -}}
+    {{- end -}}
+
+    {{/* Article-specific image */}}
+
+    {{- if not $page.Params.skip_meta_img -}}
+      {{- with $page.Params.meta_img -}}
+        {{- $article = merge $article (dict
+          "image" (slice (. | absURL))
+        ) -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{/* Keywords */}}
+
+    {{- with $page.Params.tags -}}
+      {{- $article = merge $article (dict
+        "keywords" .
+      ) -}}
+    {{- end -}}
+
+    {{- $graph = $graph | append $article -}}
+
+  {{- end -}}
+
+  {{/* ===== SERIALIZATION ===== */}}
+
+  {{- $schema := dict
+    "@context" "https://schema.org"
+    "@graph" $graph
+  -}}
+
+  <script type="application/ld+json">
+    {{- $schema | jsonify | safeJS -}}
+  </script>
+
+{{- end -}}

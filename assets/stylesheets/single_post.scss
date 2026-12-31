@@ -1,9 +1,8 @@
-@use 'shared/icomoon';
-@use 'modern-normalize/modern-normalize';
-@use 'blog/global';
-@use 'blog/main_blocks';
-@use 'blog/posts';
-@use 'blog/dialog';
-@use 'blog/post';
-@use 'blog/conditional';
-@use 'blog/syntax';
+@use "modern-normalize/modern-normalize";
+@use "shared/icomoon";
+@use "blog/global";
+@use "blog/main_blocks";
+@use "blog/posts";
+@use "blog/dialog";
+@use "blog/post";
+@use "blog/syntax_overrides";
