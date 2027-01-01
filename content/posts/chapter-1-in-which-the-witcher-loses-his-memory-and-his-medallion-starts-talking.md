@@ -34,7 +34,7 @@ tags:
 <p>
 This book <a href="/posts/glava-1-v-kotoroy-vedmak-teryaet-pamyat-a-medalon-obretaet-golos/">is also available in Russian</a>.
 
-This work is also <a href="https://archiveofourown.org/works/94010941">published on AO3</a> and currently being published on Royal Road, SpaceBattles, and SufficientVelocity.
+This work is also <a href="https://archiveofourown.org/works/94010941">published on AO3</a>, <a href="https://www.royalroad.com/fiction/198153/the-witcher-return-to-elysium-the-case-of-the">Royal Road</a>, <a href="https://forums.spacebattles.com/threads/the-witcher-return-to-elysium-the-case-of-the-hanged-man.1339628/">SpaceBattles</a>, and <a href="https://forums.sufficientvelocity.com/threads/the-witcher-return-to-elysium-the-case-of-the-hanged-man.159854/">SufficientVelocity</a>.
 </p>
 </div>
 
