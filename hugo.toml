@@ -5,22 +5,59 @@ title = "Ilya Krukowski"
 enableRobotsTXT = true
 
 [params]
-description = "Ilya Krukowski (bodrovis) website. Articles about web, programming, crypto, abstract algebra, and more."
-meta_image = "og-image.png"
+  description = "Personal website of Ilya Krukowski (bodrovis). Articles and tutorials on programming, web development, abstract algebra, cryptography, and historical research."
+  meta_image = "og-image.png"
+
+[params.author]
+  name = "Ilya Krukowski"
+  alternateName = [
+    "Elijah S. Krukowski",
+    "Илья Круковский",
+    "bodrovis"
+  ]
+  jobTitle = [
+    "Software Developer",
+    "Technical Writer"
+  ]
+  knowsAbout = [
+    "Software development",
+    "Ruby",
+    "Ruby on Rails",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Go",
+    "Software localization",
+    "Technical writing",
+    "Cryptography",
+    "Abstract algebra",
+    "Louis Wain"
+  ]
+  sameAs = [
+    "https://github.com/bodrovis",
+    "https://www.youtube.com/@IlyaBodrovKrukowski",
+    "https://www.linkedin.com/in/bodrovis/",
+    "https://t.me/dev_in_ruby_colors"
+  ]
+
+[[params.author.memberOf]]
+  name = "Cat & Mouse Translation Team"
+  url = "https://catandmouseteam.xyz/"
+  id = "https://catandmouseteam.xyz/#organization"
 
 [pagination]
-pagerSize = 15
+  pagerSize = 15
 
 [taxonomies]
-tag = "tags"
-category = "blog"
+  tag = "tags"
+  category = "blog"
 
 [markup.highlight]
-codeFences = true
-guessSyntax = false
-noClasses = false
-style = "github"
-tabWidth = 4
+  codeFences = true
+  guessSyntax = false
+  noClasses = false
+  style = "github"
+  tabWidth = 4
 
 [markup.goldmark.renderer]
-unsafe = true
+  unsafe = true

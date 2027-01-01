@@ -1,4 +1,4 @@
-{{- $siteTitle := "Ilya Krukowski" -}}
+{{- $siteTitle := site.Title -}}
 {{- $is404 := eq .Kind "404" -}}
 {{- $isArticle := and .IsPage (eq .Section "posts") -}}
 

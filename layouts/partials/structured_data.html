@@ -2,12 +2,16 @@
 {{- $description := .description -}}
 {{- $siteTitle := .siteTitle -}}
 {{- $isArticle := .isArticle -}}
+{{- $isCollection := in (slice "section" "taxonomy" "term") $page.Kind -}}
 
-{{- if or $page.IsHome $isArticle -}}
+{{- if or $page.IsHome $isArticle $isCollection -}}
 
-  {{- $homeURL := "/" | absURL -}}
+  {{- $homeURL := site.Home.Permalink -}}
   {{- $personID := printf "%s#person" $homeURL -}}
   {{- $websiteID := printf "%s#website" $homeURL -}}
+  {{- $pageID := printf "%s#webpage" $page.Permalink -}}
+
+  {{- $author := site.Params.author -}}
 
   {{- $lang := or
     $page.Params.lang
@@ -20,15 +24,55 @@
   {{- $person := dict
     "@type" "Person"
     "@id" $personID
-    "name" $siteTitle
+    "name" ($author.name | default $siteTitle)
     "url" $homeURL
-    "sameAs" (slice
-      "https://github.com/bodrovis"
-      "https://www.youtube.com/@IlyaBodrovKrukowski"
-      "https://linkedin.com/in/bodrovis"
-      "https://t.me/dev_in_ruby_colors"
-    )
   -}}
+
+  {{- with $author.alternateName -}}
+    {{- $person = merge $person (dict "alternateName" .) -}}
+  {{- end -}}
+
+  {{- with $author.jobTitle -}}
+    {{- $person = merge $person (dict "jobTitle" .) -}}
+  {{- end -}}
+
+  {{- with $author.knowsAbout -}}
+    {{- $person = merge $person (dict "knowsAbout" .) -}}
+  {{- end -}}
+
+  {{- with $author.sameAs -}}
+    {{- $person = merge $person (dict "sameAs" .) -}}
+  {{- end -}}
+
+  {{- with $author.image -}}
+    {{- $person = merge $person (dict
+      "image" (dict
+        "@type" "ImageObject"
+        "url" (. | absURL)
+      )
+    ) -}}
+  {{- end -}}
+
+  {{/* Organization memberships */}}
+
+  {{- with $author.memberOf -}}
+    {{- $organizations := slice -}}
+
+    {{- range . -}}
+      {{- $organization := dict
+        "@type" "Organization"
+        "@id" .id
+        "name" .name
+        "url" .url
+      -}}
+
+      {{- $organizations = $organizations | append $organization -}}
+    {{- end -}}
+
+    {{- $person = merge $person (dict
+      "memberOf" $organizations
+    ) -}}
+  {{- end -}}
 
   {{/* ===== WEBSITE ===== */}}
 
@@ -41,6 +85,10 @@
     "inLanguage" (slice "en" "ru")
     "publisher" (dict "@id" $personID)
   -}}
+
+  {{- with site.Params.description -}}
+    {{- $website = merge $website (dict "description" .) -}}
+  {{- end -}}
 
   {{- $graph := slice $person $website -}}
 
@@ -66,30 +114,64 @@
 
     {{- $graph = $graph | append $profile -}}
 
-  {{- end -}}
+  {{/* ===== COLLECTIONS ===== */}}
+
+  {{- else if $isCollection -}}
+
+    {{- $collection := dict
+      "@type" "CollectionPage"
+      "@id" $pageID
+      "url" $page.Permalink
+      "name" ($page.Title | default $siteTitle)
+      "inLanguage" $lang
+      "isPartOf" (dict "@id" $websiteID)
+      "publisher" (dict "@id" $personID)
+    -}}
+
+    {{- with $description -}}
+      {{- $collection = merge $collection (dict
+        "description" .
+      ) -}}
+    {{- end -}}
+
+    {{- $graph = $graph | append $collection -}}
 
   {{/* ===== BLOG POST ===== */}}
 
-  {{- if $isArticle -}}
+  {{- else if $isArticle -}}
+
+    {{- $articleID := printf "%s#article" $page.Permalink -}}
+
+    {{- $webpage := dict
+      "@type" "WebPage"
+      "@id" $pageID
+      "url" $page.Permalink
+      "name" $page.Title
+      "inLanguage" $lang
+      "isPartOf" (dict "@id" $websiteID)
+      "mainEntity" (dict "@id" $articleID)
+    -}}
 
     {{- $article := dict
       "@type" "BlogPosting"
-      "@id" (printf "%s#article" $page.Permalink)
+      "@id" $articleID
       "url" $page.Permalink
       "headline" $page.Title
       "inLanguage" $lang
       "author" (dict "@id" $personID)
       "publisher" (dict "@id" $personID)
       "isPartOf" (dict "@id" $websiteID)
-      "mainEntityOfPage" (dict
-        "@type" "WebPage"
-        "@id" $page.Permalink
-      )
+      "mainEntityOfPage" (dict "@id" $pageID)
       "wordCount" $page.WordCount
+      "isAccessibleForFree" true
     -}}
 
     {{- with $description -}}
       {{- $article = merge $article (dict
+        "description" .
+      ) -}}
+
+      {{- $webpage = merge $webpage (dict
         "description" .
       ) -}}
     {{- end -}}
@@ -139,6 +221,7 @@
       ) -}}
     {{- end -}}
 
+    {{- $graph = $graph | append $webpage -}}
     {{- $graph = $graph | append $article -}}
 
   {{- end -}}
